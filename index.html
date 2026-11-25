@@ -1431,11 +1431,12 @@
                         const q = activeQuiz.questions[activeQuiz.currentIndex];
                         const savedAnswer = activeQuiz.userAnswers[activeQuiz.currentIndex];
                         if (q && window.askAIMentorAboutQuestion) {
+                            const ansIdx = (typeof q.answer === 'number') ? q.answer : q.correct;
                             let correctText = '';
-                            if (typeof q.correct === 'number' && q.options && q.options[q.correct]) {
-                                correctText = q.options[q.correct];
+                            if (typeof ansIdx === 'number' && q.options && q.options[ansIdx]) {
+                                correctText = q.options[ansIdx];
                             } else {
-                                correctText = String(q.correct || '');
+                                correctText = String(q.answer ?? q.correct ?? '');
                             }
                             let userChosenText = '';
                             if (typeof savedAnswer === 'number' && q.options && q.options[savedAnswer]) {
@@ -1447,8 +1448,8 @@
                                 question: q.question,
                                 options: q.options || [],
                                 answer: correctText,
-                                solution: q.solution || '',
-                                trick: q.trick || ''
+                                solution: q.explanation || q.solution || '',
+                                trick: q.shortcut || q.trick || ''
                             }, userChosenText);
                         }
                     }

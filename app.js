@@ -1021,21 +1021,46 @@ function finishQuiz() {
         activeQuiz.userAnswers = allAns;
     }
 
-    // Calculate Score
+    // Calculate Score & Per-Subject Breakdown
     activeQuiz.score = 0;
     let fullMockScore = 0;
     let totalQuestions = activeQuiz.questions.length;
+    const subjectStats = {
+        maths: { score: 0, correct: 0, wrong: 0 },
+        reasoning: { score: 0, correct: 0, wrong: 0 },
+        english: { score: 0, correct: 0, wrong: 0 },
+        gk: { score: 0, correct: 0, wrong: 0 }
+    };
+
+    const resolveSubjectKey = (q) => {
+        if (q && q.subject && subjectStats[q.subject]) return q.subject;
+        if (q && q.topic) {
+            for (const [subj, topics] of Object.entries(SUBJECT_TOPICS)) {
+                if (subjectStats[subj] && topics.includes(q.topic)) return subj;
+            }
+        }
+        return 'maths';
+    };
 
     activeQuiz.questions.forEach((q, idx) => {
         const userAnswer = activeQuiz.userAnswers[idx];
         if (userAnswer !== null) {
             appState.solvedCount++;
+            const secKey = resolveSubjectKey(q);
             if (userAnswer === q.answer) {
                 activeQuiz.score++;
                 appState.correctCount++;
-                if (activeQuiz.isFullMock) fullMockScore += 2;
+                if (activeQuiz.isFullMock) {
+                    fullMockScore += 2;
+                    subjectStats[secKey].score += 2;
+                    subjectStats[secKey].correct++;
+                }
             } else {
-                if (activeQuiz.isFullMock) fullMockScore -= 0.5;
+                if (activeQuiz.isFullMock) {
+                    fullMockScore -= 0.5;
+                    subjectStats[secKey].score -= 0.5;
+                    subjectStats[secKey].wrong++;
+                }
             }
         }
     });
@@ -1080,8 +1105,9 @@ function finishQuiz() {
     saveState();
     renderMistakeBookBadge();
 
-    // Update Progress bar to 100%
-    document.getElementById("quiz-progress-fill").style.width = "100%";
+    // Update Progress bar to 100% if present
+    const finishProgressEl = document.getElementById("quiz-progress-fill");
+    if (finishProgressEl) finishProgressEl.style.width = "100%";
 
     // Switch view to Result Screen
     document.getElementById("quiz-active-screen").classList.add("hidden");

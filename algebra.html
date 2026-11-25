@@ -696,8 +696,8 @@
             let currentFilter = "all";
             let searchQuery = "";
 
-            const rawQuestions = window.ALGEBRA_DATA || [];
-            const rawFormulas = window.ALGEBRA_FORMULAS || [];
+            const rawQuestions = window.ALGEBRA_DATA || (typeof algebraData !== "undefined" && algebraData.questions) || [];
+            const rawFormulas = window.ALGEBRA_FORMULAS || (typeof algebraData !== "undefined" && algebraData.formulas) || [];
 
             // DOM Elements
             const formulaToggle = document.getElementById("formula-toggle");

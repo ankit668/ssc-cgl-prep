@@ -2009,3 +2009,8 @@ const algebraData = {
     }
   ]
 };
+
+if (typeof algebraData !== 'undefined') {
+  window.ALGEBRA_DATA = algebraData.questions || [];
+  window.ALGEBRA_FORMULAS = algebraData.formulas || [];
+}

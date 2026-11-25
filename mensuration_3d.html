@@ -1061,7 +1061,7 @@
                     btn.addEventListener("click", function(e) {
                         e.stopPropagation();
                         const qid = this.getAttribute("data-id");
-                        const q = questions.find(item => item.id === qid);
+                        const q = questions.find(item => String(item.id) === String(qid));
                         if (q && window.askAIMentorAboutQuestion) {
                             const steps = Array.isArray(q.solution) ? q.solution.join('\n') : (q.solution || '');
                             const opts = q.options ? [q.options.a, q.options.b, q.options.c, q.options.d] : [];

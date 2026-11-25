@@ -2101,3 +2101,8 @@ const trigonometryData = {
   ],
   "total_questions": 124
 };
+
+if (typeof trigonometryData !== 'undefined') {
+  window.TRIGONOMETRY_DATA = trigonometryData.questions || [];
+  window.TRIGONOMETRY_FORMULAS = trigonometryData.formulas || [];
+}

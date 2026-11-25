@@ -696,8 +696,8 @@
             let currentFilter = "all";
             let searchQuery = "";
 
-            const rawQuestions = window.TRIGONOMETRY_DATA || [];
-            const rawFormulas = window.TRIGONOMETRY_FORMULAS || [];
+            const rawQuestions = window.TRIGONOMETRY_DATA || (typeof trigonometryData !== "undefined" && trigonometryData.questions) || [];
+            const rawFormulas = window.TRIGONOMETRY_FORMULAS || (typeof trigonometryData !== "undefined" && trigonometryData.formulas) || [];
 
             // DOM Elements
             const formulaToggle = document.getElementById("formula-toggle");

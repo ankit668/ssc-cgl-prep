@@ -734,13 +734,13 @@
 
             <!-- Topic Filter Row -->
             <div class="filter-row" id="topic-tabs">
-                <button class="tab-btn active" data-topic="all">All Topics (72)</button>
-                <button class="tab-btn" data-topic="Geometry & Tangents">Geometry & Tangents (11)</button>
-                <button class="tab-btn" data-topic="Number System & Identities">Number System & Identities (11)</button>
-                <button class="tab-btn" data-topic="Commercial Math & Mixtures">Commercial Math & Mixtures (10)</button>
-                <button class="tab-btn" data-topic="2D & 3D Mensuration">2D & 3D Mensuration (8)</button>
+                <button class="tab-btn active" data-topic="all">All Topics (94)</button>
+                <button class="tab-btn" data-topic="Geometry & Tangents">Geometry & Tangents (26)</button>
+                <button class="tab-btn" data-topic="Number System & Identities">Number System & Identities (18)</button>
+                <button class="tab-btn" data-topic="Commercial Math & Mixtures">Commercial Math & Mixtures (24)</button>
+                <button class="tab-btn" data-topic="2D & 3D Mensuration">2D & 3D Mensuration (14)</button>
                 <button class="tab-btn" data-topic="Time, Speed & Work">Time, Speed & Work (5)</button>
-                <button class="tab-btn" data-topic="Trigonometry & Height/Distance">Trigonometry & Height/Distance (1)</button>
+                <button class="tab-btn" data-topic="Trigonometry & Height/Distance">Trigonometry & Height/Distance (13)</button>
                 <button class="tab-btn" data-topic="bookmarked">⭐ Bookmarked</button>
             </div>
         </div>
@@ -917,15 +917,15 @@
                         if (!userBookmarks[q.id]) return false;
                     } else if (currentTopic !== "all") {
                         const typeField = q.type || "";
-                        if (currentTopic === "Geometry & Polygons") {
+                        if (currentTopic === "Geometry & Tangents" || currentTopic === "Geometry & Polygons") {
                             if (!["Geometry", "Tangents", "Circles", "Triangles", "Polygons", "Coordinate"].some(k => typeField.includes(k))) return false;
                         } else if (currentTopic === "2D & 3D Mensuration") {
                             if (!["Mensuration", "2D", "3D"].some(k => typeField.includes(k))) return false;
-                        } else if (currentTopic === "Commercial & Mixtures") {
+                        } else if (currentTopic === "Commercial Math & Mixtures" || currentTopic === "Commercial & Mixtures") {
                             if (!["Commercial", "Mixture", "Alligation", "Profit", "Discount", "Interest", "Percentage", "Averages", "Partnership"].some(k => typeField.includes(k))) return false;
-                        } else if (currentTopic === "Number System & Algebra") {
+                        } else if (currentTopic === "Number System & Identities" || currentTopic === "Number System & Algebra") {
                             if (!["Number System", "Algebra", "Identities", "LCM", "Computer"].some(k => typeField.includes(k))) return false;
-                        } else if (currentTopic === "Trigonometry & Heights") {
+                        } else if (currentTopic === "Trigonometry & Height/Distance" || currentTopic === "Trigonometry & Heights") {
                             if (!["Trigonometry", "Height"].some(k => typeField.includes(k))) return false;
                         } else if (currentTopic === "Time, Speed & Work") {
                             if (!["Time", "Speed", "Work"].some(k => typeField.includes(k))) return false;

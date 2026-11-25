@@ -1272,7 +1272,8 @@
                 // Bookmark Toggle
                 document.querySelectorAll(".bookmark-btn").forEach(btn => {
                     btn.addEventListener("click", function() {
-                        const qid = this.getAttribute("data-qid");
+                        const qid = this.getAttribute("data-id") || this.getAttribute("data-qid");
+                        if (!qid) return;
                         if (userBookmarks[qid]) {
                             delete userBookmarks[qid];
                         } else {

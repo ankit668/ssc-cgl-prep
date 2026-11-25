@@ -980,15 +980,17 @@
                     btn.addEventListener("click", function(e) {
                         e.stopPropagation();
                         const qid = this.getAttribute("data-qid");
-                        const q = questions.find(item => item.id === qid);
+                        const q = questions.find(item => String(item.id) === String(qid));
                         if (q && window.askAIMentorAboutQuestion) {
                             const steps = Array.isArray(q.solution_steps) ? q.solution_steps.join('\n') : (q.solution || '');
+                            const opts = Array.isArray(q.options) ? q.options : (q.options ? [q.options.a, q.options.b, q.options.c, q.options.d].filter(Boolean) : []);
+                            const correctAns = (!Array.isArray(q.options) && q.options && q.answer && q.options[q.answer]) ? q.options[q.answer] : q.answer;
                             window.askAIMentorAboutQuestion({
                                 id: q.id,
                                 exam: q.exam || '2D Mensuration',
                                 question: q.question,
-                                options: q.options || [],
-                                answer: q.answer,
+                                options: opts,
+                                answer: correctAns,
                                 solution: steps,
                                 trick: q.topper_trick || ''
                             }, userAttempts[qid]);

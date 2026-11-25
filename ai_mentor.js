@@ -501,10 +501,19 @@ Guidelines:
             // If we have active question context, inject it into prompt
             let queryPrompt = userText;
             if (currentQuestionContext) {
+                const formattedOpts = normalizeOptions(currentQuestionContext.options).join(" | ") || "N/A";
+                const rawAns = currentQuestionContext.answer;
+                const resolvedAns = (!Array.isArray(currentQuestionContext.options) &&
+                    currentQuestionContext.options &&
+                    typeof currentQuestionContext.options === "object" &&
+                    rawAns &&
+                    currentQuestionContext.options[rawAns])
+                    ? `(${String(rawAns).toUpperCase()}) ${currentQuestionContext.options[rawAns]}`
+                    : (rawAns || "N/A");
                 queryPrompt = `[Context of Current Question]:\n` +
                               `Question: ${currentQuestionContext.question}\n` +
-                              `Options: ${currentQuestionContext.options.join(" | ")}\n` +
-                              `Correct Answer: ${currentQuestionContext.answer}\n` +
+                              `Options: ${formattedOpts}\n` +
+                              `Correct Answer: ${resolvedAns}\n` +
                               `Verified Solution: ${currentQuestionContext.solution || 'N/A'}\n` +
                               (currentQuestionContext.trick ? `Maths Maestro Trick: ${currentQuestionContext.trick}\n` : '') +
                               (currentQuestionContext.userAttempt ? `Student's selected option: ${currentQuestionContext.userAttempt}\n` : '') +
@@ -843,20 +852,43 @@ Guidelines:
             .replace(/'/g, "&#039;");
     }
 
+    function normalizeOptions(opts) {
+        if (Array.isArray(opts)) return opts.filter(v => v !== undefined && v !== null);
+        if (opts && typeof opts === "object") {
+            const seen = {};
+            const list = [];
+            ["a", "b", "c", "d", "A", "B", "C", "D"].forEach(k => {
+                if (Object.prototype.hasOwnProperty.call(opts, k) && !seen[k.toLowerCase()]) {
+                    seen[k.toLowerCase()] = true;
+                    const val = opts[k];
+                    if (val !== undefined && val !== null && String(val).trim() !== "") {
+                        list.push(`${k.toUpperCase()}) ${val}`);
+                    }
+                }
+            });
+            if (list.length > 0) return list;
+            return Object.entries(opts).map(([k, v]) => `${k}) ${v}`);
+        }
+        return [];
+    }
+
     // Public API for integration with question cards
     window.askAIMentorAboutQuestion = function (qData, userAttempt) {
         const drawer = document.getElementById("aim-drawer");
-        if (!drawer) return;
+        if (!drawer || !qData) return;
 
+        const resolvedAttempt = userAttempt !== undefined ? userAttempt : qData.userAttempt;
         currentQuestionContext = {
             id: qData.id,
             exam: qData.exam,
             question: qData.question,
-            options: qData.options || [],
-            answer: qData.answer,
+            options: normalizeOptions(qData.options),
+            answer: (!Array.isArray(qData.options) && qData.options && typeof qData.options === "object" && qData.answer && qData.options[qData.answer])
+                ? `(${String(qData.answer).toUpperCase()}) ${qData.options[qData.answer]}`
+                : qData.answer,
             solution: qData.solution,
             trick: qData.trick,
-            userAttempt: userAttempt
+            userAttempt: resolvedAttempt
         };
         try {
             sessionStorage.setItem("ssc_ai_q_context_v1", JSON.stringify(currentQuestionContext));
@@ -865,13 +897,36 @@ Guidelines:
         drawer.classList.add("open");
         showSettings(false);
 
-        const qNum = qData.id ? qData.id.replace('xmp1_', 'Q') : 'Selected Question';
+        const rawId = qData.id != null ? String(qData.id) : "";
+        const qNum = rawId
+            ? (rawId.startsWith("xmp") ? rawId.replace(/^xmp\d*_/, "Q") : (/^\d+$/.test(rawId) ? `Q${rawId}` : rawId))
+            : "Selected Question";
         addMessage("system-info", `📌 Context linked: ${qNum} (${qData.exam || 'Maths Maestro'})`);
 
         const textarea = document.getElementById("aim-input");
         textarea.placeholder = `Ask doubt on ${qNum} or tap a chip above...`;
         textarea.focus();
         scrollBottom();
+    };
+
+    window.openAiMentorWithPrompt = function (promptText) {
+        const drawer = document.getElementById("aim-drawer");
+        if (!drawer) return;
+
+        currentQuestionContext = null;
+        drawer.classList.add("open");
+        showSettings(false);
+
+        const textarea = document.getElementById("aim-input");
+        if (textarea && promptText) {
+            textarea.value = promptText;
+            if (apiKey) {
+                handleSend();
+            } else {
+                addMessage("system-info", "🔑 Question ready! Paste your Gemini API key in ⚙️ Settings, then tap ➤ Send.");
+                showSettings(true);
+            }
+        }
     };
 
 })();
