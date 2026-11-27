@@ -535,22 +535,14 @@ function patchSelectOption() {
     };
 }
 
-// ───────────────────────────────────────────────────────────
-// 8. PATCH renderQuestion for KaTeX rendering
-// ───────────────────────────────────────────────────────────
-function patchRenderQuestion() {
-    const origRender = window.renderQuestion;
-    if (!origRender) return;
-    window.renderQuestion = function() {
-        origRender();
-        // Auto-render KaTeX in the question and options
-        const qEl = document.getElementById('quiz-question-text');
-        const optsEl = document.getElementById('quiz-options-container');
-        if (qEl && typeof renderMathInElement_KaTeX === 'function') {
-            renderMathInElement_KaTeX(qEl, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false });
-            if (optsEl) renderMathInElement_KaTeX(optsEl, { delimiters: [{ left: '$', right: '$', display: false }], throwOnError: false });
-        }
-    };
+// Patch loadQuestion for KaTeX rendering in place of unused renderQuestion
+function applyQuizQuestionKaTeX() {
+    const qEl = document.getElementById('quiz-question-text');
+    const optsEl = document.getElementById('quiz-options-container');
+    if (qEl && typeof renderMathInElement_KaTeX === 'function') {
+        renderMathInElement_KaTeX(qEl, { delimiters: [{ left: '$', right: '$', display: false }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });
+        if (optsEl) renderMathInElement_KaTeX(optsEl, { delimiters: [{ left: '$', right: '$', display: false }, { left: '\\(', right: '\\)', display: false }], throwOnError: false });
+    }
 }
 
 // ───────────────────────────────────────────────────────────
@@ -564,7 +556,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => {
         patchFinishQuiz();
         patchSelectOption();
-        patchRenderQuestion();
+        applyQuizQuestionKaTeX();
     }, 500);
 
     // Wire Analytics tab
@@ -705,12 +697,13 @@ if (_origStartQuizByShift) {
     };
 }
 
-// Hook into loadQuestion to update Question Num display
+// Hook into loadQuestion to update Question Num display and render KaTeX
 const _origLoadQuestion = window.loadQuestion;
 if (_origLoadQuestion) {
     window.loadQuestion = function() {
         _origLoadQuestion();
         document.getElementById('quiz-current-num').innerText = activeQuiz.currentIndex + 1;
+        applyQuizQuestionKaTeX();
         renderEduqityPalette(); // Ensure highlight updates
     };
 }

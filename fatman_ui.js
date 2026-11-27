@@ -806,21 +806,24 @@ window.renderFatmanMCQMenu = renderFatmanMCQMenu;
         html += '</div>';
         content.innerHTML = html;
 
-        // Start Timer
+        // Start Timer (wall-clock anchored)
         let timeRemaining = 300; // 5 minutes in seconds
+        const mockEndMs = Date.now() + timeRemaining * 1000;
         window.mockTimerInterval = setInterval(() => {
-            timeRemaining--;
+            timeRemaining = Math.max(0, Math.ceil((mockEndMs - Date.now()) / 1000));
+            const timerEl = document.getElementById('mock-timer');
+            if (!timerEl) { clearInterval(window.mockTimerInterval); return; }
             let m = Math.floor(timeRemaining / 60).toString().padStart(2, '0');
             let s = (timeRemaining % 60).toString().padStart(2, '0');
-            document.getElementById('mock-timer').innerText = `${m}:${s}`;
+            timerEl.innerText = `${m}:${s}`;
             
-            if(timeRemaining <= 60) document.getElementById('mock-timer').style.color = '#EF4444';
+            if(timeRemaining <= 60) timerEl.style.color = '#EF4444';
             
             if(timeRemaining <= 0) {
                 clearInterval(window.mockTimerInterval);
                 window.submitFatmanMock();
             }
-        }, 1000);
+        }, 500);
     };
 
     window.selectMockAnswer = function(qidx, optidx) {

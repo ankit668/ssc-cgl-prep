@@ -387,10 +387,60 @@ let activeQuiz = {
     timer: null,
     secondsElapsed: 0,
     totalSecondsRemaining: 20 * 60,
+    endTimeMs: 0,
     questionSecondsElapsed: 0,
+    questionTimes: [],
     userAnswers: [],
+    isFullMock: false,
+    isSectionalMock: false,
+    sections: null,
     isReviewMode: false
 };
+
+function startQuizCountdown(durationSeconds, onExpire) {
+    clearInterval(activeQuiz.timer);
+    const startMs = Date.now();
+    let lastTickMs = startMs;
+    activeQuiz.endTimeMs = startMs + durationSeconds * 1000;
+    activeQuiz.totalSecondsRemaining = durationSeconds;
+
+    const tick = () => {
+        const now = Date.now();
+        const deltaSecs = Math.floor((now - lastTickMs) / 1000);
+        if (deltaSecs >= 1) {
+            lastTickMs += deltaSecs * 1000;
+            activeQuiz.secondsElapsed += deltaSecs;
+            const curAns = activeQuiz.userAnswers[activeQuiz.currentIndex];
+            if (curAns === null || curAns === undefined) {
+                activeQuiz.questionSecondsElapsed += deltaSecs;
+                if (activeQuiz.questionTimes && activeQuiz.currentIndex < activeQuiz.questionTimes.length) {
+                    activeQuiz.questionTimes[activeQuiz.currentIndex] += deltaSecs;
+                }
+            }
+        }
+        activeQuiz.totalSecondsRemaining = Math.max(0, Math.ceil((activeQuiz.endTimeMs - now) / 1000));
+
+        const tMins = String(Math.floor(activeQuiz.totalSecondsRemaining / 60)).padStart(2, '0');
+        const tSecs = String(activeQuiz.totalSecondsRemaining % 60).padStart(2, '0');
+        const timerEl = document.getElementById("quiz-timer-display");
+        if (timerEl) timerEl.innerText = `${tMins}:${tSecs}`;
+
+        const qTimerEl = document.getElementById("quiz-question-timer-display");
+        if (qTimerEl) {
+            const qMins = String(Math.floor(activeQuiz.questionSecondsElapsed / 60)).padStart(2, '0');
+            const qSecs = String(activeQuiz.questionSecondsElapsed % 60).padStart(2, '0');
+            qTimerEl.innerText = `${qMins}:${qSecs}`;
+        }
+
+        if (activeQuiz.totalSecondsRemaining <= 0) {
+            clearInterval(activeQuiz.timer);
+            onExpire();
+        }
+    };
+
+    tick();
+    activeQuiz.timer = setInterval(tick, 500);
+}
 
 const TOPIC_LABELS = {
     all_mixed: "🔀 Mixed Practice (All Topics)",
@@ -524,10 +574,14 @@ function startQuiz(topicKey) {
     if (pool.length === 0) return alert("No questions available for this topic yet!");
 
     activeQuiz.category = topicKey;
+    activeQuiz.isFullMock = false;
+    activeQuiz.isSectionalMock = false;
+    activeQuiz.sections = null;
     activeQuiz.questions = pool;
     activeQuiz.currentIndex = 0;
     activeQuiz.score = 0;
     activeQuiz.secondsElapsed = 0;
+    activeQuiz.questionTimes = new Array(pool.length).fill(0);
     activeQuiz.userAnswers = new Array(pool.length).fill(null);
     activeQuiz.isReviewMode = false;
 
@@ -535,35 +589,11 @@ function startQuiz(topicKey) {
     document.getElementById("quiz-select-screen").classList.add("hidden");
     document.getElementById("quiz-results-screen").classList.add("hidden");
     document.getElementById("quiz-active-screen").classList.remove("hidden");
+    updateSectionTabsUI();
 
     // Start Timer
-    activeQuiz.totalSecondsRemaining = 20 * 60;
     activeQuiz.questionSecondsElapsed = 0;
-    document.getElementById("quiz-timer-display").innerText = "20:00";
-    if (document.getElementById("quiz-question-timer-display")) {
-        document.getElementById("quiz-question-timer-display").innerText = "00:00";
-    }
-    clearInterval(activeQuiz.timer);
-    activeQuiz.timer = setInterval(() => {
-        activeQuiz.secondsElapsed++;
-        if (activeQuiz.totalSecondsRemaining > 0) activeQuiz.totalSecondsRemaining--;
-        if (activeQuiz.selectedOptionIdx === null) activeQuiz.questionSecondsElapsed++;
-        
-        const tMins = String(Math.floor(activeQuiz.totalSecondsRemaining / 60)).padStart(2, '0');
-        const tSecs = String(activeQuiz.totalSecondsRemaining % 60).padStart(2, '0');
-        document.getElementById("quiz-timer-display").innerText = `${tMins}:${tSecs}`;
-        
-        if (document.getElementById("quiz-question-timer-display")) {
-            const qMins = String(Math.floor(activeQuiz.questionSecondsElapsed / 60)).padStart(2, '0');
-            const qSecs = String(activeQuiz.questionSecondsElapsed % 60).padStart(2, '0');
-            document.getElementById("quiz-question-timer-display").innerText = `${qMins}:${qSecs}`;
-        }
-        
-        if (activeQuiz.totalSecondsRemaining <= 0) {
-            clearInterval(activeQuiz.timer);
-            finishQuiz();
-        }
-    }, 1000);
+    startQuizCountdown(20 * 60, finishQuiz);
 
     loadQuestion();
 }
@@ -572,9 +602,9 @@ function loadQuestion() {
     const q = activeQuiz.questions[activeQuiz.currentIndex];
     const savedAnswer = activeQuiz.userAnswers[activeQuiz.currentIndex];
     
-    // Only reset question timer if it's the first time seeing this question
-    if (savedAnswer === null && !activeQuiz.isReviewMode) {
-        activeQuiz.questionSecondsElapsed = 0;
+    // Restore per-question elapsed time when revisiting, else 0
+    if (!activeQuiz.isReviewMode) {
+        activeQuiz.questionSecondsElapsed = (activeQuiz.questionTimes && activeQuiz.questionTimes[activeQuiz.currentIndex]) || 0;
     }
 
     // Update Progress labels
@@ -765,10 +795,14 @@ function startQuizByShift(year, shift) {
     if (pool.length === 0) return alert("No questions available for this subject/shift combination!");
 
     activeQuiz.category = `cgl_${year}_${shift.replace(/\s+/g, '_').toLowerCase()}`;
+    activeQuiz.isFullMock = false;
+    activeQuiz.isSectionalMock = false;
+    activeQuiz.sections = null;
     activeQuiz.questions = pool;
     activeQuiz.currentIndex = 0;
     activeQuiz.score = 0;
     activeQuiz.secondsElapsed = 0;
+    activeQuiz.questionTimes = new Array(pool.length).fill(0);
     activeQuiz.userAnswers = new Array(pool.length).fill(null);
     activeQuiz.isReviewMode = false;
 
@@ -776,35 +810,11 @@ function startQuizByShift(year, shift) {
     document.getElementById("quiz-select-screen").classList.add("hidden");
     document.getElementById("quiz-results-screen").classList.add("hidden");
     document.getElementById("quiz-active-screen").classList.remove("hidden");
+    updateSectionTabsUI();
 
     // Start Timer
-    activeQuiz.totalSecondsRemaining = 20 * 60;
     activeQuiz.questionSecondsElapsed = 0;
-    document.getElementById("quiz-timer-display").innerText = "20:00";
-    if (document.getElementById("quiz-question-timer-display")) {
-        document.getElementById("quiz-question-timer-display").innerText = "00:00";
-    }
-    clearInterval(activeQuiz.timer);
-    activeQuiz.timer = setInterval(() => {
-        activeQuiz.secondsElapsed++;
-        if (activeQuiz.totalSecondsRemaining > 0) activeQuiz.totalSecondsRemaining--;
-        if (activeQuiz.selectedOptionIdx === null) activeQuiz.questionSecondsElapsed++;
-        
-        const tMins = String(Math.floor(activeQuiz.totalSecondsRemaining / 60)).padStart(2, '0');
-        const tSecs = String(activeQuiz.totalSecondsRemaining % 60).padStart(2, '0');
-        document.getElementById("quiz-timer-display").innerText = `${tMins}:${tSecs}`;
-        
-        if (document.getElementById("quiz-question-timer-display")) {
-            const qMins = String(Math.floor(activeQuiz.questionSecondsElapsed / 60)).padStart(2, '0');
-            const qSecs = String(activeQuiz.questionSecondsElapsed % 60).padStart(2, '0');
-            document.getElementById("quiz-question-timer-display").innerText = `${qMins}:${qSecs}`;
-        }
-        
-        if (activeQuiz.totalSecondsRemaining <= 0) {
-            clearInterval(activeQuiz.timer);
-            finishQuiz();
-        }
-    }, 1000);
+    startQuizCountdown(20 * 60, finishQuiz);
 
     loadQuestion();
 }
@@ -910,16 +920,17 @@ function startFullMock() {
     activeQuiz.isFullMock = true;
     activeQuiz.isSectionalMock = true;
     activeQuiz.sections = [
-        { name: "Reasoning", questions: reasoning, userAnswers: new Array(reasoning.length).fill(null), qStatus: null },
-        { name: "GK", questions: gk, userAnswers: new Array(gk.length).fill(null), qStatus: null },
-        { name: "Maths", questions: maths, userAnswers: new Array(maths.length).fill(null), qStatus: null },
-        { name: "English", questions: english, userAnswers: new Array(english.length).fill(null), qStatus: null }
+        { name: "Reasoning", questions: reasoning, userAnswers: new Array(reasoning.length).fill(null), questionTimes: new Array(reasoning.length).fill(0), qStatus: null },
+        { name: "GK", questions: gk, userAnswers: new Array(gk.length).fill(null), questionTimes: new Array(gk.length).fill(0), qStatus: null },
+        { name: "Maths", questions: maths, userAnswers: new Array(maths.length).fill(null), questionTimes: new Array(maths.length).fill(0), qStatus: null },
+        { name: "English", questions: english, userAnswers: new Array(english.length).fill(null), questionTimes: new Array(english.length).fill(0), qStatus: null }
     ];
     activeQuiz.currentSectionIndex = 0;
 
     // Load first section
     activeQuiz.questions = activeQuiz.sections[0].questions;
     activeQuiz.userAnswers = activeQuiz.sections[0].userAnswers;
+    activeQuiz.questionTimes = activeQuiz.sections[0].questionTimes;
     activeQuiz.currentIndex = 0;
     activeQuiz.score = 0;
     activeQuiz.secondsElapsed = 0;
@@ -932,32 +943,8 @@ function startFullMock() {
     updateSectionTabsUI();
 
     // Start Timer (15 minutes for Section 1)
-    activeQuiz.totalSecondsRemaining = 15 * 60;
     activeQuiz.questionSecondsElapsed = 0;
-    document.getElementById("quiz-timer-display").innerText = "15:00";
-    if (document.getElementById("quiz-question-timer-display")) {
-        document.getElementById("quiz-question-timer-display").innerText = "00:00";
-    }
-    
-    clearInterval(activeQuiz.timer);
-    activeQuiz.timer = setInterval(() => {
-        activeQuiz.secondsElapsed++;
-        activeQuiz.questionSecondsElapsed++;
-        if (activeQuiz.totalSecondsRemaining > 0) {
-            activeQuiz.totalSecondsRemaining--;
-            let m = Math.floor(activeQuiz.totalSecondsRemaining / 60);
-            let s = activeQuiz.totalSecondsRemaining % 60;
-            document.getElementById("quiz-timer-display").innerText = `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
-
-            let qm = Math.floor(activeQuiz.questionSecondsElapsed / 60);
-            let qs = activeQuiz.questionSecondsElapsed % 60;
-            if (document.getElementById("quiz-question-timer-display")) {
-                document.getElementById("quiz-question-timer-display").innerText = `${qm < 10 ? '0' : ''}${qm}:${qs < 10 ? '0' : ''}${qs}`;
-            }
-        } else {
-            advanceToNextSection();
-        }
-    }, 1000);
+    startQuizCountdown(15 * 60, advanceToNextSection);
 
     // Initial Render
     if (typeof initEduqityState === 'function') {
@@ -969,6 +956,7 @@ function startFullMock() {
 function advanceToNextSection() {
     // Save current section state
     activeQuiz.sections[activeQuiz.currentSectionIndex].userAnswers = activeQuiz.userAnswers;
+    activeQuiz.sections[activeQuiz.currentSectionIndex].questionTimes = activeQuiz.questionTimes;
     if (activeQuiz.qStatus) {
         activeQuiz.sections[activeQuiz.currentSectionIndex].qStatus = [...activeQuiz.qStatus];
     }
@@ -980,11 +968,10 @@ function advanceToNextSection() {
         return;
     }
     
-    alert(`Time's up for this section! Moving to ${activeQuiz.sections[activeQuiz.currentSectionIndex].name}`);
-    
-    // Load next section
+    // Load next section seamlessly
     activeQuiz.questions = activeQuiz.sections[activeQuiz.currentSectionIndex].questions;
     activeQuiz.userAnswers = activeQuiz.sections[activeQuiz.currentSectionIndex].userAnswers;
+    activeQuiz.questionTimes = activeQuiz.sections[activeQuiz.currentSectionIndex].questionTimes;
     activeQuiz.currentIndex = 0;
     
     if (typeof initEduqityState === 'function') {
@@ -998,8 +985,8 @@ function advanceToNextSection() {
     loadQuestion();
     
     // Reset timer to 15 mins
-    activeQuiz.totalSecondsRemaining = 15 * 60;
     activeQuiz.questionSecondsElapsed = 0;
+    startQuizCountdown(15 * 60, advanceToNextSection);
 }
 
 
@@ -1010,15 +997,19 @@ function finishQuiz() {
     if (activeQuiz.isSectionalMock && activeQuiz.sections) {
         // Save current section state one last time
         activeQuiz.sections[activeQuiz.currentSectionIndex].userAnswers = activeQuiz.userAnswers;
+        activeQuiz.sections[activeQuiz.currentSectionIndex].questionTimes = activeQuiz.questionTimes;
         
         let allQs = [];
         let allAns = [];
+        let allTimes = [];
         activeQuiz.sections.forEach(sec => {
             allQs = allQs.concat(sec.questions);
             allAns = allAns.concat(sec.userAnswers);
+            allTimes = allTimes.concat(sec.questionTimes || new Array(sec.questions.length).fill(0));
         });
         activeQuiz.questions = allQs;
         activeQuiz.userAnswers = allAns;
+        activeQuiz.questionTimes = allTimes;
     }
 
     // Calculate Score & Per-Subject Breakdown
@@ -1069,9 +1060,8 @@ function finishQuiz() {
     const maxScore = activeQuiz.isFullMock ? totalQuestions * 2 : totalQuestions;
 
     // --- SAVE TO HISTORY ---
-    const totalTimeLimit = activeQuiz.isFullMock ? (60 * 60) : (20 * 60);
-    const totalTimeTaken = totalTimeLimit - activeQuiz.totalSecondsRemaining;
-    const pct = Math.round((activeQuiz.score / totalQuestions) * 100); // Raw accuracy %
+    const totalTimeTaken = Math.max(0, activeQuiz.secondsElapsed || 0);
+    const pct = totalQuestions > 0 ? Math.round((activeQuiz.score / totalQuestions) * 100) : 0; // Raw accuracy %
     const historyEntry = {
         date: new Date().toISOString(),
         label: activeQuiz.category.replace(/_/g, ' '),
@@ -1267,39 +1257,27 @@ function startMistakeQuiz() {
     const pool = mistakes.map(m => m.q);
 
     activeQuiz.category = 'mistake_book_review';
+    activeQuiz.isFullMock = false;
+    activeQuiz.isSectionalMock = false;
+    activeQuiz.sections = null;
     activeQuiz.questions = pool;
     activeQuiz.currentIndex = 0;
     activeQuiz.score = 0;
     activeQuiz.secondsElapsed = 0;
-    activeQuiz.totalSecondsRemaining = pool.length * 90; // 90s per question
+    activeQuiz.questionTimes = new Array(pool.length).fill(0);
     activeQuiz.questionSecondsElapsed = 0;
     activeQuiz.userAnswers = new Array(pool.length).fill(null);
     activeQuiz.isReviewMode = false;
 
     // Switch to quiz view
     document.querySelector('[data-tab="quiz"]').click();
+    updateSectionTabsUI();
 
     document.getElementById('quiz-select-screen').classList.add('hidden');
     document.getElementById('quiz-results-screen').classList.add('hidden');
     document.getElementById('quiz-active-screen').classList.remove('hidden');
 
-    const totalSecs = activeQuiz.totalSecondsRemaining;
-    const tMins = String(Math.floor(totalSecs / 60)).padStart(2, '0');
-    const tSecs = String(totalSecs % 60).padStart(2, '0');
-    document.getElementById('quiz-timer-display').innerText = `${tMins}:${tSecs}`;
-
-    clearInterval(activeQuiz.timer);
-    activeQuiz.timer = setInterval(() => {
-        activeQuiz.secondsElapsed++;
-        if (activeQuiz.totalSecondsRemaining > 0) activeQuiz.totalSecondsRemaining--;
-        const m = String(Math.floor(activeQuiz.totalSecondsRemaining / 60)).padStart(2, '0');
-        const s = String(activeQuiz.totalSecondsRemaining % 60).padStart(2, '0');
-        document.getElementById('quiz-timer-display').innerText = `${m}:${s}`;
-        if (activeQuiz.totalSecondsRemaining <= 0) {
-            clearInterval(activeQuiz.timer);
-            finishQuiz();
-        }
-    }, 1000);
+    startQuizCountdown(pool.length * 90, finishQuiz);
 
     loadQuestion();
 }
@@ -1515,20 +1493,20 @@ function startDrillCountdown() {
     const bar = document.getElementById("trainer-timer-fill");
     bar.style.width = "100%";
 
-    const tickMs = 100;
     const totalDurationMs = 10000; // 10 seconds
-    const decrementPct = (tickMs / totalDurationMs) * 100;
+    const endMs = Date.now() + totalDurationMs;
 
     trainerState.timer = setInterval(() => {
-        trainerState.timeLeft -= decrementPct;
-        if (trainerState.timeLeft <= 0) {
+        const remainingMs = Math.max(0, endMs - Date.now());
+        trainerState.timeLeft = (remainingMs / totalDurationMs) * 100;
+        if (remainingMs <= 0) {
             bar.style.width = "0%";
             clearInterval(trainerState.timer);
             endTrainerGame();
         } else {
             bar.style.width = `${trainerState.timeLeft}%`;
         }
-    }, tickMs);
+    }, 100);
 }
 
 function submitDrillAnswer(selectedText) {
@@ -1741,8 +1719,9 @@ function setupTypingTest() {
         typingInput.addEventListener("input", (e) => {
             if (!typingState.startTime) {
                 typingState.startTime = new Date();
+                typingState.endTimeMs = Date.now() + typingState.durationSecs * 1000;
                 clearInterval(typingState.timer);
-                typingState.timer = setInterval(typingTimerTick, 1000);
+                typingState.timer = setInterval(typingTimerTick, 500);
             }
             
             const val = e.target.value;
@@ -1867,7 +1846,7 @@ function focusTypingInput() {
 }
 
 function typingTimerTick() {
-    typingState.timeRemaining--;
+    typingState.timeRemaining = Math.max(0, Math.ceil((typingState.endTimeMs - Date.now()) / 1000));
     
     const mins = String(Math.floor(typingState.timeRemaining / 60)).padStart(2, '0');
     const secs = String(typingState.timeRemaining % 60).padStart(2, '0');
@@ -2142,16 +2121,18 @@ function startReasoningDrill(mode) {
     document.getElementById('reasoning-timer').innerText = '15:00';
     
     clearInterval(reasoningState.timer);
+    const reasonEndMs = Date.now() + reasoningState.timeLeft * 1000;
     reasoningState.timer = setInterval(() => {
-        reasoningState.timeLeft--;
+        reasoningState.timeLeft = Math.max(0, Math.ceil((reasonEndMs - Date.now()) / 1000));
         if (reasoningState.timeLeft <= 0) {
+            clearInterval(reasoningState.timer);
             endReasoningDrill();
         } else {
             let m = Math.floor(reasoningState.timeLeft / 60);
             let s = reasoningState.timeLeft % 60;
             document.getElementById('reasoning-timer').innerText = `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
         }
-    }, 1000);
+    }, 500);
 
     renderReasoningQuestion();
 }

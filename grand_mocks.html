@@ -616,16 +616,20 @@
             document.getElementById('statTotalScore').innerText = totalScore.toFixed(2);
         }
 
+        let timerEndMs = 0;
+
         function startSectionTimer() {
             clearInterval(timerInterval);
+            timerEndMs = Date.now() + timerSeconds * 1000;
             timerInterval = setInterval(() => {
-                timerSeconds--;
+                timerSeconds = Math.max(0, Math.ceil((timerEndMs - Date.now()) / 1000));
                 updateTimerDisplay();
                 if (timerSeconds <= 0) {
                     clearInterval(timerInterval);
-                    alert("⏱️ 15-Minute Sectional Timer Ended! Check your section score.");
+                    const el = document.getElementById('timerDisplay');
+                    if (el) el.innerText = "⏱️ 00:00 (Time's Up)";
                 }
-            }, 1000);
+            }, 500);
         }
 
         function resetSectionTimer() {

@@ -800,14 +800,15 @@
             totalQNum.textContent = quizQuestions.length;
             curScore.textContent = "0";
 
-            // Timer
+            // Timer (wall-clock anchored)
             if (timerInterval) clearInterval(timerInterval);
+            const quizStartMs = Date.now();
             timerInterval = setInterval(() => {
-                timerSeconds++;
+                timerSeconds = Math.floor((Date.now() - quizStartMs) / 1000);
                 const mins = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
                 const secs = String(timerSeconds % 60).padStart(2, '0');
                 timerDisplay.textContent = `${mins}:${secs}`;
-            }, 1000);
+            }, 500);
 
             renderCurrentQuestion();
         }

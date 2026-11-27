@@ -82,9 +82,10 @@ function startEnglishDrill(mode) {
 
     clearInterval(englishDrillTimerInterval);
     englishDrillTimeLeft = 900; // 15 minutes - real SSC CGL section time
+    const drillEndMs = Date.now() + englishDrillTimeLeft * 1000;
     document.getElementById('english-drill-timer').textContent = '15:00';
     englishDrillTimerInterval = setInterval(() => {
-        englishDrillTimeLeft--;
+        englishDrillTimeLeft = Math.max(0, Math.ceil((drillEndMs - Date.now()) / 1000));
         if (englishDrillTimeLeft <= 0) {
             clearInterval(englishDrillTimerInterval);
             document.getElementById('english-drill-timer').textContent = '00:00';
@@ -94,7 +95,7 @@ function startEnglishDrill(mode) {
         let m = Math.floor(englishDrillTimeLeft / 60);
         let s = englishDrillTimeLeft % 60;
         document.getElementById('english-drill-timer').textContent = `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
-    }, 1000);
+    }, 500);
 
     renderEnglishDrillQuestion();
 }

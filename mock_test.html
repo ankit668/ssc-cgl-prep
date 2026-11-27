@@ -1116,16 +1116,19 @@ function changeTest(newIdx) {
     }
 }
 
+let timerEndMs = 0;
+
 function startTimer() {
+    clearInterval(timerInterval);
+    timerEndMs = Date.now() + timeLeft * 1000;
     timerInterval = setInterval(() => {
-        timeLeft--;
+        timeLeft = Math.max(0, Math.ceil((timerEndMs - Date.now()) / 1000));
         updateTimerDisplay();
         if (timeLeft <= 0) {
             clearInterval(timerInterval);
-            alert("⏰ Time's Up! The 15-minute exam period has ended. Auto-submitting your test.");
             finalSubmitTest();
         }
-    }, 1000);
+    }, 500);
 }
 
 function updateTimerDisplay() {

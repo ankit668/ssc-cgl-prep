@@ -1,100 +1,75 @@
-const CACHE_NAME = 'ssc-prep-tier2-v47';
+const CACHE_NAME = 'ssc-prep-tier2-v48';
 const urlsToCache = [
-  './ntpc26_hub.html',
-  './ntpc26_data.js',
-  './ntpc26_data.json',
-  './cgl26_reasoning.html',
-  './cgl26_reasoning_data.js',
-  './cgl26_reasoning_data.json',
-  './cgl26_english.html',
-  './cgl26_english_data.js',
-  './cgl26_english_data.json',
-  './cgl26_gk.html',
-  './cgl26_gk_data.js',
-  './cgl26_gk_data.json',
   './',
   './manifest.json',
   './index.html',
+  './styles.css',
+  './eduqity.css',
+  './ai_mentor.css',
+  './ai_mentor.js',
+  './reminder.js',
+  './app.js',
+  './enhancements.js',
+  './ntpc26_hub.html',
+  './ntpc26_data.js',
+  './cgl26_reasoning.html',
+  './cgl26_reasoning_data.js',
+  './cgl26_english.html',
+  './cgl26_english_data.js',
+  './cgl26_gk.html',
+  './cgl26_gk_data.js',
   './xmp.html',
   './xmp_data.js',
-  './xmp_data.json',
-  './vocab_maestro.html',
-  './progress.html',
-  './phase14_quiz.html',
-  './reminder.js',
-  './vocab_maestro_data.js',
-  './vocab_maestro_data.json',
-  './steno_vocab_hub.html',
-  './steno_vocab_data.js',
-  './steno_vocab_data.json',
   './xmp_set1.html',
   './xmp_set1_data.js',
-  './xmp_set1_data.json',
   './xmp_set2.html',
   './xmp_set2_data.js',
-  './xmp_set2_data.json',
   './xmp_set3.html',
   './xmp_set3_data.js',
-  './xmp_set3_data.json',
   './xmp_set4.html',
   './xmp_set4_data.js',
-  './xmp_set4_data.json',
   './maths_obsession_d1.html',
   './maths_obsession_d1_data.js',
-  './maths_obsession_d1_data.json',
   './mixture_alligation.html',
   './mixture_alligation_data.js',
-  './mixture_alligation_data.json',
-  './ai_mentor.js',
-  './ai_mentor.js?v=31',
-  './ai_mentor.css',
-  './geometry.html',
-  './geometry_data.js',
-  './geometry_data.json',
-  './trigonometry.html',
-  './trigonometry_data.js',
-  './trigonometry_data.json',
   './algebra.html',
   './algebra_data.js',
-  './algebra_data.json',
+  './trigonometry.html',
+  './trigonometry_data.js',
+  './geometry.html',
+  './geometry_data.js',
   './mensuration_2d.html',
   './mensuration_2d_data.js',
-  './mensuration_2d_data.json',
   './mensuration_3d.html',
   './mensuration_3d_data.js',
-  './mensuration_3d_data.json',
+  './mensuration.html',
+  './reasoning_cheat_sheet.html',
+  './vocab_maestro.html',
+  './vocab_maestro_data.js',
+  './steno_vocab_hub.html',
+  './steno_vocab_data.js',
+  './progress.html',
+  './phase14_quiz.html',
+  './tracker.html',
   './rrb_cgl_ga_hub.html',
   './rrb_cgl_ga_notes.html',
   './rrb_cgl_ga_data.js',
-  './rrb_cgl_ga_data.json',
   './mock_test.html',
   './real_shifts.html',
-  './real_shifts_data.json',
   './real_gs_shifts.html',
-  './real_gs_shifts_data.json',
   './real_gs_shifts_data.js',
   './gs_practice_sets.html',
-  './gs_practice_sets_data.json',
   './gs_practice_sets_data.js',
   './grand_mocks.html',
-  './grand_mocks_data.json',
   './grand_mocks_data.js',
   './practice_sets.html',
-  './practice_sets_data.json',
   './math_part1.html',
-  './math_part1_data.json',
   './math_part2.html',
-  './math_part2_data.json',
-  './mensuration.html',
-                './reasoning_cheat_sheet.html',
-  './styles.css',
   './affixes_data.js',
   './affixes_mcqs.js',
   './affixes_ui.js',
-  './app.js',
   './cgl2025_questions.js',
   './english_drills.js',
-  './enhancements.js',
   './grammar_mcqs.js',
   './grammar_rules.js',
   './grammar_ui.js',
@@ -110,12 +85,27 @@ const urlsToCache = [
   './roots_ui.js',
   './root_mcqs.js',
   './root_words.js',
+  './vocab_data.js',
   './fatman_data.js',
   './fatman_ui.js',
   './history_data.js',
   './medieval_data.js',
   './modern_data.js',
+  './polity_data.js',
+  './economics_data.js',
+  './science_data.js',
+  './environment_data.js',
   './current_affairs_data.js',
+  './static_gk_data.js',
+  './ca_data.js',
+  './rajbhasha_data.js',
+  './assets/maps/airports_map.jpg',
+  './assets/maps/energy_map_1.jpg',
+  './assets/maps/energy_map_2.jpg',
+  './assets/maps/himalayas_map.jpg',
+  './assets/maps/ocean_currents.jpg',
+  './assets/maps/rivers_map.jpg',
+  './assets/maps/waterways_map.jpg',
   './icon-192.png',
   './icon-512.png'
 ];
@@ -125,14 +115,13 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(cache => {
-        // Bypass HTTP cache completely during SW install to prevent PWA caching nightmares
         return Promise.all(
           urlsToCache.map(url => {
             return fetch(new Request(url, { cache: 'no-store' }))
               .then(response => {
                 if (!response.ok) {
-                    console.log('Failed to fetch ' + url);
-                    return;
+                  console.log('Failed to fetch ' + url);
+                  return;
                 }
                 return cache.put(url, response);
               }).catch(err => console.error('Fetch err', err));
@@ -143,9 +132,23 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('fetch', event => {
-  const url = event.request.url;
-  // Network-First for HTML and dynamic JS/JSON data files so fresh updates appear immediately
-  const isDynamic = url.endsWith('.html') || url.includes('_data.') || url.endsWith('.json') || url.endsWith('.js');
+  // Never intercept non-GET requests (e.g., Gemini API POST) or cross-origin requests
+  if (event.request.method !== 'GET') return;
+  let reqUrl;
+  try {
+    reqUrl = new URL(event.request.url);
+  } catch (e) {
+    return;
+  }
+  if (reqUrl.origin !== self.location.origin) return;
+
+  const pathname = reqUrl.pathname;
+  const isDynamic =
+    pathname.endsWith('/') ||
+    pathname.endsWith('.html') ||
+    pathname.endsWith('.js') ||
+    pathname.endsWith('.css') ||
+    pathname.endsWith('.json');
 
   if (isDynamic) {
     event.respondWith(
@@ -157,26 +160,26 @@ self.addEventListener('fetch', event => {
           }
           return response;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }
 
-  // Cache-First with Network fallback for static images, audio and font assets
+  // Cache-First with Network & ignoreSearch fallback for images, icons, and maps
   event.respondWith(
-    caches.match(event.request, {ignoreSearch: false})
+    caches.match(event.request, { ignoreSearch: true })
       .then(response => {
         if (response) {
           return response;
         }
-        return fetch(event.request).then(response => {
-          if (!response || response.status !== 200 || response.type !== 'basic') {
-            return response;
+        return fetch(event.request).then(networkResp => {
+          if (!networkResp || networkResp.status !== 200 || networkResp.type !== 'basic') {
+            return networkResp;
           }
-          const responseToCache = response.clone();
+          const responseToCache = networkResp.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(event.request, responseToCache));
-          return response;
-        });
+          return networkResp;
+        }).catch(() => caches.match(event.request, { ignoreSearch: true }));
       })
   );
 });

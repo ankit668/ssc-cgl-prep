@@ -923,8 +923,10 @@
             // CBT Mode state
             let mode = 'study'; // 'study' | 'cbt'
             let cbtResponses = {};
+            let cbtBatchIds = [];
             let cbtTimer = null;
             let cbtTimeLeft = 18 * 60;
+            let cbtEndTimeMs = 0;
 
             function escapeHtml(str) {
                 return String(str || '')
@@ -1187,29 +1189,36 @@
                 if (mode === 'cbt') {
                     document.getElementById('cbtResultBanner').classList.remove('visible');
                     cbtResponses = {};
-                    const batchCount = Math.min(perPage, getFilteredQuestions().length);
+                    const filtered = getFilteredQuestions();
+                    const startIdx = (currentPage - 1) * perPage;
+                    const batchItems = filtered.slice(startIdx, startIdx + perPage);
+                    cbtBatchIds = batchItems.map(q => String(q.id));
+                    const batchCount = Math.max(1, batchItems.length);
                     cbtTimeLeft = Math.max(5, Math.round(batchCount * 0.75)) * 60; // 45 sec/Q exact NTPC CBT-2 pace!
+                    cbtEndTimeMs = Date.now() + cbtTimeLeft * 1000;
                     updateTimerUI();
                     cbtTimer = setInterval(() => {
-                        cbtTimeLeft--;
+                        cbtTimeLeft = Math.max(0, Math.ceil((cbtEndTimeMs - Date.now()) / 1000));
                         updateTimerUI();
                         if (cbtTimeLeft <= 0) {
                             clearInterval(cbtTimer);
                             submitCbtBatch();
                         }
-                    }, 1000);
+                    }, 500);
                 }
                 renderQuestions();
             }
 
             function submitCbtBatch() {
                 clearInterval(cbtTimer);
-                const filtered = getFilteredQuestions();
-                const startIdx = (currentPage - 1) * perPage;
-                const pageItems = filtered.slice(startIdx, startIdx + perPage);
+                const batchSet = new Set(cbtBatchIds);
+                Object.keys(cbtResponses).forEach(qid => {
+                    if (cbtResponses[qid] !== undefined) batchSet.add(String(qid));
+                });
+                const evaluatedItems = questions.filter(q => batchSet.has(String(q.id)));
 
                 let attempted = 0, correct = 0, wrong = 0;
-                pageItems.forEach(q => {
+                evaluatedItems.forEach(q => {
                     const pick = cbtResponses[q.id];
                     if (pick) {
                         attempted++;
@@ -1224,9 +1233,9 @@
                 const net = correct - (wrong / 3);
                 const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
                 const banner = document.getElementById('cbtResultBanner');
-                document.getElementById('cbtResultTitle').textContent = `🏆 CBT Batch Scorecard (Page ${currentPage})`;
+                document.getElementById('cbtResultTitle').textContent = `🏆 CBT Batch Scorecard (${evaluatedItems.length} Qs Evaluated)`;
                 document.getElementById('cbtResultDetails').innerHTML =
-                    `<strong>Total:</strong> ${pageItems.length} &nbsp;|&nbsp; <strong>Attempted:</strong> ${attempted} &nbsp;|&nbsp; <strong style="color:#34D399;">Correct:</strong> ${correct} &nbsp;|&nbsp; <strong style="color:#FCA5A5;">Wrong:</strong> ${wrong} &nbsp;|&nbsp; <strong>Accuracy:</strong> ${acc}% &nbsp;|&nbsp; <strong style="color:#FCD34D;">Net NTPC Score (−⅓): ${net.toFixed(2)} / ${pageItems.length}</strong><br><span style="color:#94A3B8; font-size:0.82rem;">Switched to Study Mode below so you can review every proof, shortcut, and mistake!</span>`;
+                    `<strong>Total:</strong> ${evaluatedItems.length} &nbsp;|&nbsp; <strong>Attempted:</strong> ${attempted} &nbsp;|&nbsp; <strong style="color:#34D399;">Correct:</strong> ${correct} &nbsp;|&nbsp; <strong style="color:#FCA5A5;">Wrong:</strong> ${wrong} &nbsp;|&nbsp; <strong>Accuracy:</strong> ${acc}% &nbsp;|&nbsp; <strong style="color:#FCD34D;">Net NTPC Score (−⅓): ${net.toFixed(2)} / ${evaluatedItems.length}</strong><br><span style="color:#94A3B8; font-size:0.82rem;">Switched to Study Mode below so you can review every proof, shortcut, and mistake!</span>`;
                 banner.classList.add('visible');
 
                 mode = 'study';
