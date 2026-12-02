@@ -427,8 +427,8 @@
         "Cricket",
         "Kabaddi"
       ],
-      "answer": "B",
-      "correct_text": "Football",
+      "answer": "C",
+      "correct_text": "Cricket",
       "explanation": "A googly is a deceptive delivery in cricket bowled by a leg-spinner that turns the opposite way (from off to leg for a right-handed batter).",
       "set_num": 1,
       "set_name": "Set 01"
@@ -490,13 +490,13 @@
       "section": "STATIC GK",
       "question": "The Indian Premier League (IPL) 2025 final, in which Royal Challengers Bengaluru won their maiden title, was played on 3 June 2025 at which of the following venues?",
       "options": [
-        "Eden Gardens, Kolkata ,",
-        "Narendra Modi Stadium, Ahmedabad ,",
-        "Wankhede Stadium, Mumbai ,",
-        "Muthiah Annamalai Chidambaram Stadium, Chennai ,"
+        "Eden Gardens, Kolkata",
+        "Narendra Modi Stadium, Ahmedabad",
+        "Wankhede Stadium, Mumbai",
+        "Muthiah Annamalai Chidambaram Stadium, Chennai"
       ],
       "answer": "B",
-      "correct_text": "Narendra Modi Stadium, Ahmedabad ,",
+      "correct_text": "Narendra Modi Stadium, Ahmedabad",
       "explanation": "The IPL 2025 final was played at the Narendra Modi Stadium, Ahmedabad, where RCB beat Punjab Kings by 6 runs to win their first title.",
       "set_num": 2,
       "set_name": "Set 02"
@@ -678,7 +678,7 @@
       "question": "What is the weight of a standard shot put used by men?",
       "options": [
         "6.26 kg",
-        "8.26.5kg",
+        "8.26 kg",
         "9.26 kg",
         "7.26 kg"
       ],
@@ -711,13 +711,13 @@
       "section": "STATIC GK",
       "question": "Which organization is responsible for monitoring and regulating the use of performance-enhancing drugs in sports?",
       "options": [
-        "International Olympic Committee (IOC) (IOC)",
-        "World Anti-Doping Agency (WADA) (WADA)",
-        "National Anti-Doping Agency (NADA) (NADA)",
-        "International Association of Athletics Federations (IAAF) (IAAF)"
+        "International Olympic Committee (IOC)",
+        "World Anti-Doping Agency (WADA)",
+        "National Anti-Doping Agency (NADA)",
+        "International Association of Athletics Federations (IAAF)"
       ],
       "answer": "B",
-      "correct_text": "World Anti-Doping Agency (WADA) (WADA)",
+      "correct_text": "World Anti-Doping Agency (WADA)",
       "explanation": "The World Anti-Doping Agency (WADA), set up in 1999, monitors and regulates the use of performance-enhancing drugs in sports worldwide through the World Anti-Doping Code.",
       "set_num": 2,
       "set_name": "Set 02"
@@ -1069,7 +1069,7 @@
       "question": "Which rule applies when a player is the final one to touch the ball before it goes out of bounds in Basketball?",
       "options": [
         "The play is restarted with a jump ball at center court.",
-        "The ball is awarded to the same team for a throw-in. -",
+        "The ball is awarded to the same team for a throw-in.",
         "The ball is awarded to the opposing team at the nearest boundary line.",
         "The play continues without interruption."
       ],
@@ -1239,12 +1239,12 @@
       "question": "Which organization, abbreviated as NADA, is responsible for monitoring and ensuring fair play in sports through anti- doping measures in India?",
       "options": [
         "National Athletic Drug Agency",
-        "National Anti-Doping Agency -",
+        "National Anti-Doping Agency",
         "National Association of Drug Analysis",
         "National Athlete Development Authority"
       ],
       "answer": "B",
-      "correct_text": "National Anti-Doping Agency -",
+      "correct_text": "National Anti-Doping Agency",
       "explanation": "NADA stands for the National Anti- Doping Agency, an autonomous body under the Ministry of Youth Affairs and Sports that plans, coordinates and monitors dope testing in Indian sports.",
       "set_num": 3,
       "set_name": "Set 03"
@@ -1444,7 +1444,7 @@
       "options": [
         "Lifting barbell from floor to overhead in one continuous motion",
         "Lifting the barbell to the shoulders before pressing overhead",
-        "A warm-up exercise before competition -",
+        "A warm-up exercise before competition",
         "A penalty given for incorrect lifting technique"
       ],
       "answer": "A",
@@ -1476,9 +1476,9 @@
       "section": "STATIC GK",
       "question": "Which Indian badminton pair won the country's first- ever Asian Games gold medal in badminton at the 2022 Asian Games?",
       "options": [
-        "PV Sindhu and Saina Nehwal ..",
+        "PV Sindhu and Saina Nehwal",
         "Satwiksairaj Rankireddy and Chirag Shetty",
-        "Lakshya Sen and HS Prannoy ..",
+        "Lakshya Sen and HS Prannoy",
         "Jwala Gutta and Ashwini Ponnappa"
       ],
       "answer": "B",
@@ -1765,13 +1765,13 @@
       "section": "STATIC GK",
       "question": "Which statement about India’s performance at the 2023 Commonwealth Youth Games in Trinbago is true?",
       "options": [
-        "India won five medals: two silver and three bronze. :",
+        "India won five medals: two silver and three bronze.",
         "India won medals only in swimming and netball.",
         "India competed in rugby sevens and beach volleyball only.",
         "Shoan Ganguly won bronze in men’s 400m individual medley swimming. 400"
       ],
       "answer": "A",
-      "correct_text": "India won five medals: two silver and three bronze. :",
+      "correct_text": "India won five medals: two silver and three bronze.",
       "explanation": "At the 2023 Commonwealth Youth Games in Trinbago (Trinidad and Tobago), India won five medals – two silver and three bronze, all in athletics and swimming.",
       "set_num": 5,
       "set_name": "Set 05"
@@ -1901,13 +1901,13 @@
       "section": "STATIC GK",
       "question": "In which city was the 2025 Men's Hockey Asia Cup held from 29 August to 7 September 2025, where India won its fourth title and secured direct qualification for the 2026 Federation Internationale de Hockey (FIH) Hockey World Cup?",
       "options": [
-        "Kalinga Stadium, Bhubaneswar ,",
-        "Major Dhyan Chand Stadium, New Delhi ,",
-        "Bihar Sports University Hockey Stadium, Rajgir ,",
-        "Birsa Munda Hockey Stadium, Rourkela ,"
+        "Kalinga Stadium, Bhubaneswar",
+        "Major Dhyan Chand Stadium, New Delhi",
+        "Bihar Sports University Hockey Stadium, Rajgir",
+        "Birsa Munda Hockey Stadium, Rourkela"
       ],
       "answer": "C",
-      "correct_text": "Bihar Sports University Hockey Stadium, Rajgir ,",
+      "correct_text": "Bihar Sports University Hockey Stadium, Rajgir",
       "explanation": "The 2025 Men's Hockey Asia Cup was held from 29 August to 7 September 2025 at the Bihar Sports University Hockey Stadium in Rajgir, Bihar, where India beat South Korea in the final to win its fourth Asia Cup title and qualify directly for the 2026 FIH Hockey World Cup.",
       "set_num": 5,
       "set_name": "Set 05"
@@ -2054,13 +2054,13 @@
       "section": "STATIC GK",
       "question": "Which venue hosted the India Open Super 750 badminton tournament held from 13-18 January 2026?",
       "options": [
-        "Indira Gandhi Arena, New Delhi ,",
-        "Babu Banarasi Das Indoor Stadium, Lucknow ,",
-        "Kanteerava Indoor Stadium, Bengaluru ,",
-        "Ganti Mohana Chandra Balayogi Indoor Stadium, Hyderabad ,"
+        "Indira Gandhi Arena, New Delhi",
+        "Babu Banarasi Das Indoor Stadium, Lucknow",
+        "Kanteerava Indoor Stadium, Bengaluru",
+        "Ganti Mohana Chandra Balayogi Indoor Stadium, Hyderabad"
       ],
       "answer": "A",
-      "correct_text": "Indira Gandhi Arena, New Delhi ,",
+      "correct_text": "Indira Gandhi Arena, New Delhi",
       "explanation": "The India Open Super 750 badminton tournament held from 13-18 January 2026 was played at the Indira Gandhi Arena in New Delhi.",
       "set_num": 5,
       "set_name": "Set 05"
@@ -2207,13 +2207,13 @@
       "section": "STATIC GK",
       "question": "At which venue was the fourth edition of the Oriental Cup football tournament held from 7–16 July 2025?",
       "options": [
-        "Salt Lake Stadium, Kolkata ,",
-        "Kalinga Stadium, Bhubaneswar ,",
-        "Dr. Ambedkar Stadium, New Delhi . ,",
-        "Jawaharlal Nehru Stadium, Kochi ,"
+        "Salt Lake Stadium, Kolkata",
+        "Kalinga Stadium, Bhubaneswar",
+        "Dr. Ambedkar Stadium, New Delhi",
+        "Jawaharlal Nehru Stadium, Kochi"
       ],
       "answer": "C",
-      "correct_text": "Dr. Ambedkar Stadium, New Delhi . ,",
+      "correct_text": "Dr. Ambedkar Stadium, New Delhi",
       "explanation": "The fourth edition of the Oriental Cup, held from 7 to 16 July 2025, was played at the Dr. Ambedkar Stadium in New Delhi.",
       "set_num": 6,
       "set_name": "Set 06"
@@ -2477,7 +2477,7 @@
       "id": "cgl26_gk_0146",
       "number": 146,
       "section": "STATIC GK",
-      "question": "Consider the following pairs of folk music traditions/ballads and their corresponding states: Which of the pairs given above is/are correctly matched?",
+      "question": "Consider the following pairs of folk music traditions/ballads and their corresponding states: 1. Jammukula : Manipur  2. Baans Geet : Chhattisgarh. Which of the pairs given above is/are correctly matched?",
       "options": [
         "1 only",
         "2 only",
@@ -2528,7 +2528,7 @@
       "id": "cgl26_gk_0149",
       "number": 149,
       "section": "STATIC GK",
-      "question": "Consider the following pairs of musicians with their associated instruments: Which of the pairs given above is/are correctly matched?",
+      "question": "Consider the following pairs of musicians with their associated instruments: 1. Ustad Amjad Ali Khan : Flute  2. N. Rajam : Violin. Which of the pairs given above is/are correctly matched?",
       "options": [
         "1 only",
         "2 only",
@@ -2545,7 +2545,7 @@
       "id": "cgl26_gk_0150",
       "number": 150,
       "section": "STATIC GK",
-      "question": "Consider the following pairs of Indian musical instruments and their types: Which of the above pairs is/are correctly matched?",
+      "question": "Consider the following pairs of Indian musical instruments and their types: 1. Chinkara : Stringed  2. Ghatam : Percussion  3. Kartal : Percussion. Which of the above pairs is/are correctly matched?",
       "options": [
         "Only 1 and 2",
         "Only 2 and 3",
@@ -2566,11 +2566,11 @@
       "options": [
         "Martial songs performed during festivals",
         "Romantic ballads of rural Rajasthan",
-        "Mystical, spiritual songs by wandering minstrels ,",
+        "Mystical, spiritual songs by wandering minstrels",
         "Narrative ballads using a bow-shaped instrument"
       ],
       "answer": "C",
-      "correct_text": "Mystical, spiritual songs by wandering minstrels ,",
+      "correct_text": "Mystical, spiritual songs by wandering minstrels",
       "explanation": "Baul songs of Bengal are mystical and spiritual songs sung by wandering minstrels, blending elements of Vaishnavism, Sufism and Sahajiya thought.",
       "set_num": 7,
       "set_name": "Set 07"
@@ -2618,7 +2618,7 @@
         "Popularizing Indian folk traditions in the West exclusively",
         "Introducing Indian classical music to Western audiences",
         "Promoting only Bollywood-style music",
-        "Declining cross-cultural collaborations -"
+        "Declining cross-cultural collaborations"
       ],
       "answer": "B",
       "correct_text": "Introducing Indian classical music to Western audiences",
@@ -2647,7 +2647,7 @@
       "id": "cgl26_gk_0156",
       "number": 156,
       "section": "STATIC GK",
-      "question": "Consider the following pairs of musicians and their associated instruments: Which of the pairs given above is/are correctly matched?",
+      "question": "Consider the following pairs of musicians and their associated instruments: 1. T.R. Mahalingam : Flute  2. Lalgudi Jayaraman : Violin. Which of the pairs given above is/are correctly matched?",
       "options": [
         "1 only",
         "2 only",
@@ -2732,7 +2732,7 @@
       "id": "cgl26_gk_0161",
       "number": 161,
       "section": "STATIC GK",
-      "question": "Consider the following pairs of folk music traditions/ballads and their corresponding states: Which of the pairs given above is/are correctly matched?",
+      "question": "Consider the following pairs of folk music/ballad traditions and their corresponding states: 1. Jammukula : Andhra Pradesh  2. Malushahi : Rajasthan. Which of the pairs given above is/are correctly matched?",
       "options": [
         "1 only",
         "2 only",
@@ -2741,7 +2741,7 @@
       ],
       "answer": "A",
       "correct_text": "1 only",
-      "explanation": "Jammukula is a folk song-ballad tradition of Andhra Pradesh, so pair 1 is correct, while Malushahi is a famous ballad of the Kumaon region of Uttarakhand, not Rajasthan.",
+      "explanation": "Jammukula is a traditional folk-ballad art form of Andhra Pradesh (Pair 1 is correct), whereas Malushahi is a famous romantic ballad of the Kumaon region of Uttarakhand, not Rajasthan (Pair 2 is incorrect).",
       "set_num": 7,
       "set_name": "Set 07"
     },
@@ -3501,7 +3501,7 @@
       "options": [
         "House Listing and Housing Census",
         "National Sample and Household Survey",
-        "Socio-Economic and Caste Census -",
+        "Socio-Economic and Caste Census",
         "Agricultural and Livestock Census"
       ],
       "answer": "A",
@@ -3839,13 +3839,13 @@
       "section": "STATIC GK",
       "question": "Who is the author of My Life as a Comrade: The Story of an Extraordinary Politician and the World That Shaped Her?",
       "options": [
-        "K.K. Shailaja with Anjali Menon .. ,",
-        "K.K. Shailaja with Priyanka Sarkar .. ,",
-        "K.K. Shailaja with Manju Sara Rajan .. ,",
-        "K.K. Shailaja with Arundhati Subramaniam .. ,"
+        "K.K. Shailaja with Anjali Menon .",
+        "K.K. Shailaja with Priyanka Sarkar .",
+        "K.K. Shailaja with Manju Sara Rajan .",
+        "K.K. Shailaja with Arundhati Subramaniam ."
       ],
       "answer": "C",
-      "correct_text": "K.K. Shailaja with Manju Sara Rajan .. ,",
+      "correct_text": "K.K. Shailaja with Manju Sara Rajan .",
       "explanation": "My Life as a Comrade is the memoir of K.K. Shailaja, the former Health Minister of Kerala, written with the journalist Manju Sara Rajan. It was published by Juggernaut Books and traces her life from a small settlement in Malabar to her role in Kerala’s health administration.",
       "set_num": 10,
       "set_name": "Set 10"
@@ -3942,7 +3942,7 @@
       "question": "Which of the following statements accurately describes the book 'Centres of Power: My Years in the Prime Minister's Office and Security Council'?",
       "options": [
         "Diplomatic memoir on India’s foreign policy",
-        "Fictional tale of post-independence politics -",
+        "Fictional tale of post-independence politics",
         "Biography of Indian Prime Ministers’ policies",
         "Collection of parliamentary speeches"
       ],
@@ -3994,7 +3994,7 @@
       "options": [
         "Forming a formal military alliance",
         "Promoting multilateral cooperation",
-        "Isolating regional powers -",
+        "Isolating regional powers",
         "Creating exclusive trade blocs"
       ],
       "answer": "B",
@@ -4028,11 +4028,11 @@
       "options": [
         "Enforcement sanctions on member states",
         "Judicial dispute settlement mechanisms",
-        "Consensus-based political declarations -",
+        "Consensus-based political declarations",
         "Legally binding treaty negotiations"
       ],
       "answer": "C",
-      "correct_text": "Consensus-based political declarations -",
+      "correct_text": "Consensus-based political declarations",
       "explanation": "BRICS is an informal grouping without a charter or secretariat. Its summits end with consensus-based declarations (e.g., Johannesburg, Kazan, Rio declarations) that are political, not legally binding.",
       "set_num": 10,
       "set_name": "Set 10"
@@ -4077,13 +4077,13 @@
       "section": "STATIC GK",
       "question": "What does BIMSTEC stand for?",
       "options": [
-        "Bay of Islands Multi-Sectoral Technical and Economic Cooperation -",
-        "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation -",
-        "Bangladesh, India, Myanmar, Sri Lanka, Thailand, Egypt, and China , , , , ,",
+        "Bay of Islands Multi-Sectoral Technical and Economic Cooperation",
+        "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+        "Bangladesh, India, Myanmar, Sri Lanka, Thailand, Egypt, and China , , , ,",
         "Bay of Bengal International Maritime Security and Trade Council"
       ],
       "answer": "B",
-      "correct_text": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation -",
+      "correct_text": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
       "explanation": "BIMSTEC stands for Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation, a regional group of seven countries around the Bay of Bengal.",
       "set_num": 10,
       "set_name": "Set 10"
@@ -4315,13 +4315,13 @@
       "section": "STATIC GK",
       "question": "Which of the following organisations is correctly matched with one of its major contributions?",
       "options": [
-        "World Wide Fund for Nature-India (WWF-India) - Conducting systematic faunal surveys in India - (WWF-India) -",
-        "Bombay Natural History Society (BNHS) - Leading wildlife research and influencing conservation policy (BNHS) -",
-        "Zoological Survey of India (ZSI) - Publishing Down To Earth magazine (ZSI) -",
-        "Centre for Science and Environment (CSE) - Managing wildlife protected-area networks (CSE) -"
+        "World Wide Fund for Nature-India (WWF-India) - Conducting systematic faunal surveys in India - (WWF-India)",
+        "Bombay Natural History Society (BNHS) - Leading wildlife research and influencing conservation policy (BNHS)",
+        "Zoological Survey of India (ZSI) - Publishing Down To Earth magazine (ZSI)",
+        "Centre for Science and Environment (CSE) - Managing wildlife protected-area networks (CSE)"
       ],
       "answer": "B",
-      "correct_text": "Bombay Natural History Society (BNHS) - Leading wildlife research and influencing conservation policy (BNHS) -",
+      "correct_text": "Bombay Natural History Society (BNHS) - Leading wildlife research and influencing conservation policy (BNHS)",
       "explanation": "The BNHS, founded in 1883 and headquartered at Hornbill House, Mumbai, is India's oldest wildlife research organisation and has strongly influenced conservation policy, including the creation of Bharatpur and Corbett protected areas.",
       "set_num": 11,
       "set_name": "Set 11"
@@ -4451,13 +4451,13 @@
       "section": "STATIC GK",
       "question": "Which of the following Urdu books and their author won the Bal Sahitya Puraskar 2025?",
       "options": [
-        "Auraq-e-Science by Abdul Ansari -- -",
-        "Qaumi Sitare by Ghazanfar Iqbal -",
-        "Abba Jaan by Raunaq Jamal -",
-        "Ummeedun Ke Phool by Habib Saifi -"
+        "Auraq-e-Science by Abdul Ansari --",
+        "Qaumi Sitare by Ghazanfar Iqbal",
+        "Abba Jaan by Raunaq Jamal",
+        "Ummeedun Ke Phool by Habib Saifi"
       ],
       "answer": "B",
-      "correct_text": "Qaumi Sitare by Ghazanfar Iqbal -",
+      "correct_text": "Qaumi Sitare by Ghazanfar Iqbal",
       "explanation": "The Sahitya Akademi’s Bal Sahitya Puraskar 2025 for Urdu was awarded to Ghazanfar Iqbal for his book Qaumi Sitare, a collection of articles written for children.",
       "set_num": 11,
       "set_name": "Set 11"
@@ -4657,11 +4657,11 @@
       "options": [
         "Strict standardization of curriculum and assessment across all states.",
         "Emphasis on rote learning and memorization of facts.",
-        "Promoting critical thinking, creativity, and conceptual understanding. ,",
+        "Promoting critical thinking, creativity, and conceptual understanding",
         "Early specialization in specific academic disciplines from the secondary level."
       ],
       "answer": "C",
-      "correct_text": "Promoting critical thinking, creativity, and conceptual understanding. ,",
+      "correct_text": "Promoting critical thinking, creativity, and conceptual understanding",
       "explanation": "NEP 2020 moves away from rote learning and emphasises critical thinking, creativity and conceptual understanding, with flexibility in subject choice and no hard separation between streams.",
       "set_num": 11,
       "set_name": "Set 11"
@@ -4689,13 +4689,13 @@
       "section": "STATIC GK",
       "question": "The \"JAM Trinity\" is often cited as a key strategy for direct benefit transfer in India. Which of the following correctly identifies the three pillars of this trinity?",
       "options": [
-        "Jan Dhan accounts, Aadhaar cards, Mobile numbers , ,",
-        "Jan Dhan accounts, Aadhaar cards, MGNREGA job cards , ,",
-        "Jan Dhan accounts, Ayushman Bharat cards, Mobile numbers , ,",
-        "Jan Dhan accounts, Aadhaar cards, PAN cards , ,"
+        "Jan Dhan accounts, Aadhaar cards, Mobile numbers ,",
+        "Jan Dhan accounts, Aadhaar cards, MGNREGA job cards ,",
+        "Jan Dhan accounts, Ayushman Bharat cards, Mobile numbers ,",
+        "Jan Dhan accounts, Aadhaar cards, PAN cards ,"
       ],
       "answer": "A",
-      "correct_text": "Jan Dhan accounts, Aadhaar cards, Mobile numbers , ,",
+      "correct_text": "Jan Dhan accounts, Aadhaar cards, Mobile numbers ,",
       "explanation": "JAM stands for Jan Dhan accounts, Aadhaar and Mobile numbers. Linking these three allows subsidies to be transferred directly into beneficiaries' bank accounts, reducing leakages.",
       "set_num": 12,
       "set_name": "Set 12"
@@ -4706,9 +4706,9 @@
       "section": "STATIC GK",
       "question": "Which government scheme aims to provide social security and pension benefits to workers in the unorganized sector?",
       "options": [
-        "Atal Pension Yojana (APY) (APY)",
+        "Atal Pension Yojana (APY)",
         "Pradhan Mantri Shram Yogi Maandhan (PMSYM) (PM-SYM)",
-        "National Pension System (NPS) (NPS)",
+        "National Pension System (NPS)",
         "Employees’ Provident Fund Organisation (EPFO) schemes (EPFO)"
       ],
       "answer": "B",
@@ -4725,7 +4725,7 @@
       "options": [
         "To provide free laptops to all school students in rural areas",
         "To develop and upgrade selected schools as model institutions showcasing NEP 2020 NEP 2020",
-        "To privatize government schools through public-private partnerships -",
+        "To privatize government schools through public-private partnerships",
         "To focus only on higher education and university reforms"
       ],
       "answer": "B",
@@ -4842,13 +4842,13 @@
       "section": "STATIC GK",
       "question": "The \"Skill India Mission\" aims to empower the youth with relevant skills. Which of the following is a key initiative or program under this mission?",
       "options": [
-        "National Rural Employment Guarantee Scheme (NREGS) (NREGS)",
+        "National Rural Employment Guarantee Scheme (NREGS)",
         "Startup India Initiative",
-        "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) (PMKVY)",
-        "Atal Innovation Mission (AIM) (AIM)"
+        "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+        "Atal Innovation Mission (AIM)"
       ],
       "answer": "C",
-      "correct_text": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) (PMKVY)",
+      "correct_text": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
       "explanation": "PMKVY is the flagship scheme of the Skill India Mission, launched in 2015 by the Ministry of Skill Development and Entrepreneurship. It provides short-term skill training, assessment and certification to youth along with a monetary reward on successful certification.",
       "set_num": 12,
       "set_name": "Set 12"
@@ -5573,13 +5573,13 @@
       "section": "ANCIENT HISTORY",
       "question": "Which of the following pairs is INCORRECTLY matched about the four Vedas?",
       "options": [
-        "Rigveda - Hymns of praise -",
-        "Yajurveda - Rituals and sacrificial prayers -",
-        "Samaveda - Philosophical teachings -",
-        "Atharvaveda - Spells to ward off evils and diseases -"
+        "Rigveda - Hymns of praise",
+        "Yajurveda - Rituals and sacrificial prayers",
+        "Samaveda - Philosophical teachings",
+        "Atharvaveda - Spells to ward off evils and diseases"
       ],
       "answer": "C",
-      "correct_text": "Samaveda - Philosophical teachings -",
+      "correct_text": "Samaveda - Philosophical teachings",
       "explanation": "The Samaveda is the Veda of melodies and chants; it contains verses meant to be sung by the udgatri priest during sacrifices and is regarded as the origin of Indian music. Philosophical teachings are found in the Upanishads and Aranyakas, not in the Samaveda, so this pair is wrongly matched.",
       "set_num": 14,
       "set_name": "Set 14"
@@ -5675,7 +5675,7 @@
       "section": "ANCIENT HISTORY",
       "question": "What archaeological evidence from the Swat Valley points to the arrival of Aryan herdsmen around 1400 BC?",
       "options": [
-        "Pre-Aryan proto-urban ruins - -",
+        "Pre-Aryan proto-urban ruins -",
         "Decorative swastika temple walls",
         "Advanced iron smelting furnaces",
         "Horse remains and burials"
@@ -5695,7 +5695,7 @@
         "The absence of iron objects",
         "The complete absence of horse and cattle remains",
         "The absence of Painted Grey Ware pottery (PGW)",
-        "The absence of multi-roomed mud structures -"
+        "The absence of multi-roomed mud structures"
       ],
       "answer": "A",
       "correct_text": "The absence of iron objects",
@@ -6304,13 +6304,13 @@
       "section": "ANCIENT HISTORY",
       "question": "What is the correct description of the Vesara style of temple architecture?",
       "options": [
-        "A fusion of Nagara and Dravidian styles, mainly in Deccan. ,",
+        "A fusion of Nagara and Dravidian styles, mainly in Deccan",
         "A Mughal adaptation of Persian domes",
         "A Buddhist style using chaityas and vihara",
         "A colonial revival seen in European churches"
       ],
       "answer": "A",
-      "correct_text": "A fusion of Nagara and Dravidian styles, mainly in Deccan. ,",
+      "correct_text": "A fusion of Nagara and Dravidian styles, mainly in Deccan",
       "explanation": "The Vesara style is a hybrid of the Nagara and Dravidian styles that developed mainly in the Deccan region under the Chalukyas, Hoysalas and Rashtrakutas.",
       "set_num": 15,
       "set_name": "Set 15"
@@ -6474,13 +6474,13 @@
       "section": "ANCIENT HISTORY",
       "question": "Which of the following best describes the principal subject matter of the Charaka Samhita?",
       "options": [
-        "Surgery, anatomy, and surgical procedures ,",
-        "Medicine, diagnosis, and internal medicine ,",
-        "Astronomy, planetary studies, and celestial observations ,",
-        "Warfare, military tactics, and strategic planning ,"
+        "Surgery, anatomy, and surgical procedures",
+        "Medicine, diagnosis, and internal medicine",
+        "Astronomy, planetary studies, and celestial observations",
+        "Warfare, military tactics, and strategic planning"
       ],
       "answer": "B",
-      "correct_text": "Medicine, diagnosis, and internal medicine ,",
+      "correct_text": "Medicine, diagnosis, and internal medicine",
       "explanation": "The Charaka Samhita is the foundational text of Ayurveda and deals with medicine, diagnosis, pathology and internal medicine (kayachikitsa). It is attributed to Charaka and later revised by Dridhabala.",
       "set_num": 16,
       "set_name": "Set 16"
@@ -6578,11 +6578,11 @@
       "options": [
         "Iqtas were hereditary while Jagirs were temporary.",
         "Jagirs were exclusively religious grants whereas Iqtas were military grants.",
-        "Iqta belonged to the Delhi Sultanate, while Jagir was prominent under the Mughals. ,",
+        "Iqta belonged to the Delhi Sultanate, while Jagir was prominent under the Mughals",
         "Both terms referred to identical institutions throughout medieval India."
       ],
       "answer": "C",
-      "correct_text": "Iqta belonged to the Delhi Sultanate, while Jagir was prominent under the Mughals. ,",
+      "correct_text": "Iqta belonged to the Delhi Sultanate, while Jagir was prominent under the Mughals",
       "explanation": "The iqta system was the central revenue arrangement of the Delhi Sultanate, in which officers (muqtis or walis) collected revenue from a territory and kept a part for themselves. The jagir system became the main feature of the Mughal Empire, where mansabdars received the revenue of assigned lands in lieu of cash salary.",
       "set_num": 16,
       "set_name": "Set 16"
@@ -6628,7 +6628,7 @@
       "question": "What did the term 'Fawazil' represent during the Sultanate period?",
       "options": [
         "Additional extra payment specially given to the nobles.",
-        "Land revenue regularly assigned in lieu of salary. -",
+        "Land revenue regularly assigned in lieu of salary.",
         "Excess amount paid to the exchequer by the Iqtadars.",
         "Illegal exactions forcibly extracted from the peasants."
       ],
@@ -6867,7 +6867,7 @@
       "options": [
         "Actual revenue collected during the year.",
         "Estimated revenue assessed from an area.",
-        "Tax-free land grant to religious institutions. -",
+        "Tax-free land grant to religious institutions.",
         "Revenue assigned to jagirdars."
       ],
       "answer": "B",
@@ -7088,11 +7088,11 @@
       "options": [
         "To increase structural weight and stability",
         "To display abundant construction materials and wealth",
-        "To filter light while providing ventilation and privacy -",
+        "To filter light while providing ventilation and privacy",
         "To determine building height and proportion"
       ],
       "answer": "C",
-      "correct_text": "To filter light while providing ventilation and privacy -",
+      "correct_text": "To filter light while providing ventilation and privacy",
       "explanation": "Jalis (perforated stone screens) filtered sunlight, allowed air to flow and gave privacy, especially in zenanas, while also adding beauty with geometric and floral patterns.",
       "set_num": 17,
       "set_name": "Set 17"
@@ -7225,7 +7225,7 @@
         "The Company fortified Calcutta without the Nawab’s permission.",
         "The Company gave asylum to Krishna Das, the son of Raj Ballabh.",
         "The Company demanded the abolition of all inland duties on the salt trade.",
-        "The Company misused its trade privileges, causing financial losses to the Nawab. ,"
+        "The Company misused its trade privileges, causing financial losses to the Nawab"
       ],
       "answer": "C",
       "correct_text": "The Company demanded the abolition of all inland duties on the salt trade.",
@@ -7256,13 +7256,13 @@
       "section": "MODERN HISTORY",
       "question": "Whose combined forces did Major Hector Munro defeat in the Battle of Buxar?",
       "options": [
-        "Mir Jafar, Shuja-ud-Daula, and Shah Alam II ,",
-        "Mir Qasim, Shuja-ud-Daula, and Shah Alam II ,",
-        "Mir Qasim, Najm-ud-Daula, and the Nizam ,",
-        "Siraj-ud-Daula, Mir Jafar, and the Marathas ,"
+        "Mir Jafar, Shuja-ud-Daula, and Shah Alam II",
+        "Mir Qasim, Shuja-ud-Daula, and Shah Alam II",
+        "Mir Qasim, Najm-ud-Daula, and the Nizam",
+        "Siraj-ud-Daula, Mir Jafar, and the Marathas"
       ],
       "answer": "B",
-      "correct_text": "Mir Qasim, Shuja-ud-Daula, and Shah Alam II ,",
+      "correct_text": "Mir Qasim, Shuja-ud-Daula, and Shah Alam II",
       "explanation": "In the Battle of Buxar (22 October 1764), Hector Munro defeated the combined armies of Mir Qasim (Bengal), Shuja-ud-Daula (Awadh) and Mughal emperor Shah Alam II.",
       "set_num": 18,
       "set_name": "Set 18"
@@ -7324,13 +7324,13 @@
       "section": "MODERN HISTORY",
       "question": "What happened to the power of Bengal between 1757 and 1765?",
       "options": [
-        "It moved gradually from the British to the Nawabs of Bengal. -",
-        "It moved gradually from the Nawabs of Bengal to the British. -",
-        "It remained gradually divided between the Nawabs of Bengal and the British. -",
-        "It moved gradually from the Nawabs of Bengal back to Mughal control. -"
+        "It moved gradually from the British to the Nawabs of Bengal.",
+        "It moved gradually from the Nawabs of Bengal to the British.",
+        "It remained gradually divided between the Nawabs of Bengal and the British.",
+        "It moved gradually from the Nawabs of Bengal back to Mughal control."
       ],
       "answer": "B",
-      "correct_text": "It moved gradually from the Nawabs of Bengal to the British. -",
+      "correct_text": "It moved gradually from the Nawabs of Bengal to the British.",
       "explanation": "Between 1757 and 1765 real power in Bengal passed from the Nawabs to the English East India Company, through the Battle of Plassey (1757), the Battle of Buxar (1764) and the grant of Diwani rights (1765).",
       "set_num": 18,
       "set_name": "Set 18"
@@ -7647,7 +7647,7 @@
       "section": "MODERN HISTORY",
       "question": "Which provision of the Regulating Act of 1773 was later found inadequate and led to the passing of the Amending Act of 1781?",
       "options": [
-        "Creation of Governor-General’s office -",
+        "Creation of Governor-General’s office",
         "Establishment of Supreme Court jurisdiction",
         "Abolition of Company trade",
         "Introduction of local self-government"
@@ -7715,13 +7715,13 @@
       "section": "MODERN HISTORY",
       "question": "By which of the following buildings is the Gothic Revival architecture introduced during British rule in India best represented ?",
       "options": [
-        "Rashtrapati Bhavan, New Delhi ,",
-        "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai ,",
-        "Gateway of India, Mumbai ,",
-        "Victoria Memorial, Kolkata ,"
+        "Rashtrapati Bhavan, New Delhi",
+        "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai",
+        "Gateway of India, Mumbai",
+        "Victoria Memorial, Kolkata"
       ],
       "answer": "B",
-      "correct_text": "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai ,",
+      "correct_text": "Chhatrapati Shivaji Maharaj Terminus (formerly Victoria Terminus), Mumbai",
       "explanation": "Chhatrapati Shivaji Maharaj Terminus, designed by F.W. Stevens and completed in 1888, is the finest example of Victorian Gothic Revival architecture blended with Indian elements.",
       "set_num": 19,
       "set_name": "Set 19"
@@ -7733,12 +7733,12 @@
       "question": "The \"Wood's Despatch\" of 1854 is considered a landmark in the history of Indian education because it:",
       "options": [
         "Advocated for the complete withdrawal of government support from education.",
-        "Proposed the establishment of universities in the presidency towns of Calcutta, Bombay, and Madras. ,",
+        "Proposed the establishment of universities in the presidency towns of Calcutta, Bombay, and Madras",
         "Recommended that Sanskrit and Persian should be the primary languages of instruction.",
         "Led to the immediate implementation of free and compulsory primary education across India."
       ],
       "answer": "B",
-      "correct_text": "Proposed the establishment of universities in the presidency towns of Calcutta, Bombay, and Madras. ,",
+      "correct_text": "Proposed the establishment of universities in the presidency towns of Calcutta, Bombay, and Madras",
       "explanation": "Wood's Despatch (1854), sent by Charles Wood, proposed universities in Calcutta, Bombay and Madras on the model of London University; these were set up in 1857.",
       "set_num": 19,
       "set_name": "Set 19"
@@ -7785,11 +7785,11 @@
       "options": [
         "The Company promptly abolished slavery under the 1811 law 1811",
         "Slavery ended through mass resistance by Indian peasants",
-        "Abolition came slowly through delayed legislation and limited enforcement -",
+        "Abolition came slowly through delayed legislation and limited enforcement",
         "Slavery was banned immediately after Britain's 1820 reforms 1820"
       ],
       "answer": "C",
-      "correct_text": "Abolition came slowly through delayed legislation and limited enforcement -",
+      "correct_text": "Abolition came slowly through delayed legislation and limited enforcement",
       "explanation": "The Company acted cautiously; the Charter Act of 1833 asked for steps against slavery, but it was abolished only by the Indian Slavery Act, 1843 (Act V) under Lord Ellenborough, and enforcement remained weak. So abolition came slowly, through delayed legislation and limited enforcement.",
       "set_num": 19,
       "set_name": "Set 19"
@@ -7987,13 +7987,13 @@
       "section": "MODERN HISTORY",
       "question": "The Cabinet Mission Plan of 1946, while rejecting an outright separate state of Pakistan, instead proposed which alternative constitutional arrangement?",
       "options": [
-        "A loose three-tier federal structure with grouped provinces -",
+        "A loose three-tier federal structure with grouped provinces",
         "Complete Dominion status without any partition",
         "Continuation of separate electorates indefinitely",
         "A unitary state with no provincial powers at all"
       ],
       "answer": "A",
-      "correct_text": "A loose three-tier federal structure with grouped provinces -",
+      "correct_text": "A loose three-tier federal structure with grouped provinces",
       "explanation": "The Cabinet Mission Plan of 1946 rejected a separate sovereign Pakistan and instead proposed a loose three-tier federal structure – a Union of India at the top with only foreign affairs, defence and communications, groups of provinces (Sections A, B and C) in the middle, and the provinces at the bottom.",
       "set_num": 19,
       "set_name": "Set 19"
@@ -8109,7 +8109,7 @@
         "Fiscal policy interventions drive growth trajectories",
         "Growth is driven by a foreign trade surplus",
         "Growth is determined by the interaction of savings and investment",
-        "Factor endowments, particularly land and labor, constrain growth possibilities , ,"
+        "Factor endowments, particularly land and labor, constrain growth possibilities ,"
       ],
       "answer": "C",
       "correct_text": "Growth is determined by the interaction of savings and investment",
@@ -8345,7 +8345,7 @@
       "question": "Which of the following factors would increase the demand for laptops and shift their demand curve to the right?",
       "options": [
         "An increase in the price of laptops",
-        "A decrease in consumer income, assuming laptops are normal goods ,",
+        "A decrease in consumer income, assuming laptops are normal goods",
         "An increase in the price of internet services used with laptops",
         "An increase in consumers' preference for online education"
       ],
@@ -8465,11 +8465,11 @@
       "options": [
         "Real GDP is calculated using current-year prices whereas nominal GDP uses base-year prices. GDP GDP",
         "Real GDP and nominal GDP always remain equal in every accounting year. GDP GDP",
-        "Real GDP removes the effect of price changes through constant-base-year prices. GDP -",
+        "Real GDP removes the effect of price changes through constant-base-year prices. GDP",
         "Real GDP excludes services while nominal GDP includes both goods and services. GDP GDP"
       ],
       "answer": "C",
-      "correct_text": "Real GDP removes the effect of price changes through constant-base-year prices. GDP -",
+      "correct_text": "Real GDP removes the effect of price changes through constant-base-year prices. GDP",
       "explanation": "Nominal GDP is valued at current prices; Real GDP is valued at constant (base-year) prices, removing the effect of price changes, so it shows the real change in output.",
       "set_num": 20,
       "set_name": "Set 20"
@@ -8684,8 +8684,8 @@
       "section": "ECONOMICS",
       "question": "Which of the following Indian institutions established during the 6th Five-Year Plan was tasked with strengthening external trade financing?",
       "options": [
-        "State Bank of India (SBI) (SBI)",
-        "Small Industries Development Bank of India (SIDBI) (SIDBI)",
+        "State Bank of India (SBI)",
+        "Small Industries Development Bank of India (SIDBI)",
         "Insurance Regulatory and Development Authority of India (IRDA)",
         "The Export-Import Bank of India (EXIM Bank) - (EXIM )"
       ],
@@ -8839,8 +8839,8 @@
       "options": [
         "M1 + savings deposits with post office savings banks M1 +",
         "M1 + net time deposits of banks M1 +",
-        "M1 - savings deposits with post office savings banks M1 -",
-        "M1 - net time deposits of banks M1 -"
+        "M1 - savings deposits with post office savings banks M1",
+        "M1 - net time deposits of banks M1"
       ],
       "answer": "A",
       "correct_text": "M1 + savings deposits with post office savings banks M1 +",
@@ -8856,8 +8856,8 @@
       "options": [
         "M1 + savings deposits with post office savings banks M1 +",
         "M1 + net time deposits of banks M1 +",
-        "M1 - savings deposits with post office savings banks M1 -",
-        "M1 - net time deposits of banks M1 -"
+        "M1 - savings deposits with post office savings banks M1",
+        "M1 - net time deposits of banks M1"
       ],
       "answer": "A",
       "correct_text": "M1 + savings deposits with post office savings banks M1 +",
@@ -8889,9 +8889,9 @@
       "question": "In money supply, M3 refers to which of the following?",
       "options": [
         "M1 + savings deposits with post office savings banks M1 +",
-        "M1 - savings deposits with post office savings banks M1 -",
+        "M1 - savings deposits with post office savings banks M1",
         "M1 + net time deposits of banks M1 +",
-        "M1 - net time deposits of banks M1 -"
+        "M1 - net time deposits of banks M1"
       ],
       "answer": "C",
       "correct_text": "M1 + net time deposits of banks M1 +",
@@ -9077,7 +9077,7 @@
       "options": [
         "Because only elected officials approve the budget",
         "Because the planning process is secretive and efficient",
-        "Because it is driven by market forces, not politics ,",
+        "Because it is driven by market forces, not politics",
         "Because it undergoes parliamentary presentation and public input"
       ],
       "answer": "D",
@@ -9092,7 +9092,7 @@
       "section": "ECONOMICS",
       "question": "In the Third Five-Year Plan, which trade policy approach was primarily adopted to enhance the nation’s foreign exchange earnings?",
       "options": [
-        "Promotion of import-intensive industries -",
+        "Promotion of import-intensive industries",
         "Trade liberalization",
         "Implementation of currency devaluation measures",
         "Export promotion"
@@ -9124,16 +9124,16 @@
       "id": "cgl26_gk_0537",
       "number": 537,
       "section": "ECONOMICS",
-      "question": "Which of the following was a specific, monitorable social target set out in India’s Eleventh Five-Year Plan (2007– 2012)?",
+      "question": "Which monetary policy instrument involves the Reserve Bank of India buying or selling government securities in the open market to regulate liquidity?",
       "options": [
-        "Reducing child malnutrition",
-        "Expanding defence production",
-        "Increasing customs revenue",
-        "Privatising public enterprises"
+        "Open Market Operations (OMO)",
+        "Cash Reserve Ratio (CRR)",
+        "Statutory Liquidity Ratio (SLR)",
+        "Moral Suasion"
       ],
       "answer": "A",
-      "correct_text": "Reducing child malnutrition",
-      "explanation": "The Eleventh Plan set a clear social target to reduce malnutrition among children in the 0–3 years age group by half. Its 27 monitorable targets also covered poverty, education, health and environment indicators.",
+      "correct_text": "Open Market Operations (OMO)",
+      "explanation": "Open Market Operations (OMO) refer to the outright purchase and sale of Government Securities (G-Secs) by the RBI to inject or absorb durable liquidity in the banking system.",
       "set_num": 22,
       "set_name": "Set 22"
     },
@@ -9145,11 +9145,11 @@
       "options": [
         "Growth with Social Justice and Regional Equality",
         "Towards Faster and More Inclusive Growth",
-        "Faster, More Inclusive and Sustainable Growth ,",
-        "Growth, Economic Stability and Self-Reliance ,"
+        "Faster, More Inclusive and Sustainable Growth",
+        "Growth, Economic Stability and Self-Reliance"
       ],
       "answer": "C",
-      "correct_text": "Faster, More Inclusive and Sustainable Growth ,",
+      "correct_text": "Faster, More Inclusive and Sustainable Growth",
       "explanation": "The Twelfth Five-Year Plan (2012–17), the last Five-Year Plan of India, was officially given the theme \"Faster, More Inclusive and Sustainable Growth\". It set a GDP growth target of 8% and laid stress on sustainability along with inclusion.",
       "set_num": 22,
       "set_name": "Set 22"
@@ -9179,7 +9179,7 @@
       "options": [
         "India consistently maintained a trade surplus driven by robust export performance",
         "Trade data is unavailable for this period",
-        "The trade balance remained neutral, with exports and imports being roughly equal ,",
+        "The trade balance remained neutral, with exports and imports being roughly equal",
         "India generally experienced trade deficits due to large- scale imports for industrialization"
       ],
       "answer": "D",
@@ -9265,7 +9265,7 @@
         "Rural development and social welfare programme",
         "Space technology development",
         "Strategic disinvestment and privatization of state-owned enterprises",
-        "Promotion of outward-looking, export-driven economic strategies , -"
+        "Promotion of outward-looking, export-driven economic strategies ,"
       ],
       "answer": "A",
       "correct_text": "Rural development and social welfare programme",
@@ -9415,13 +9415,13 @@
       "section": "ECONOMICS",
       "question": "The Global Innovation Index (GII) is published by:",
       "options": [
-        "United Nations Development Programme (UNDP) (UNDP)",
-        "World Trade Organization (WTO) (WTO)",
-        "World Intellectual Property Organization (WIPO) (WIPO)",
-        "International Monetary Fund (IMF) (IMF)"
+        "United Nations Development Programme (UNDP)",
+        "World Trade Organization (WTO)",
+        "World Intellectual Property Organization (WIPO)",
+        "International Monetary Fund (IMF)"
       ],
       "answer": "C",
-      "correct_text": "World Intellectual Property Organization (WIPO) (WIPO)",
+      "correct_text": "World Intellectual Property Organization (WIPO)",
       "explanation": "The Global Innovation Index is published annually by the World Intellectual Property Organization (WIPO), ranking economies on their innovation capabilities.",
       "set_num": 23,
       "set_name": "Set 23"
@@ -9534,13 +9534,13 @@
       "section": "ECONOMICS",
       "question": "In the calculation of the Human Development Index (HDI), purchasing power parity (PPP) is primarily used to:",
       "options": [
-        "Compare income levels across countries after accounting for differences in the cost of living -",
-        "Compare unemployment levels across countries after accounting for differences in labour-force participation -",
+        "Compare income levels across countries after accounting for differences in the cost of living",
+        "Compare unemployment levels across countries after accounting for differences in labour-force participation",
         "Compare population growth rates across countries after accounting for differences in demographic trends",
         "Compare literacy levels across countries after accounting for differences in educational systems"
       ],
       "answer": "A",
-      "correct_text": "Compare income levels across countries after accounting for differences in the cost of living -",
+      "correct_text": "Compare income levels across countries after accounting for differences in the cost of living",
       "explanation": "HDI uses GNI per capita in purchasing power parity dollars so that the income levels of different countries can be compared after adjusting for differences in the cost of living — for example, the same income buys more in India than in the United States.",
       "set_num": 23,
       "set_name": "Set 23"
@@ -9554,7 +9554,7 @@
         "Gross National Income (GNI) per capita Purchasing Power Parity (PPP) (PPP) (GNI)",
         "Gross Domestic Product (GDP) per capita Purchasing Power Parity (PPP) (PPP) (GDP)",
         "Net National Product (NNP) per capita Purchasing Power Parity (PPP) (PPP) (NNP)",
-        "Disposable income per capita Purchasing Power Parity (PPP) (PPP)"
+        "Disposable income per capita Purchasing Power Parity (PPP)"
       ],
       "answer": "A",
       "correct_text": "Gross National Income (GNI) per capita Purchasing Power Parity (PPP) (PPP) (GNI)",
@@ -10113,12 +10113,12 @@
       "question": "The economic reforms initiated in 1991 promoted which of the following policy combinations?",
       "options": [
         "Industrial licensing and import restrictions",
-        "Market based pricing and industrial dereservation -",
+        "Market based pricing and industrial dereservation",
         "Public ownership and centralised price fixation",
         "Export controls and mandatory production quotas"
       ],
       "answer": "B",
-      "correct_text": "Market based pricing and industrial dereservation -",
+      "correct_text": "Market based pricing and industrial dereservation",
       "explanation": "The 1991 reforms introduced Liberalisation, Privatisation and Globalisation (LPG). Prices were increasingly left to market forces, industrial licensing was abolished for most industries, and several sectors reserved for the public sector were de-reserved and opened to private and foreign investment.",
       "set_num": 24,
       "set_name": "Set 24"
@@ -10163,13 +10163,13 @@
       "section": "ECONOMICS",
       "question": "Which of the following areas experienced limits on public expenditure during the economic reforms introduced in India in 1991?",
       "options": [
-        "Defence, transport and communication services ,",
-        "Industry, trade and commerce ,",
-        "Education, health and rural development ,",
-        "Banking, life insurance and finance ,"
+        "Defence, transport and communication services",
+        "Industry, trade and commerce",
+        "Education, health and rural development",
+        "Banking, life insurance and finance"
       ],
       "answer": "C",
-      "correct_text": "Education, health and rural development ,",
+      "correct_text": "Education, health and rural development",
       "explanation": "To cut the fiscal deficit during the 1991 reforms, the government reduced plan and social sector spending, so education, health and rural development faced the sharpest limits on public expenditure. Defence and debt servicing absorbed a large share of the budget, leaving little for the social sector.",
       "set_num": 24,
       "set_name": "Set 24"
@@ -10214,7 +10214,7 @@
       "section": "ECONOMICS",
       "question": "Which of the following is commonly cited as a major advantage of privatisation?",
       "options": [
-        "It guarantees the achievement of all social-welfare objectives and equitable outcomes -",
+        "It guarantees the achievement of all social-welfare objectives and equitable outcomes",
         "It removes competition from the market and reduces market rivalry",
         "It eliminates every form of market failure and economic inefficiency",
         "It may improve organisational accountability and operational efficiency"
@@ -10384,13 +10384,13 @@
       "section": "ECONOMICS",
       "question": "Which structural change in the sectoral composition of India's national income is most consistent with the post-1991 reform period?",
       "options": [
-        "Decline in industry's and services' shares, rise in agriculture's share ,",
-        "Equalisation of agriculture's, industry's, and services' shares ,",
-        "Rise in agriculture's share, decline in industry's and services' shares ,",
-        "Decline in agriculture's share, rise in industry and services ,"
+        "Decline in industry's and services' shares, rise in agriculture's share",
+        "Equalisation of agriculture's, industry's, and services' shares",
+        "Rise in agriculture's share, decline in industry's and services' shares",
+        "Decline in agriculture's share, rise in industry and services"
       ],
       "answer": "D",
-      "correct_text": "Decline in agriculture's share, rise in industry and services ,",
+      "correct_text": "Decline in agriculture's share, rise in industry and services",
       "explanation": "After the 1991 reforms, the share of agriculture in national income declined steadily, while the shares of industry and especially services rose.",
       "set_num": 25,
       "set_name": "Set 25"
@@ -10522,11 +10522,11 @@
       "options": [
         "Promoting judicial review and constitutional accountability",
         "Promoting emergency governance and constitutional stability",
-        "Promoting a welfare state and socioeconomic development -",
+        "Promoting a welfare state and socioeconomic development",
         "Promoting electoral representation and constitutional participation"
       ],
       "answer": "C",
-      "correct_text": "Promoting a welfare state and socioeconomic development -",
+      "correct_text": "Promoting a welfare state and socioeconomic development",
       "explanation": "Ease of Doing Business reforms promote enterprise, investment and jobs, which serve the constitutional goal of a welfare state and socioeconomic development set out in the Directive Principles of State Policy.",
       "set_num": 25,
       "set_name": "Set 25"
@@ -10554,13 +10554,13 @@
       "section": "ECONOMICS",
       "question": "As part of the post-1991 economic reforms, what type of autonomy was granted to Maharatna, Navratna and Miniratna public sector enterprises?",
       "options": [
-        "Commercial, diplomatic and regulatory autonomy ,",
-        "Administrative, judicial and legislative autonomy ,",
-        "Financial, political and constitutional autonomy ,",
-        "Financial, managerial and operational autonomy ,"
+        "Commercial, diplomatic and regulatory autonomy",
+        "Administrative, judicial and legislative autonomy",
+        "Financial, political and constitutional autonomy",
+        "Financial, managerial and operational autonomy"
       ],
       "answer": "D",
-      "correct_text": "Financial, managerial and operational autonomy ,",
+      "correct_text": "Financial, managerial and operational autonomy",
       "explanation": "As part of the post-1991 reforms, Maharatna, Navratna and Miniratna public sector enterprises were granted greater financial, managerial and operational autonomy, allowing them to take investment and business decisions within enhanced delegated limits.",
       "set_num": 25,
       "set_name": "Set 25"
@@ -10605,8 +10605,8 @@
       "section": "ECONOMICS",
       "question": "Ease of Doing Business (EoDB) reforms seek to enhance India’s attractiveness as an investment destination for which of the following?",
       "options": [
-        "Domestic investors while excluding foreign investors ,",
-        "Foreign investors while excluding domestic investors ,",
+        "Domestic investors while excluding foreign investors",
+        "Foreign investors while excluding domestic investors",
         "Both domestic and foreign investors",
         "Government agencies rather than private investors"
       ],
@@ -10724,13 +10724,13 @@
       "section": "ECONOMICS",
       "question": "What is the primary objective of the Central Inspection System under the Business Reforms Action Plan?",
       "options": [
-        "Introduce inspection free regulatory procedures -",
+        "Introduce inspection free regulatory procedures",
         "Introduce privately managed inspection procedures",
         "Introduce more frequent inspection procedures",
-        "Introduce integrated risk based inspections -"
+        "Introduce integrated risk based inspections"
       ],
       "answer": "D",
-      "correct_text": "Introduce integrated risk based inspections -",
+      "correct_text": "Introduce integrated risk based inspections",
       "explanation": "The Central Inspection System aims to introduce integrated, risk-based inspections – joint, computer-allocated inspections based on the risk level of units – to reduce harassment and the burden on businesses.",
       "set_num": 26,
       "set_name": "Set 26"
@@ -10877,7 +10877,7 @@
       "section": "POLITY",
       "question": "Which of the following correctly describes the structure introduced by Pitt’s India Act?",
       "options": [
-        "Only the Governor-General had full authority. -",
+        "Only the Governor-General had full authority.",
         "Board of Control had three directors and reported to the Company.",
         "Board of Control included cabinet ministers and supervised Indian governance.",
         "A royal commission was sent to directly govern India."
@@ -11047,7 +11047,7 @@
       "section": "POLITY",
       "question": "The Constitution is described as:",
       "options": [
-        "A rigid, ceremonial text ,",
+        "A rigid, ceremonial text",
         "A purely legal code without moral content",
         "A moral compass and embodiment of people's aspirations",
         "A relic of colonial rule"
@@ -11168,11 +11168,11 @@
       "options": [
         "States possess a constitutional right to secede",
         "The Indian federation originated through agreement among sovereign states.",
-        "The Union is indestructible, though States may be reorganized. ,",
+        "The Union is indestructible, though States may be reorganized",
         "States have equal sovereignty with the union."
       ],
       "answer": "C",
-      "correct_text": "The Union is indestructible, though States may be reorganized. ,",
+      "correct_text": "The Union is indestructible, though States may be reorganized",
       "explanation": "Article 1 declares that \"India, that is Bharat, shall be a Union of States\". Dr. B.R. Ambedkar explained that the word \"Union\" was deliberately used to show that (i) the federation is not the result of an agreement among states and (ii) no state has the right to secede, so the Union is indestructible, although Parliament may reorganize states.",
       "set_num": 27,
       "set_name": "Set 27"
@@ -11251,7 +11251,7 @@
       "section": "POLITY",
       "question": "__________ is NOT covered under Article 20 of the Indian Constitution.",
       "options": [
-        "Protection against self-incrimination -",
+        "Protection against self-incrimination",
         "Principle of double jeopardy",
         "Principle of ex-post facto laws (ex-post facto)",
         "Principle of legitimate expectation"
@@ -11372,11 +11372,11 @@
       "options": [
         "It is impossible due to diversity.",
         "It is already fully implemented.",
-        "It requires balanced, inclusive, and gradual implementation. ,",
+        "It requires balanced, inclusive, and gradual implementation",
         "It should be rejected completely."
       ],
       "answer": "C",
-      "correct_text": "It requires balanced, inclusive, and gradual implementation. ,",
+      "correct_text": "It requires balanced, inclusive, and gradual implementation",
       "explanation": "Article 44 directs the State to endeavour to secure a Uniform Civil Code throughout the territory of India. Being a directive principle, it is not enforceable in a court but guides state policy, and its implementation must be balanced, inclusive and gradual, respecting the diversity of personal laws while protecting the rights of all sections.",
       "set_num": 27,
       "set_name": "Set 27"
@@ -12169,7 +12169,7 @@
       "section": "POLITY",
       "question": "In India, a law made by Parliament under Article 249 on a subject in the State List remains in force:",
       "options": [
-        "Permanently unless repealed by Parliament ,",
+        "Permanently unless repealed by Parliament",
         "Only during the validity of the Rajya Sabha resolution",
         "For six months after the resolution ceases to be in force",
         "Till the concerned state legislature repeals it"
@@ -12204,12 +12204,12 @@
       "question": "In India, under which situation can Parliament legislate on a subject in the State List without declaring a national emergency?",
       "options": [
         "When the Lok Sabha passes a resolution by simple majority.",
-        "Rajya Sabha passes a resolution with a two-thirds majority of members present and voting. -",
+        "Rajya Sabha passes a resolution with a two-thirds majority of members present and voting.",
         "When the President issues an ordinance.",
         "When the Supreme Court advises the union government."
       ],
       "answer": "B",
-      "correct_text": "Rajya Sabha passes a resolution with a two-thirds majority of members present and voting. -",
+      "correct_text": "Rajya Sabha passes a resolution with a two-thirds majority of members present and voting.",
       "explanation": "Under Article 249, if the Rajya Sabha passes a resolution by a two-thirds majority of members present and voting that it is necessary in the national interest, Parliament can make laws on a State List subject.",
       "set_num": 29,
       "set_name": "Set 29"
@@ -13105,12 +13105,12 @@
       "question": "Which constitutional authority in India is referred to as the “guardian of the public purse”?",
       "options": [
         "Finance Secretary",
-        "Comptroller and Auditor General (CAG) (CAG)",
-        "Governor of Reserve Bank of India (RBI) (RBI)",
-        "Attorney General of India (AG) (AG)"
+        "Comptroller and Auditor General (CAG)",
+        "Governor of Reserve Bank of India (RBI)",
+        "Attorney General of India (AG)"
       ],
       "answer": "B",
-      "correct_text": "Comptroller and Auditor General (CAG) (CAG)",
+      "correct_text": "Comptroller and Auditor General (CAG)",
       "explanation": "The Comptroller and Auditor General of India is described as the 'guardian of the public purse' because it audits all receipts and expenditure of the Union and the states and reports to Parliament.",
       "set_num": 31,
       "set_name": "Set 31"
@@ -13124,7 +13124,7 @@
         "The act would be justified only if B were armed. B",
         "The act exceeds private defence because kidnapping is not punishable by death.",
         "Private defence extends to death in kidnapping assaults.",
-        "A may only use non-lethal force unless C is actually abducted. C , A -"
+        "A may only use non-lethal force unless C is actually abducted. C , A"
       ],
       "answer": "C",
       "correct_text": "Private defence extends to death in kidnapping assaults.",
@@ -13191,11 +13191,11 @@
       "options": [
         "Only written paper records signed by parties",
         "Only electronic records generated by computers",
-        "Any matter recorded by letters, figures, marks, or electronic or digital means intended for recording matter , , ,",
+        "Any matter recorded by letters, figures, marks, or electronic or digital means intended for recording matter , ,",
         "Only officially certified records"
       ],
       "answer": "C",
-      "correct_text": "Any matter recorded by letters, figures, marks, or electronic or digital means intended for recording matter , , ,",
+      "correct_text": "Any matter recorded by letters, figures, marks, or electronic or digital means intended for recording matter , ,",
       "explanation": "Section 2(1)(d) of the BSA, 2023 defines a document as any matter expressed or described on any substance by letters, figures or marks, or by electronic or digital means, intended to be used for recording that matter. It includes electronic and digital records.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13275,12 +13275,12 @@
       "question": "A warrant is issued for execution by a private person (not a police officer). During its execution, nearby civilians voluntarily assist because the person executing the warrant is actively pursuing the accused. Which of the following statements is legally correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
         "Civilians cannot assist because only police may execute warrants.",
-        "Assistance is lawful if the person to whom the warrant is directed is near at hand and acting in execution. , ,",
+        "Assistance is lawful if the person to whom the warrant is directed is near at hand and acting in execution. ,",
         "Civilian assistance requires prior magistrate approval.",
-        "Only executive magistrates may assist in non-police warrant execution. -"
+        "Only executive magistrates may assist in non-police warrant execution."
       ],
       "answer": "B",
-      "correct_text": "Assistance is lawful if the person to whom the warrant is directed is near at hand and acting in execution. , ,",
+      "correct_text": "Assistance is lawful if the person to whom the warrant is directed is near at hand and acting in execution. ,",
       "explanation": "Under Section 34 of BNSS (old CrPC Sec. 38), when a warrant is directed to a person other than a police officer, any other person may aid in its execution if the person to whom the warrant is directed is near at hand and acting in its execution.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13294,7 +13294,7 @@
         "The regular magistrate can proceed because all judicial magistrates have concurrent jurisdiction.",
         "The regular magistrate can proceed only with sessions judge approval.",
         "The regular magistrate lacks jurisdiction if the case falls within the class assigned to the special court.",
-        "The Special Court can hear only appeals, not trials. ,"
+        "The Special Court can hear only appeals, not trials"
       ],
       "answer": "C",
       "correct_text": "The regular magistrate lacks jurisdiction if the case falls within the class assigned to the special court.",
@@ -13327,11 +13327,11 @@
       "options": [
         "A is guilty because he knowingly caused death. A",
         "A is guilty because the child did not consent. A",
-        "A is protected because the act was done in good faith for the child’s benefit with the possibility of obtaining consent. A ,",
+        "A is protected because the act was done in good faith for the child’s benefit with the possibility of obtaining consent. A",
         "A is protected only if the child survives. A"
       ],
       "answer": "C",
-      "correct_text": "A is protected because the act was done in good faith for the child’s benefit with the possibility of obtaining consent. A ,",
+      "correct_text": "A is protected because the act was done in good faith for the child’s benefit with the possibility of obtaining consent. A",
       "explanation": "This is the illustration under Section 30 of the BNS (old IPC Sec. 92): an act done in good faith for a person's benefit, without intending death, when consent cannot be obtained in time, is no offence. So A is protected.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13376,10 +13376,10 @@
       "section": "POLITY",
       "question": "What is the difference between a bailable and non- bailable offence under BNSS?",
       "options": [
-        "Non-bailable offences can be compounded by the police -",
+        "Non-bailable offences can be compounded by the police",
         "Bailable offences are not punishable",
         "Bailable offences are listed in the First Schedule",
-        "Non-bailable offences can be granted bail by any officer -"
+        "Non-bailable offences can be granted bail by any officer"
       ],
       "answer": "C",
       "correct_text": "Bailable offences are listed in the First Schedule",
@@ -13393,13 +13393,13 @@
       "section": "POLITY",
       "question": "A Sessions Judge sentences an accused to death. Before the sentence is confirmed by the High Court, the convict files an appeal, contending that the sentence is already executable because a Sessions Judge is empowered to pass “any sentence authorized by law.” Which of the following is correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
-        "Correct, because session judges possess complete sentencing authority. ,",
-        "Incorrect, because High Court must confirm all death sentences. ,",
+        "Correct, because session judges possess complete sentencing authority",
+        "Incorrect, because High Court must confirm all death sentences",
         "Correct only if the offense is against the state.",
         "Incorrect only when the trial was conducted by an additional sessions judge."
       ],
       "answer": "B",
-      "correct_text": "Incorrect, because High Court must confirm all death sentences. ,",
+      "correct_text": "Incorrect, because High Court must confirm all death sentences",
       "explanation": "A Sessions Judge may pass any sentence authorised by law, but under Section 22(2) and Section 407 of BNSS, a death sentence is subject to confirmation by the High Court and cannot be executed until confirmed. So the contention is incorrect.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13444,13 +13444,13 @@
       "section": "POLITY",
       "question": "Which of the following changes the Bharatiya Sakshya Adhiniyam (BSA), introduced in relation to electronic evidence, compared to the Indian Evidence Act?",
       "options": [
-        "Rejects metadata as hearsay -",
+        "Rejects metadata as hearsay",
         "Recognizes electronic records as equivalent to oral statements",
-        "Only printed emails are admissible -",
-        "Broadens scope to include blockchain, cloud logs, and forensic audit trails ,"
+        "Only printed emails are admissible",
+        "Broadens scope to include blockchain, cloud logs, and forensic audit trails"
       ],
       "answer": "D",
-      "correct_text": "Broadens scope to include blockchain, cloud logs, and forensic audit trails ,",
+      "correct_text": "Broadens scope to include blockchain, cloud logs, and forensic audit trails",
       "explanation": "The Bharatiya Sakshya Adhiniyam, 2023 defines \"electronic record\" very widely, so that any data, metadata, blockchain entry, cloud log or forensic audit trail generated by a computer or communication device is admissible. Thus digital evidence is no longer limited to e-mails and printouts as under the old Act.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13461,13 +13461,13 @@
       "section": "POLITY",
       "question": "A police officer receives a warrant to arrest \"R\". After conducting a reasonable inquiry and acting in good faith, he arrests S, believing S to be R. Later it is discovered that S was entirely innocent, and the warrant never applied to him. Which of the following is the most accurate legal position under the Bharatiya Nyaya Sanhita, 2023 in India?",
       "options": [
-        "The officer is liable because wrongful arrest always constitutes an offence. ,",
+        "The officer is liable because wrongful arrest always constitutes an offence",
         "The officer is protected only if the court issuing the warrant has jurisdiction.",
-        "The officer is protected because of a mistake of fact made in good faith. ,",
-        "The officer is liable because identity mistakes are mistakes of law. ,"
+        "The officer is protected because of a mistake of fact made in good faith",
+        "The officer is liable because identity mistakes are mistakes of law"
       ],
       "answer": "C",
-      "correct_text": "The officer is protected because of a mistake of fact made in good faith. ,",
+      "correct_text": "The officer is protected because of a mistake of fact made in good faith",
       "explanation": "The BNS, 2023 gives a general exception for acts done by a person who, by reason of a mistake of fact and not of law, in good faith, believes himself to be bound or justified by law to do the act. Identifying S as R after a reasonable inquiry is a mistake of fact in good faith, so the officer’s arrest is not an offence.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13478,13 +13478,13 @@
       "section": "POLITY",
       "question": "A Judicial Magistrate who was exercising jurisdiction throughout District A is transferred to an equivalent post in another area within the same State. No fresh order conferring judicial powers is issued after the transfer. Can the Magistrate continue to exercise the same judicial powers under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
-        "No, because fresh conferment is mandatory after every transfer. ,",
-        "Yes, unless the high court or state government directs otherwise. ,",
-        "Yes, but only for administrative powers, not judicial powers. , ,",
-        "No, because powers lapse automatically upon transfer. ,"
+        "No, because fresh conferment is mandatory after every transfer",
+        "Yes, unless the high court or state government directs otherwise",
+        "Yes, but only for administrative powers, not judicial powers. ,",
+        "No, because powers lapse automatically upon transfer"
       ],
       "answer": "B",
-      "correct_text": "Yes, unless the high court or state government directs otherwise. ,",
+      "correct_text": "Yes, unless the high court or state government directs otherwise",
       "explanation": "Under the BNSS, 2023, a Magistrate’s powers are attached to the office and continue to be exercisable after transfer to an equivalent post in another area of the same State, unless the High Court or the State Government directs otherwise. Fresh conferment is therefore not needed for every transfer.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13495,13 +13495,13 @@
       "section": "POLITY",
       "question": "Under the provisions of the Bharatiya Sakshya Adhiniyam 2023 in India, A is accused of committing a crime in Bengaluru. The defence proves that A was in Delhi at the exact time of commission of the crime. This fact is:",
       "options": [
-        "Relevant as a fact forming part of the same transaction ,",
+        "Relevant as a fact forming part of the same transaction",
         "Relevant as an exception under Section 10 , 10",
-        "Relevant because it is inconsistent with the fact in issue. ,",
-        "Irrelevant unless corroborated by confession ,"
+        "Relevant because it is inconsistent with the fact in issue",
+        "Irrelevant unless corroborated by confession"
       ],
       "answer": "C",
-      "correct_text": "Relevant because it is inconsistent with the fact in issue. ,",
+      "correct_text": "Relevant because it is inconsistent with the fact in issue",
       "explanation": "The fact that A was in Delhi at the time of the crime is a plea of alibi. Under the BSA, 2023 a fact is relevant if it is inconsistent with any fact in issue or relevant fact, so the alibi directly rebuts the prosecution’s claim that A committed the crime in Bengaluru.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13512,13 +13512,13 @@
       "section": "POLITY",
       "question": "An offense is punishable with imprisonment up to two years only. The prosecution treats it as a warrant case because of the seriousness of the allegations. Which of the following is legally correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
-        "It is a warrant case because seriousness determines classification. ,",
-        "It is a summons case because punishment does not exceed two years. ,",
+        "It is a warrant case because seriousness determines classification",
+        "It is a summons case because punishment does not exceed two years",
         "It becomes a warrant case if police file a charge sheet.",
         "The magistrate may classify it either way."
       ],
       "answer": "B",
-      "correct_text": "It is a summons case because punishment does not exceed two years. ,",
+      "correct_text": "It is a summons case because punishment does not exceed two years",
       "explanation": "Under the BNSS, 2023 a summons case means a case relating to an offence punishable with imprisonment not exceeding two years, while a warrant case relates to an offence punishable with death, imprisonment for life or imprisonment exceeding two years. Classification depends on the punishment prescribed, not on how serious the allegations appear.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13549,10 +13549,10 @@
         "No mercy petitions allowed post-trial",
         "The President alone decides without input from states",
         "Multiple petitions allowed across jurisdictions",
-        "Clear timelines for filing and disposal -"
+        "Clear timelines for filing and disposal"
       ],
       "answer": "D",
-      "correct_text": "Clear timelines for filing and disposal -",
+      "correct_text": "Clear timelines for filing and disposal",
       "explanation": "The BNSS, 2023 prescribes clear timelines for mercy petitions in death sentence cases — the convict may file a petition within a fixed period, the state government must forward it with its comments within a specified time, and the President or Governor must decide it within a time limit. This is meant to end the indefinite delay that led to long delays in executions.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13563,13 +13563,13 @@
       "section": "POLITY",
       "question": "A Judicial Magistrate of First Class (JMFC) sentences an accused to three years’ imprisonment (the maximum within his sentencing power) and a fine of Rs50,000. In default of payment of the fine, the court further directs that the accused shall undergo one year of imprisonment. Which of the following is most accurate under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
-        "Valid, because default imprisonment is separate from substantive punishment. ,",
-        "Invalid, because default imprisonment cannot exceed one- fourth of substantive imprisonment competence. , - -",
-        "Invalid, because a Magistrate First Class cannot award imprisonment once maximum substantive imprisonment is imposed. ,",
+        "Valid, because default imprisonment is separate from substantive punishment",
+        "Invalid, because default imprisonment cannot exceed one- fourth of substantive imprisonment competence. , -",
+        "Invalid, because a Magistrate First Class cannot award imprisonment once maximum substantive imprisonment is imposed",
         "Valid only if approved by the Sessions Court."
       ],
       "answer": "B",
-      "correct_text": "Invalid, because default imprisonment cannot exceed one- fourth of substantive imprisonment competence. , - -",
+      "correct_text": "Invalid, because default imprisonment cannot exceed one- fourth of substantive imprisonment competence. , -",
       "explanation": "Under Section 30 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly Section 65 of the CrPC), the imprisonment in default of a fine cannot exceed one-fourth of the term of imprisonment which the court is competent to inflict as punishment for the offence. Here the JMFC is competent to award up to three years, so the default imprisonment could not exceed nine months; a direction of one year is therefore invalid.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13597,13 +13597,13 @@
       "section": "POLITY",
       "question": "A is attacked by a violent mob attempting to murder him. Young children are mixed within the mob. He can save himself only by firing into the crowd, though this creates risk to the children. A fire and one child die. Which of the following is correct under the Bharatiya Nyaya Sanhita, 2023 in India?",
       "options": [
-        "A is guilty because innocent persons can never be harmed in private defence. A ,",
-        "A is guilty because children were present. A ,",
-        "A remains protected because private defence allows unavoidable risk in such assaults. A ,",
+        "A is guilty because innocent persons can never be harmed in private defence. A",
+        "A is guilty because children were present. A",
+        "A remains protected because private defence allows unavoidable risk in such assaults. A",
         "A is protected only if no innocent person is actually injured. A"
       ],
       "answer": "C",
-      "correct_text": "A remains protected because private defence allows unavoidable risk in such assaults. A ,",
+      "correct_text": "A remains protected because private defence allows unavoidable risk in such assaults. A",
       "explanation": "Under Section 34 of the Bharatiya Nyaya Sanhita, 2023 (the old Section 96 to 106 of the IPC), the right of private defence is available when a person is faced with an imminent attack. If the force used is proportionate and the risk to bystanders is unavoidable, the person acting in self-defence is protected; the harm caused to an innocent person in such a situation does not by itself make the act an offence.",
       "set_num": 32,
       "set_name": "Set 32"
@@ -13869,13 +13869,13 @@
       "section": "POLITY",
       "question": "A police inspector investigated a criminal case. Later, due to the non-availability of prosecutors, the district magistrate appoints the same inspector as assistant public prosecutor for that case. Which of the following is correct under the Bharatiya Nagarik Suraksha Sanhita, 2023 in India?",
       "options": [
-        "Valid: because an inspector satisfies the rank requirement. :",
-        "Invalid: investigating officer cannot act as assistant public prosecutor in the same case. :",
-        "Invalid: if the accused consents. :",
-        "Valid: because the appointment is temporary. :"
+        "Valid: because an inspector satisfies the rank requirement.",
+        "Invalid: investigating officer cannot act as assistant public prosecutor in the same case.",
+        "Invalid: if the accused consents.",
+        "Valid: because the appointment is temporary."
       ],
       "answer": "B",
-      "correct_text": "Invalid: investigating officer cannot act as assistant public prosecutor in the same case. :",
+      "correct_text": "Invalid: investigating officer cannot act as assistant public prosecutor in the same case.",
       "explanation": "Under the Bharatiya Nagarik Suraksha Sanhita, 2023, an officer who has investigated the case cannot be appointed as an assistant public prosecutor to conduct the prosecution in that same case, because he would be both investigator and prosecutor.",
       "set_num": 33,
       "set_name": "Set 33"
@@ -13990,11 +13990,11 @@
       "options": [
         "Only government notification is relevant.",
         "Only elderly villagers’ opinions are relevant.",
-        "Both are irrelevant because customs cannot be proved by opinion. -",
-        "Elderly villagers’ opinions are relevant as they likely know the custom. -"
+        "Both are irrelevant because customs cannot be proved by opinion.",
+        "Elderly villagers’ opinions are relevant as they likely know the custom."
       ],
       "answer": "D",
-      "correct_text": "Elderly villagers’ opinions are relevant as they likely know the custom. -",
+      "correct_text": "Elderly villagers’ opinions are relevant as they likely know the custom.",
       "explanation": "Under Section 42 of the Bharatiya Sakshya Adhiniyam, 2023 (corresponding to Section 32 of the old Evidence Act), when a court has to form an opinion on a point of general custom or right, the opinions of persons likely to know of its existence, such as elderly villagers, are relevant.",
       "set_num": 33,
       "set_name": "Set 33"
@@ -14059,7 +14059,7 @@
         "To regulate the conduct of civil trials",
         "To consolidate and amend the law relating to evidence",
         "To reform criminal sentencing procedures",
-        "To establish fast-track courts -"
+        "To establish fast-track courts"
       ],
       "answer": "B",
       "correct_text": "To consolidate and amend the law relating to evidence",
@@ -14142,7 +14142,7 @@
       "question": "What is a key difficulty in establishing efficient Alternative Dispute Resolution (ADR) processes to boost business operations in regions with fragile legal systems?",
       "options": [
         "Limited access to experienced ADR professionals and problems with enforcing arbitration rulings. ADR",
-        "Strong dependence on traditional court systems for resolving trade-related disputes. -",
+        "Strong dependence on traditional court systems for resolving trade-related disputes.",
         "Extensive use of common international arbitration standards.",
         "Widespread reliance on informal methods of conflict resolution."
       ],
@@ -14161,7 +14161,7 @@
         "Strengthening of judicial independence",
         "Weakening of minority identity politics",
         "Electoral backlash leading to legislative reversal of the judgment",
-        "Abolition of criminal maintenance laws -"
+        "Abolition of criminal maintenance laws"
       ],
       "answer": "C",
       "correct_text": "Electoral backlash leading to legislative reversal of the judgment",
@@ -14552,7 +14552,7 @@
         "Mantle convection prevents crustal vertical movement.",
         "Mountains maintain height via volcanic core pressure.",
         "Crustal sections float based on density differences.",
-        "Erosion increases the thickness of mountain roots. -"
+        "Erosion increases the thickness of mountain roots."
       ],
       "answer": "C",
       "correct_text": "Crustal sections float based on density differences.",
@@ -14923,13 +14923,13 @@
       "section": "GEOGRAPHY",
       "question": "The Union Territory of Puducherry (Pondicherry) has its territories spread across which of the following states?",
       "options": [
-        "Tamil Nadu, Andhra Pradesh, and Maharashtra ,",
-        "Tamil Nadu, Karnataka, and Kerala ,",
-        "Tamil Nadu, Kerala, and Andhra Pradesh ,",
-        "Tamil Nadu, Karnataka, and Goa ,"
+        "Tamil Nadu, Andhra Pradesh, and Maharashtra",
+        "Tamil Nadu, Karnataka, and Kerala",
+        "Tamil Nadu, Kerala, and Andhra Pradesh",
+        "Tamil Nadu, Karnataka, and Goa"
       ],
       "answer": "C",
-      "correct_text": "Tamil Nadu, Kerala, and Andhra Pradesh ,",
+      "correct_text": "Tamil Nadu, Kerala, and Andhra Pradesh",
       "explanation": "The Union Territory of Puducherry consists of four non-contiguous regions – Puducherry and Karaikal in Tamil Nadu, Mahe in Kerala and Yanam in Andhra Pradesh.",
       "set_num": 36,
       "set_name": "Set 36"
@@ -15009,7 +15009,7 @@
       "question": "Which two geological zones are separated by the Main Central Thrust?",
       "options": [
         "Plains and Shiwaliks",
-        "Greater Himalayas and Trans-Himalayas -",
+        "Greater Himalayas and Trans-Himalayas",
         "Greater and Lesser Himalayas",
         "Shiwaliks and Lesser Himalayas"
       ],
@@ -15263,13 +15263,13 @@
       "section": "GEOGRAPHY",
       "question": "The river Barak is an important river of:",
       "options": [
-        "Manipur, Mizoram, and Assam ,",
-        "Assam, Tripura and Manipur ,",
-        "Nagaland, Arunachal Pradesh and Assam ,",
-        "Tripura, Nagaland and Assam ,"
+        "Manipur, Mizoram, and Assam",
+        "Assam, Tripura and Manipur",
+        "Nagaland, Arunachal Pradesh and Assam",
+        "Tripura, Nagaland and Assam"
       ],
       "answer": "A",
-      "correct_text": "Manipur, Mizoram, and Assam ,",
+      "correct_text": "Manipur, Mizoram, and Assam",
       "explanation": "The Barak rises in the Manipur hills, flows through Mizoram and southern Assam, and then enters Bangladesh as the Surma-Kushiyara.",
       "set_num": 36,
       "set_name": "Set 36"
@@ -15382,13 +15382,13 @@
       "section": "GEOGRAPHY",
       "question": "Through which group of Indian states does the River Kaveri flow?",
       "options": [
-        "Madhya Pradesh, Maharashtra, and Gujarat ,",
-        "Bihar, Odisha, and West Bengal ,",
-        "Madhya Pradesh, Gujarat, and Rajasthan ,",
-        "Karnataka, Kerala, and Tamil Nadu ,"
+        "Madhya Pradesh, Maharashtra, and Gujarat",
+        "Bihar, Odisha, and West Bengal",
+        "Madhya Pradesh, Gujarat, and Rajasthan",
+        "Karnataka, Kerala, and Tamil Nadu"
       ],
       "answer": "D",
-      "correct_text": "Karnataka, Kerala, and Tamil Nadu ,",
+      "correct_text": "Karnataka, Kerala, and Tamil Nadu",
       "explanation": "The Kaveri rises at Talakaveri in the Brahmagiri hills of Kodagu district, Karnataka, and flows through Karnataka and Tamil Nadu, with a short course along the Kerala border in its upper reaches.",
       "set_num": 37,
       "set_name": "Set 37"
@@ -15570,7 +15570,7 @@
       "question": "In a tropical evergreen forest, vegetation on the forest floor is generally sparse mainly because:",
       "options": [
         "The soil lacks nutrients due to heavy rainfall.",
-        "Herbivores consume most ground vegetation. -",
+        "Herbivores consume most ground vegetation.",
         "Dense canopy blocks sunlight.",
         "High humidity inhibits seed germination."
       ],
@@ -16060,16 +16060,16 @@
       "id": "cgl26_gk_0945",
       "number": 945,
       "section": "GEOGRAPHY",
-      "question": "Which is NOT a major thermal power station in India?",
+      "question": "Which water channel separates the Andaman Islands in the north from the Nicobar Islands in the south in the Bay of Bengal?",
       "options": [
-        "Vijayawada",
-        "Nashik",
-        "Sabarmati",
-        "Tarapur"
+        "Nine Degree Channel",
+        "Eight Degree Channel",
+        "Duncan Passage",
+        "Ten Degree Channel"
       ],
       "answer": "D",
-      "correct_text": "Tarapur",
-      "explanation": "Tarapur, in Palghar district of Maharashtra, is a nuclear power station and not a thermal one. Vijayawada (Dr. Narla Tata Rao Thermal Power Station), Nashik and Sabarmati are coal-based thermal power stations, so Tarapur is the odd one out.",
+      "correct_text": "Ten Degree Channel",
+      "explanation": "The Ten Degree Channel (along 10° N latitude) separates Little Andaman from Car Nicobar (Andaman and Nicobar Islands). Duncan Passage lies between South Andaman and Little Andaman; Eight Degree separates Minicoy from Maldives; Nine Degree separates Minicoy from Lakshadweep.",
       "set_num": 38,
       "set_name": "Set 38"
     },
@@ -16504,13 +16504,13 @@
       "section": "GEOGRAPHY",
       "question": "Which of the following correctly identifies speech area overlap between Dravidian and Indo-Aryan groups?",
       "options": [
-        "Bihar appears in both Dravidian and Indo-Aryan lists -",
-        "Kerala appears in both Dravidian and Sino-Tibetan lists -",
-        "Assam appears in both Austric and Indo-Aryan lists -",
+        "Bihar appears in both Dravidian and Indo-Aryan lists",
+        "Kerala appears in both Dravidian and Sino-Tibetan lists",
+        "Assam appears in both Austric and Indo-Aryan lists",
         "Tamil Nadu appears in both Austric and Dravidian lists"
       ],
       "answer": "A",
-      "correct_text": "Bihar appears in both Dravidian and Indo-Aryan lists -",
+      "correct_text": "Bihar appears in both Dravidian and Indo-Aryan lists",
       "explanation": "In the NCERT classification of Indian languages, Bihar is listed under the North Dravidian sub- group (Kurukh/Oraon, Malto) and also under Indo-Aryan (Bhojpuri, Maithili, Magahi). So Bihar is the area of overlap between the two groups.",
       "set_num": 39,
       "set_name": "Set 39"
@@ -16589,13 +16589,13 @@
       "section": "GEOGRAPHY",
       "question": "Literacy is considered essential for human development because it enables people to:",
       "options": [
-        "Acquire industrial knowledge, skills, and awareness ,",
-        "Acquire import related knowledge, skills, and awareness - ,",
-        "Acquire knowledge, skills, and awareness ,",
-        "Acquire taxation related knowledge, skills, and awareness - ,"
+        "Acquire industrial knowledge, skills, and awareness",
+        "Acquire import related knowledge, skills, and awareness -",
+        "Acquire knowledge, skills, and awareness",
+        "Acquire taxation related knowledge, skills, and awareness -"
       ],
       "answer": "C",
-      "correct_text": "Acquire knowledge, skills, and awareness ,",
+      "correct_text": "Acquire knowledge, skills, and awareness",
       "explanation": "Literacy helps people acquire knowledge, skills and awareness in general, which widens their choices and capabilities – the core idea of human development.",
       "set_num": 40,
       "set_name": "Set 40"
@@ -16674,7 +16674,7 @@
       "section": "GEOGRAPHY",
       "question": "Which of the following statements is INCORRECT with reference to the development of ports in India?",
       "options": [
-        "The policies of major ports are decided by the Central Government where whereas the policy of minor ports is decided by State Governments. ,",
+        "The policies of major ports are decided by the Central Government where whereas the policy of minor ports is decided by State Governments",
         "Major ports handle more than 75% of the country's total port traffic. 75%",
         "The Major ports are used to handle only international cargo.",
         "Many ports of India went to Pakistan after partition."
@@ -17627,7 +17627,7 @@
       "question": "In the moving boundary method used to determine an ion’s transport number, what is the primary purpose of adding an indicator electrolyte to the principal electrolyte?",
       "options": [
         "To increase the conductivity of the solution",
-        "To ensure complete dissociation of the principal electrolyte -",
+        "To ensure complete dissociation of the principal electrolyte",
         "To form a sharp and visible boundary for measuring ion migration",
         "To prevent current flow through the cell"
       ],
@@ -18001,7 +18001,7 @@
       "question": "Which process is most directly responsible for the majority of cancer-related deaths?",
       "options": [
         "Increased local proliferation of tumor cells",
-        "Loss of cell cycle checkpoints in dividing cells -",
+        "Loss of cell cycle checkpoints in dividing cells",
         "Formation of metastases in distant organs",
         "Formation of benign tumor masses in primary tissue"
       ],
@@ -18224,10 +18224,10 @@
         "Robotic lunar excavation",
         "Underwater satellite deployment",
         "Deep space communication",
-        "Reusable space launch vehicles :"
+        "Reusable space launch vehicles"
       ],
       "answer": "D",
-      "correct_text": "Reusable space launch vehicles :",
+      "correct_text": "Reusable space launch vehicles",
       "explanation": "RLV-TD stands for Reusable Launch Vehicle – Technology Demonstrator. It tests the technologies needed for a reusable launch vehicle that can cut the cost of access to space.",
       "set_num": 43,
       "set_name": "Set 43"
@@ -18238,10 +18238,10 @@
       "section": "BIOLOGY",
       "question": "Which ISRO launch vehicle is being upgraded with the Semicryogenic Engine (SE2000)?",
       "options": [
-        "Polar Satellite Launch Vehicle (PSLV) (PSLV)",
-        "Geosynchronous Satellite Launch Vehicle (GSLV Mk II) (GSLV Mk II)",
+        "Polar Satellite Launch Vehicle (PSLV)",
+        "Geosynchronous Satellite Launch Vehicle (GSLV Mk II)",
         "Launch Vehicle Mark-3 (LVM3) -3 (LVM3)",
-        "Small Satellite Launch Vehicle (SSLV) (SSLV)"
+        "Small Satellite Launch Vehicle (SSLV)"
       ],
       "answer": "C",
       "correct_text": "Launch Vehicle Mark-3 (LVM3) -3 (LVM3)",
@@ -18308,11 +18308,11 @@
       "options": [
         "Designed exclusively for crewed space missions",
         "Specialized in launching satellites only into geostationary orbit",
-        "Able to deploy several satellites into distinct orbits within one launch. -",
+        "Able to deploy several satellites into distinct orbits within one launch.",
         "Requires nuclear propulsion for upper stage separation"
       ],
       "answer": "C",
-      "correct_text": "Able to deploy several satellites into distinct orbits within one launch. -",
+      "correct_text": "Able to deploy several satellites into distinct orbits within one launch.",
       "explanation": "PSLV is ISRO's versatile \"workhorse\". Its restartable fourth stage lets it place several satellites into different orbits in a single launch.",
       "set_num": 44,
       "set_name": "Set 44"
@@ -18748,13 +18748,13 @@
       "section": "BIOLOGY",
       "question": "What is the full form of ISRO’s “NAVIC” system?",
       "options": [
-        "Navigation India for Communication (Navigation India for Communication)",
-        "Navigation with Indian Constellation (Navigation with Indian Constellation)",
-        "National Indian Vehicular Information Control (National Indian Vehicular Information Control)",
-        "Navigational Indian Vehicle Intelligence Center (Navigational Indian Vehicle Intelligence Center)"
+        "Navigation India for Communication",
+        "Navigation with Indian Constellation",
+        "National Indian Vehicular Information Control",
+        "Navigational Indian Vehicle Intelligence Center"
       ],
       "answer": "B",
-      "correct_text": "Navigation with Indian Constellation (Navigation with Indian Constellation)",
+      "correct_text": "Navigation with Indian Constellation",
       "explanation": "NavIC stands for 'Navigation with Indian Constellation', India's regional satellite navigation system built by ISRO, earlier known as IRNSS (Indian Regional Navigation Satellite System).",
       "set_num": 45,
       "set_name": "Set 45"
@@ -19005,11 +19005,11 @@
       "options": [
         "Completely fail to generate electricity and provide irrigation benefits.",
         "Improve agricultural productivity and generate electricity without causing ecological damage.",
-        "Promote economic growth while causing ecological and social disruption. ,",
+        "Promote economic growth while causing ecological and social disruption",
         "Reduce irrigation efficiency and limit water availability in all regions."
       ],
       "answer": "C",
-      "correct_text": "Promote economic growth while causing ecological and social disruption. ,",
+      "correct_text": "Promote economic growth while causing ecological and social disruption",
       "explanation": "Large dams create a development paradox because they promote economic growth through irrigation, hydropower and flood control, but also cause ecological damage and social displacement.",
       "set_num": 45,
       "set_name": "Set 45"
@@ -19088,13 +19088,13 @@
       "section": "BIOLOGY",
       "question": "Which of the following strategies is the most ecologically sustainable for long-term water-resource management?",
       "options": [
-        "Mega-dam construction, river diversion, and centralised water storage. - ,",
-        "Groundwater extraction, deep-well expansion, and emergency pumping. ,",
-        "Rainwater harvesting, afforestation, and local catchment management. ,",
-        "Canal expansion, cash-crop irrigation, and increased water diversion. ,"
+        "Mega-dam construction, river diversion, and centralised water storage. -",
+        "Groundwater extraction, deep-well expansion, and emergency pumping",
+        "Rainwater harvesting, afforestation, and local catchment management",
+        "Canal expansion, cash-crop irrigation, and increased water diversion"
       ],
       "answer": "C",
-      "correct_text": "Rainwater harvesting, afforestation, and local catchment management. ,",
+      "correct_text": "Rainwater harvesting, afforestation, and local catchment management",
       "explanation": "Rainwater harvesting, afforestation and local catchment management are the most ecologically sustainable strategies, because they recharge groundwater, reduce run-off, restore the local water cycle and use decentralised, low-impact methods.",
       "set_num": 45,
       "set_name": "Set 45"
@@ -19275,13 +19275,13 @@
       "section": "BIOLOGY",
       "question": "A wetland ecosystem is invaded by aquatic weeds after nutrient enrichment from fertilizers. Which sequence correctly describes the ecological process?",
       "options": [
-        "Oxygen enrichment, fish proliferation, reduced decomposition, algal decline , , ,",
-        "Nutrient loading, eutrophication, oxygen depletion, aquatic mortality , , ,",
-        "Weed invasion, salinity increase, coral bleaching, reef degradation , , ,",
-        "Nutrient reduction, increased decomposition, oxygen depletion, fish extinction , , ,"
+        "Oxygen enrichment, fish proliferation, reduced decomposition, algal decline , ,",
+        "Nutrient loading, eutrophication, oxygen depletion, aquatic mortality , ,",
+        "Weed invasion, salinity increase, coral bleaching, reef degradation , ,",
+        "Nutrient reduction, increased decomposition, oxygen depletion, fish extinction , ,"
       ],
       "answer": "B",
-      "correct_text": "Nutrient loading, eutrophication, oxygen depletion, aquatic mortality , , ,",
+      "correct_text": "Nutrient loading, eutrophication, oxygen depletion, aquatic mortality , ,",
       "explanation": "Fertilizer runoff causes nutrient loading (mainly nitrogen and phosphorus), leading to eutrophication, excessive algal growth, oxygen depletion as algae decompose, and finally mortality of aquatic organisms.",
       "set_num": 46,
       "set_name": "Set 46"
@@ -19327,12 +19327,12 @@
       "question": "Which of the following is a major cause of amphibian decline in India?",
       "options": [
         "Expansion of natural wetlands and suitable habitats",
-        "Habitat loss, climate change and environmental pollution ,",
+        "Habitat loss, climate change and environmental pollution",
         "Increased breeding habitats and resource availability",
         "Absence of invasive species and ecological competition"
       ],
       "answer": "B",
-      "correct_text": "Habitat loss, climate change and environmental pollution ,",
+      "correct_text": "Habitat loss, climate change and environmental pollution",
       "explanation": "The major causes of amphibian decline in India are habitat loss and fragmentation, climate change, pollution, pesticide run-off and disease, along with invasive species.",
       "set_num": 46,
       "set_name": "Set 46"
@@ -19377,7 +19377,7 @@
       "section": "BIOLOGY",
       "question": "Which statement best distinguishes ecosystem diversity from species diversity.",
       "options": [
-        "Ecosystem diversity measures aquatic habitats and water- based processes. -",
+        "Ecosystem diversity measures aquatic habitats and water- based processes.",
         "Species diversity includes different species and their relative abundance.",
         "Ecosystem diversity includes varied habitats and ecological processes.",
         "Species diversity is unrelated to ecological interactions and ecosystem functions."
@@ -19768,13 +19768,13 @@
       "section": "BIOLOGY",
       "question": "Which of the following statements is CORRECT about 'Deepor Beel'?",
       "options": [
-        "It is a man made lake located in the state of Assam. -",
+        "It is a man made lake located in the state of Assam.",
         "It is located in former channel of the Manas River.",
-        "The Kalmani and Basistha rivers are their main water sources. -",
+        "The Kalmani and Basistha rivers are their main water sources.",
         "It is a wetland that is being considered for Ramsar site designation."
       ],
       "answer": "C",
-      "correct_text": "The Kalmani and Basistha rivers are their main water sources. -",
+      "correct_text": "The Kalmani and Basistha rivers are their main water sources.",
       "explanation": "Deepor Beel, a major wetland near Guwahati, is fed mainly by the Kalmani and Basistha rivers along with the Brahmaputra, which makes statement (3) the correct one.",
       "set_num": 47,
       "set_name": "Set 47"
@@ -19786,12 +19786,12 @@
       "question": "Which of the following situations most clearly demonstrates environmental injustice?",
       "options": [
         "Urban communities depending on rivers while receiving adequate water supplies",
-        "Tribal communities disproportionately displaced by dams despite limited benefits ,",
+        "Tribal communities disproportionately displaced by dams despite limited benefits",
         "Increased hydropower generation in industrial regions",
         "Farming communities adopting drip irrigation to conserve water"
       ],
       "answer": "B",
-      "correct_text": "Tribal communities disproportionately displaced by dams despite limited benefits ,",
+      "correct_text": "Tribal communities disproportionately displaced by dams despite limited benefits",
       "explanation": "Environmental injustice occurs when the costs of environmental projects fall disproportionately on poor and marginalised communities who receive few benefits; the displacement of tribal communities by dams with limited benefit to them is the clearest example.",
       "set_num": 47,
       "set_name": "Set 47"
@@ -19871,12 +19871,12 @@
       "question": "What does IMEC stand for?",
       "options": [
         "Indian Maritime Economic Council",
-        "India-Middle East-Europe Economic Corridor - -",
+        "India-Middle East-Europe Economic Corridor -",
         "International Monetary Economic Committee",
-        "Indo-Mediterranean Export Corporation -"
+        "Indo-Mediterranean Export Corporation"
       ],
       "answer": "B",
-      "correct_text": "India-Middle East-Europe Economic Corridor - -",
+      "correct_text": "India-Middle East-Europe Economic Corridor -",
       "explanation": "IMEC stands for India-Middle East- Europe Economic Corridor, announced on the sidelines of the G20 New Delhi Summit (September 2023).",
       "set_num": 47,
       "set_name": "Set 47"
@@ -19941,10 +19941,10 @@
         "Cancer Moonshot – Maritime security –",
         "MAITRI – Port construction –",
         "QUIN – Foreign policy doctrine QUIN –",
-        "Digital Public Infrastructure – Fintech interoperability – -"
+        "Digital Public Infrastructure – Fintech interoperability –"
       ],
       "answer": "D",
-      "correct_text": "Digital Public Infrastructure – Fintech interoperability – -",
+      "correct_text": "Digital Public Infrastructure – Fintech interoperability –",
       "explanation": "The Quad's work on Digital Public Infrastructure focuses on fintech and payment interoperability in the Indo-Pacific. Cancer Moonshot is a health initiative and MAITRI is a maritime training initiative, so the other pairs are wrong.",
       "set_num": 47,
       "set_name": "Set 47"
@@ -19989,13 +19989,13 @@
       "section": "CURRENT AFFAIRS",
       "question": "Which concept is most closely associated with the strategic vision of the Quadrilateral Security Dialogue (QUAD)?",
       "options": [
-        "Free and Open Indo-Pacific -",
+        "Free and Open Indo-Pacific",
         "Continental Security and Land Bloc",
         "Atlantic Partnership and North Atlantic Treaty Organization (NATO) Framework",
         "Eurasian Integration and Continental Order"
       ],
       "answer": "A",
-      "correct_text": "Free and Open Indo-Pacific -",
+      "correct_text": "Free and Open Indo-Pacific",
       "explanation": "The Quad, comprising India, the United States, Japan and Australia, is built around the vision of a free, open, inclusive and rules-based Indo- Pacific — a concept that rejects coercion in the maritime domain and upholds freedom of navigation.",
       "set_num": 48,
       "set_name": "Set 48"
@@ -20024,12 +20024,12 @@
       "question": "The India-Middle East-Europe Economic Corridor (IMEC) initiative reflects India's broader foreign-policy approach of:",
       "options": [
         "Military expansionism and defence dominance",
-        "Multi-alignment and connectivity diplomacy -",
+        "Multi-alignment and connectivity diplomacy",
         "Continental withdrawal and regional disengagement",
         "Strategic isolationism and diplomatic non-engagement"
       ],
       "answer": "B",
-      "correct_text": "Multi-alignment and connectivity diplomacy -",
+      "correct_text": "Multi-alignment and connectivity diplomacy",
       "explanation": "IMEC reflects India's policy of multi- alignment: it brings together the United States, the European Union, France, Germany, Italy, Saudi Arabia and the UAE along with India to build a rail and shipping corridor.",
       "set_num": 48,
       "set_name": "Set 48"
@@ -20058,7 +20058,7 @@
       "question": "The \"Strengthening the Quad Act\" passed by the U.S. House in 2024 primarily aimed at:",
       "options": [
         "Establishing a NATO-like military pact",
-        "Banning trade with non-Quad nations -",
+        "Banning trade with non-Quad nations",
         "Formalizing coordination in innovation and security",
         "Dissolving AUKUS in favor of Quad AUKUS"
       ],
@@ -20720,7 +20720,7 @@
       "section": "CURRENT AFFAIRS",
       "question": "Which Indian Air Force officer has been appointed to take charge as the new Vice-Chief of the Air Staff (VCAS) in July 2026?",
       "options": [
-        "Air Marshal R.K. Singh ..",
+        "Air Marshal R.K. Singh",
         "Air Marshal Ashutosh Dixit",
         "Air Marshal Amar Preet Singh",
         "Air Marshal Manavendra Singh"
@@ -20739,7 +20739,7 @@
       "options": [
         "Chief Information Commissioner (CIC) of India (CIC)",
         "Central Vigilance Commissioner (CVC) of India (CVC)",
-        "Director of Central Bureau of Investigation (CBI) (CBI)",
+        "Director of Central Bureau of Investigation (CBI)",
         "Director of Enforcement in India"
       ],
       "answer": "B",
@@ -20806,12 +20806,12 @@
       "question": "In July 2025, Parag Jain assumed charge as the head of which external intelligence agency of India?",
       "options": [
         "Intelligence Bureau (IB)",
-        "Research and Analysis Wing (R&AW) (R&AW)",
-        "Defense Intelligence Agency (DIA) (DIA)",
-        "National Technical Research Organisation (NTRO) (NTRO)"
+        "Research and Analysis Wing (R&AW)",
+        "Defense Intelligence Agency (DIA)",
+        "National Technical Research Organisation (NTRO)"
       ],
       "answer": "B",
-      "correct_text": "Research and Analysis Wing (R&AW) (R&AW)",
+      "correct_text": "Research and Analysis Wing (R&AW)",
       "explanation": "In July 2025, Parag Jain assumed charge as the Secretary, Research and Analysis Wing (R&AW), India's external intelligence agency.",
       "set_num": 49,
       "set_name": "Set 49"
@@ -20840,12 +20840,12 @@
       "question": "In India, which position is held by Dr. V. Anantha Nageswaran, who authored and released the Economic Survey 2025-26 in early 2026?",
       "options": [
         "Finance Secretary",
-        "Chief Economic Adviser (CEA) (CEA)",
-        "Governor of the Reserve Bank of India (RBI) (RBI)",
+        "Chief Economic Adviser (CEA)",
+        "Governor of the Reserve Bank of India (RBI)",
         "Chief Executive Officer of the National Institution for Transforming India (NITI Aayog)"
       ],
       "answer": "B",
-      "correct_text": "Chief Economic Adviser (CEA) (CEA)",
+      "correct_text": "Chief Economic Adviser (CEA)",
       "explanation": "Dr. V. Anantha Nageswaran is the Chief Economic Adviser to the Government of India and, as head of the Economic Division of the Finance Ministry, authors and releases the annual Economic Survey, including the 2025-26 Survey.",
       "set_num": 50,
       "set_name": "Set 50"
@@ -20975,13 +20975,13 @@
       "section": "CURRENT AFFAIRS",
       "question": "As of 2026, M. Jagadesh Kumar completed his tenure as the head of which statutory education body in India?",
       "options": [
-        "Jawaharlal Nehru University (JNU) (JNU)",
-        "University Grants Commission (UGC) (UGC)",
+        "Jawaharlal Nehru University (JNU)",
+        "University Grants Commission (UGC)",
         "National Council of Educational Research and Training (NCERT)",
-        "Indira Gandhi National Open University (IGNOU) (IGNOU)"
+        "Indira Gandhi National Open University (IGNOU)"
       ],
       "answer": "B",
-      "correct_text": "University Grants Commission (UGC) (UGC)",
+      "correct_text": "University Grants Commission (UGC)",
       "explanation": "M. Jagadesh Kumar served as the Chairman of the University Grants Commission (UGC) from February 2022 and completed his tenure in 2026, having earlier been Vice-Chancellor of JNU.",
       "set_num": 50,
       "set_name": "Set 50"
@@ -20993,12 +20993,12 @@
       "question": "In 2024, former Union Health Secretary of India Preeti Sudan was appointed to which position?",
       "options": [
         "Member of NITI (National Institution for Transforming India) Aayog",
-        "Chairperson of Union Public Service Commission (UPSC) (UPSC)",
+        "Chairperson of Union Public Service Commission (UPSC)",
         "Secretary to the President of India",
-        "Chairperson of Food Safety and Standards Authority of India (FSSAI) (FSSAI)"
+        "Chairperson of Food Safety and Standards Authority of India (FSSAI)"
       ],
       "answer": "B",
-      "correct_text": "Chairperson of Union Public Service Commission (UPSC) (UPSC)",
+      "correct_text": "Chairperson of Union Public Service Commission (UPSC)",
       "explanation": "In 2024, former Union Health Secretary Preeti Sudan was appointed Chairperson of the Union Public Service Commission (UPSC), succeeding Manoj Soni.",
       "set_num": 50,
       "set_name": "Set 50"
@@ -21622,12 +21622,12 @@
       "question": "Which of the following organizations is an official publishing partner of the World Happiness Report?",
       "options": [
         "Organization for Economic Cooperation and Development (OECD)",
-        "United Nations Sustainable Development Solutions Network (UN SDSN) (UN SDSN)",
-        "World Trade Organization (WTO) (WTO)",
+        "United Nations Sustainable Development Solutions Network (UN SDSN)",
+        "World Trade Organization (WTO)",
         "United Nations Educational, Scientific and Cultural Org , (UNESCO)"
       ],
       "answer": "B",
-      "correct_text": "United Nations Sustainable Development Solutions Network (UN SDSN) (UN SDSN)",
+      "correct_text": "United Nations Sustainable Development Solutions Network (UN SDSN)",
       "explanation": "The UN Sustainable Development Solutions Network (UN SDSN) is one of the official publishing partners of the World Happiness Report, along with Gallup and the Oxford Wellbeing Research Centre.",
       "set_num": 51,
       "set_name": "Set 51"
@@ -21658,7 +21658,7 @@
         "Whether a person has relatives or friends to count on in times of trouble",
         "The average size of a person’s family",
         "The amount spent by the government on welfare programmes",
-        "The availability of assistance from non-governmental organizations -"
+        "The availability of assistance from non-governmental organizations"
       ],
       "answer": "A",
       "correct_text": "Whether a person has relatives or friends to count on in times of trouble",
@@ -21774,10 +21774,10 @@
       "section": "CURRENT AFFAIRS",
       "question": "Which government initiative primarily focuses on improving the nutritional outcomes for children, pregnant women, and lactating mothers?",
       "options": [
-        "National Health Mission (NHM) (NHM)",
+        "National Health Mission (NHM)",
         "Integrated Child Development Services (ICDS) Scheme (ICDS)",
         "Poshan Abhiyaan (National Nutrition Mission)",
-        "Pradhan Mantri Matru Vandana Yojana (PMMVY) (PMMVY)"
+        "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
       ],
       "answer": "C",
       "correct_text": "Poshan Abhiyaan (National Nutrition Mission)",
@@ -21808,9 +21808,9 @@
       "section": "CURRENT AFFAIRS",
       "question": "Which of the following Government of India missions primarily aims to improve water-supply, sewerage, and septage-management infrastructure in urban areas?",
       "options": [
-        "Pradhan Mantri Gram Sadak Yojana (PMGSY) (PMGSY)",
-        "National Solar Mission (NSM) (NSM)",
-        "Deendayal Antyodaya Yojana-National Urban Livelihoods Mission (DAY-NULM) -",
+        "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+        "National Solar Mission (NSM)",
+        "Deendayal Antyodaya Yojana-National Urban Livelihoods Mission (DAY-NULM)",
         "Atal Mission for Rejuvenation and Urban Transformation (AMRUT)"
       ],
       "answer": "D",
@@ -21893,7 +21893,7 @@
       "section": "CURRENT AFFAIRS",
       "question": "Which specific metric is used to track progress and ensure accountability for the 100 districts covered under the PM Dhan-Dhaanya Krishi Yojana (PMDDKY) in India?",
       "options": [
-        "Consumer Price Index (CPI) (CPI)",
+        "Consumer Price Index (CPI)",
         "Fiscal Deficit ratio",
         "District-level Key Performance Indicators (KPI) - (KPI)",
         "Gross Domestic Product (GDP) deflator (GDP)"
@@ -21978,13 +21978,13 @@
       "section": "CURRENT AFFAIRS",
       "question": "Under India's Smart Cities Mission, which of the following urban management systems is commonly described as the \"brain\" of a smart city?",
       "options": [
-        "Integrated Command and Control Center (ICCC) (ICCC)",
-        "Urban Mobility Management System (UMMS) (UMMS)",
+        "Integrated Command and Control Center (ICCC)",
+        "Urban Mobility Management System (UMMS)",
         "Atal Mission for Rejuvenation and Urban Transformation (AMRUT)",
         "Geographic Information System (GIS) portal (GIS)"
       ],
       "answer": "A",
-      "correct_text": "Integrated Command and Control Center (ICCC) (ICCC)",
+      "correct_text": "Integrated Command and Control Center (ICCC)",
       "explanation": "The Integrated Command and Control Centre (ICCC) is called the brain of a smart city because it collects data from sensors and cameras across the city and manages traffic, water, power, waste, emergency response and citizen services from a single control room.",
       "set_num": 52,
       "set_name": "Set 52"
@@ -22029,13 +22029,13 @@
       "section": "CURRENT AFFAIRS",
       "question": "Under India's Prime Minister's Overarching Scheme for Holistic Nourishment 2.0 (Poshan) in India initiative, the Supplementary Nutrition Programme has been aligned with which set of programmes as part of the Integrated Nutrition Support Programme?",
       "options": [
-        "National Health Mission (NHM), Ayushman Bharat, Swachh Bharat Mission (NHM), ,",
-        "Anganwadi Services Scheme, Scheme for Adolescent Girls, POSHAN Abhiyaan , ,",
-        "Mission Indradhanush, Janani Suraksha Yojana, PM Matru Vandana Yojana , ,",
-        "Mid-Day Meal Scheme, Skill India Mission, Digital India Programme , ,"
+        "National Health Mission (NHM), Ayushman Bharat, Swachh Bharat Mission (NHM),",
+        "Anganwadi Services Scheme, Scheme for Adolescent Girls, POSHAN Abhiyaan ,",
+        "Mission Indradhanush, Janani Suraksha Yojana, PM Matru Vandana Yojana ,",
+        "Mid-Day Meal Scheme, Skill India Mission, Digital India Programme ,"
       ],
       "answer": "B",
-      "correct_text": "Anganwadi Services Scheme, Scheme for Adolescent Girls, POSHAN Abhiyaan , ,",
+      "correct_text": "Anganwadi Services Scheme, Scheme for Adolescent Girls, POSHAN Abhiyaan ,",
       "explanation": "Under the Mission Poshan 2.0 (Prime Minister's Overarching Scheme for Holistic Nourishment), several nutrition schemes were merged, and the Supplementary Nutrition Programme was aligned with the Anganwadi Services Scheme, the Scheme for Adolescent Girls and POSHAN Abhiyaan as part of an Integrated Nutrition Support Programme.",
       "set_num": 52,
       "set_name": "Set 52"
@@ -22046,7 +22046,7 @@
       "section": "CURRENT AFFAIRS",
       "question": "Under the MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes) initiative, which resource is prioritized for conservation and plantation along India's shoreline?",
       "options": [
-        "Medicinal herbs in the Himalayas -",
+        "Medicinal herbs in the Himalayas",
         "Mangroves along India's coastline",
         "Sandalwood trees in Southern India",
         "Bamboo clusters in the North East"
@@ -22117,7 +22117,7 @@
         "Building new high-speed rail corridors",
         "Continuous development of railway stations with a long- term vision",
         "Privatization of all premium trains",
-        "Providing free Wi-Fi in 100% of rural stations 100% -"
+        "Providing free Wi-Fi in 100% of rural stations 100%"
       ],
       "answer": "B",
       "correct_text": "Continuous development of railway stations with a long- term vision",
@@ -22131,9 +22131,9 @@
       "section": "CURRENT AFFAIRS",
       "question": "What is the present name of the Mid-Day Meal Scheme in India (2026)?",
       "options": [
-        "National School Nutrition Programme (NSNP) (NSNP)",
+        "National School Nutrition Programme (NSNP)",
         "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
-        "Pradhan Mantri Annapurna Yojana (PMAY) (PMAY)",
+        "Pradhan Mantri Annapurna Yojana (PMAY)",
         "Pradhan Mantri Shakti Aahar Yojana (PM-Shakti Aahar Yojana)"
       ],
       "answer": "B",
@@ -22167,7 +22167,7 @@
       "options": [
         "Ministry of Rural Development",
         "Ministry of Agriculture & Farmers Welfare",
-        "Ministry of Consumer Affairs, Food and Public Distribution ,",
+        "Ministry of Consumer Affairs, Food and Public Distribution",
         "Ministry of Chemicals and Fertilizers"
       ],
       "answer": "B",
@@ -22404,7 +22404,7 @@
       "question": "Under the Chabahar International Transport and Transit Corridor Agreement, how are decisions of the Coordination Council made?",
       "options": [
         "By a simple majority vote",
-        "By a two-thirds majority vote -",
+        "By a two-thirds majority vote",
         "By consensus among all Contracting Parties",
         "By the decision of the Chairperson alone"
       ],
@@ -22455,12 +22455,12 @@
       "question": "The state of Uttarakhand has recently taken steps towards implementing a Uniform Civil Code. What is a key feature of the proposed Uniform Civil Code(UCC) in Uttarakhand?",
       "options": [
         "Mandatory religious conversions.",
-        "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities. ,",
+        "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities",
         "Abolition of all existing personal laws immediately.",
         "Introduction of Sharia law for all citizens."
       ],
       "answer": "B",
-      "correct_text": "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities. ,",
+      "correct_text": "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities",
       "explanation": "Uttarakhand's UCC provides common laws on marriage, divorce, inheritance and live- in relationships for all residents, but Scheduled Tribes are excluded from its scope.",
       "set_num": 53,
       "set_name": "Set 53"

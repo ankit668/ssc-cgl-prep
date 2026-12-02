@@ -3157,7 +3157,7 @@
       "shift": "SSC CGL 28/10/26 Shift 1",
       "question": "What is the one-word substitute for: “The pathological fear of open spaces or being in situations where escape might be difficult.”",
       "options": [
-        "Nyctophobia",
+        "Claustrophobia",
         "Nyctophobia",
         "Agoraphobia",
         "Xenophobia"
@@ -5519,7 +5519,7 @@
       "options": [
         "plumped for",
         "leaned over",
-        "leaned over",
+        "passed over",
         "plunged out"
       ],
       "answer": "A",
@@ -20780,7 +20780,7 @@
         "PRSQ",
         "SRPQ",
         "QSPR",
-        "SRPQ"
+        "PQSR"
       ],
       "answer": "B",
       "correct_text": "SRPQ",
@@ -24100,11 +24100,11 @@
         "They overly emphasize work-life balance.",
         "They rely on short-term or surface-level solutions.",
         "They provide excessive flexibility, causing laziness.",
-        "They hire too many inexperienced employees. Passage 2"
+        "They hire too many inexperienced employees."
       ],
       "answer": "B",
       "correct_text": "They rely on short-term or surface-level solutions.",
-      "explanation": "\"Counteracting workplace stress demands a multi-faceted approach that transcends superficial interventions such as temporary wellness programs or occasional mindfulness workshops.\" The passage criticises superficial, temporary measures, i.e. short-term or surface-level solutions. Option 1 – the passage asks for more work-life balance, not less Option 3 – flexible arrangements are recommended, not blamed Option 4 – hiring is not mentioned Hence, the correct answer is option (2): They rely on short-term or surface-level solutions. Passage 2",
+      "explanation": "\"Counteracting workplace stress demands a multi-faceted approach that transcends superficial interventions such as temporary wellness programs or occasional mindfulness workshops.\" The passage criticises superficial, temporary measures, i.e. short-term or surface-level solutions. Option 1 – the passage asks for more work-life balance, not less Option 3 – flexible arrangements are recommended, not blamed Option 4 – hiring is not mentioned Hence, the correct answer is option (2): They rely on short-term or surface-level solutions.",
       "set_num": 49,
       "set_name": "Set 49"
     },
@@ -24200,11 +24200,11 @@
         "Because children naturally prefer high-calorie foods.",
         "Because urban environments often promote unhealthy habits early in life.",
         "Because genetic factors are stronger in childhood than adulthood.",
-        "Because schools are solely responsible for promoting nutrition. Passage 3"
+        "Because schools are solely responsible for promoting nutrition."
       ],
       "answer": "B",
       "correct_text": "Because urban environments often promote unhealthy habits early in life.",
-      "explanation": "\"…modern urban environments … offering limited access to nutritious food options while promoting a culture of convenience and inactivity. Children growing up in such settings are particularly vulnerable…\" 'Such settings' refers to urban environments that promote poor eating and inactivity, so children pick up unhealthy habits early. Option 1 – a natural preference is not mentioned Option 3 – genetics are mentioned, but not as stronger in childhood Option 4 – schools are not mentioned Hence, the correct answer is option (2): Because urban en- vironments often promote unhealthy habits early in life. Passage 3",
+      "explanation": "\"…modern urban environments … offering limited access to nutritious food options while promoting a culture of convenience and inactivity. Children growing up in such settings are particularly vulnerable…\" 'Such settings' refers to urban environments that promote poor eating and inactivity, so children pick up unhealthy habits early. Option 1 – a natural preference is not mentioned Option 3 – genetics are mentioned, but not as stronger in childhood Option 4 – schools are not mentioned Hence, the correct answer is option (2): Because urban en- vironments often promote unhealthy habits early in life.",
       "set_num": 49,
       "set_name": "Set 49"
     },
@@ -24300,11 +24300,11 @@
         "The coin represents financial carelessness, whereas the gift represents calculated generosity.",
         "The coin is given in ignorance, whereas the gift is given to display the baron’s wealth.",
         "The coin exposes Hughie’s poor judgment, whereas the gift corrects his misunderstanding.",
-        "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality. Passage 4"
+        "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality."
       ],
       "answer": "D",
-      "correct_text": "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality. Passage 4",
-      "explanation": "\"Hughie possessed very little, yet he was prepared to share it… The baron, though rich, valued the sincerity of the act…\" The coin was a sacrifice by a poor man; the baron's gift rewards and recognises that generosity. Option 1 – the passage praises Hughie's act, not calls it careless Option 2 – the baron's gift was sent privately, not to display wealth Option 3 – the passage does not treat the coin as poor judgment Hence, the correct answer is option (4): The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality. Passage 4",
+      "correct_text": "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality.",
+      "explanation": "\"Hughie possessed very little, yet he was prepared to share it… The baron, though rich, valued the sincerity of the act…\" The coin was a sacrifice by a poor man; the baron's gift rewards and recognises that generosity. Option 1 – the passage praises Hughie's act, not calls it careless Option 2 – the baron's gift was sent privately, not to display wealth Option 3 – the passage does not treat the coin as poor judgment Hence, the correct answer is option (4): The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality.",
       "set_num": 49,
       "set_name": "Set 49"
     },
@@ -24399,12 +24399,12 @@
       "options": [
         "Noun clause",
         "Adverbial clause",
-        "Relative clause Passage 5",
+        "Relative clause",
         "Independent clause"
       ],
       "answer": "C",
-      "correct_text": "Relative clause Passage 5",
-      "explanation": "\"…anomalies that cannot be explained within the current par-adigm accumulate.\" 'that cannot be explained…' begins with the relative pronoun 'that' and describes the noun 'anomalies', so it is a relative (adjective) clause. Noun clause – would act as subject or object Adverbial clause – would modify the verb (time, reason, condition) Independent clause – cannot stand alone; it depends on 'anomalies' Hence, the correct answer is option (3): Relative clause. Passage 5",
+      "correct_text": "Relative clause",
+      "explanation": "\"…anomalies that cannot be explained within the current par-adigm accumulate.\" 'that cannot be explained…' begins with the relative pronoun 'that' and describes the noun 'anomalies', so it is a relative (adjective) clause. Noun clause – would act as subject or object Adverbial clause – would modify the verb (time, reason, condition) Independent clause – cannot stand alone; it depends on 'anomalies' Hence, the correct answer is option (3): Relative clause.",
       "set_num": 49,
       "set_name": "Set 49"
     },
@@ -24504,7 +24504,7 @@
       ],
       "answer": "B",
       "correct_text": "He gave ordinary physical details an intense and lifelike vitality.",
-      "explanation": "\"In his descriptions, even minor details—a window, a railing or the keyhole of a door—acquire an intense and lifelike vitality.\" His realism lies in making ordinary details vivid and alive. Option 1 – social criticism is not mentioned Option 3 – he made real places vivid, not imaginary Option 4 – the passage links his realism to emotional connection Hence, the correct answer is option (2): He gave ordinary physical details an intense and lifelike vitality. Passage 6",
+      "explanation": "\"In his descriptions, even minor details—a window, a railing or the keyhole of a door—acquire an intense and lifelike vitality.\" His realism lies in making ordinary details vivid and alive. Option 1 – social criticism is not mentioned Option 3 – he made real places vivid, not imaginary Option 4 – the passage links his realism to emotional connection Hence, the correct answer is option (2): He gave ordinary physical details an intense and lifelike vitality.",
       "set_num": 49,
       "set_name": "Set 49"
     },
@@ -24600,11 +24600,11 @@
         "Science students have better career options than Arts students.",
         "Arts, Commerce, and Science fields are now overlapping, and hybrid skills are becoming important.",
         "Commerce dominates the modern economy.",
-        "Career paths have remained rigidly tied to educational streams. Passage 7"
+        "Career paths have remained rigidly tied to educational streams."
       ],
       "answer": "B",
       "correct_text": "Arts, Commerce, and Science fields are now overlapping, and hybrid skills are becoming important.",
-      "explanation": "\"…contemporary career landscapes increasingly value hybrid skill sets… blurring the once rigid lines between Arts, Commerce, and Science.\" The passage describes all three streams and concludes that they now overlap and hybrid skills matter. Option 1 – no stream is ranked above another Option 3 – Commerce is one of three; not shown as dominant Option 4 – opposite of 'blurring the once rigid lines' Hence, the correct answer is option (2): Arts, Commerce, and Science fields are now overlapping, and hybrid skills are becoming important. Passage 7",
+      "explanation": "\"…contemporary career landscapes increasingly value hybrid skill sets… blurring the once rigid lines between Arts, Commerce, and Science.\" The passage describes all three streams and concludes that they now overlap and hybrid skills matter. Option 1 – no stream is ranked above another Option 3 – Commerce is one of three; not shown as dominant Option 4 – opposite of 'blurring the once rigid lines' Hence, the correct answer is option (2): Arts, Commerce, and Science fields are now overlapping, and hybrid skills are becoming important.",
       "set_num": 50,
       "set_name": "Set 50"
     },
@@ -24698,13 +24698,13 @@
       "question": "What is the closest synonym for the word “precipitous” as used in the passage?",
       "options": [
         "Abrupt",
-        "Gradual Passage 8",
+        "Gradual",
         "Moderate",
         "Predictable"
       ],
       "answer": "A",
       "correct_text": "Abrupt",
-      "explanation": "Precipitous = sudden and very steep or rapid. Abrupt = happening suddenly ✔ Gradual = occurring slowly by degrees Moderate = average in intensity or amount Predictable = able to be foreseen More synonyms: sudden, sharp, rapid. Hence, the correct answer is option (1): Abrupt. Passage 8",
+      "explanation": "Precipitous = sudden and very steep or rapid. Abrupt = happening suddenly ✔ Gradual = occurring slowly by degrees Moderate = average in intensity or amount Predictable = able to be foreseen More synonyms: sudden, sharp, rapid. Hence, the correct answer is option (1): Abrupt.",
       "set_num": 50,
       "set_name": "Set 50"
     },
@@ -24800,11 +24800,11 @@
         "He had been separated from his companions while searching for food near the river.",
         "He intended to remain in the city permanently because he disliked travelling to Egypt.",
         "His pursuit of the yellow moth prevented him from learning when his friends departed.",
-        "His emotional attachment caused him to postpone joining his friends on their journey. Passage 9"
+        "His emotional attachment caused him to postpone joining his friends on their journey."
       ],
       "answer": "D",
-      "correct_text": "His emotional attachment caused him to postpone joining his friends on their journey. Passage 9",
-      "explanation": "Inference: Love delayed his migration. “He had stayed behind because he was in love with a beautiful Reed.” His attachment to the Reed made him postpone joining his friends in Egypt. The passage does not mention searching for food, permanent residence, dislike of Egypt, or ignorance of their departure. Hence, the correct answer is option (4): His emotional attachment caused him to postpone joining his friends on their journey.. Passage 9",
+      "correct_text": "His emotional attachment caused him to postpone joining his friends on their journey.",
+      "explanation": "Inference: Love delayed his migration. “He had stayed behind because he was in love with a beautiful Reed.” His attachment to the Reed made him postpone joining his friends in Egypt. The passage does not mention searching for food, permanent residence, dislike of Egypt, or ignorance of their departure. Hence, the correct answer is option (4): His emotional attachment caused him to postpone joining his friends on their journey..",
       "set_num": 50,
       "set_name": "Set 50"
     },
@@ -24898,13 +24898,13 @@
       "question": "Which word from the passage best conveys the idea of “enhancing performance through gradual evolution rather than sudden invention”?",
       "options": [
         "Revolutionized",
-        "Blur Passage 10",
+        "Blur",
         "Evolved",
         "Ushered"
       ],
       "answer": "C",
       "correct_text": "Evolved",
-      "explanation": "Evolved = developed gradually over time. It directly conveys gradual development and improvement rather than abrupt invention. Revolutionized = changed suddenly and fundamentally. Blur = make indistinct; ushered = introduced. Hence, the correct answer is option (3): Evolved. Passage 10",
+      "explanation": "Evolved = developed gradually over time. It directly conveys gradual development and improvement rather than abrupt invention. Revolutionized = changed suddenly and fundamentally. Blur = make indistinct; ushered = introduced. Hence, the correct answer is option (3): Evolved.",
       "set_num": 50,
       "set_name": "Set 50"
     },
@@ -25004,7 +25004,7 @@
       ],
       "answer": "D",
       "correct_text": "The illusion that saved Johnsy’s life ultimately cost Behrman his own.",
-      "explanation": "Irony: His life-saving artistic illusion leads to his own death. “Behrman had painted it on the wall during the storm and had died of pneumonia soon afterwards.” The painted leaf restores Johnsy’s will to live, while Behrman loses his life. The passage denies him public fame or display, and realism is not the central irony. Hence, the correct answer is option (4): The illusion that saved Johnsy’s life ultimately cost Behrman his own.. Passage 11",
+      "explanation": "Irony: His life-saving artistic illusion leads to his own death. “Behrman had painted it on the wall during the storm and had died of pneumonia soon afterwards.” The painted leaf restores Johnsy’s will to live, while Behrman loses his life. The passage denies him public fame or display, and realism is not the central irony. Hence, the correct answer is option (4): The illusion that saved Johnsy’s life ultimately cost Behrman his own..",
       "set_num": 50,
       "set_name": "Set 50"
     },
@@ -25022,9 +25022,9 @@
         "Noun phrase acting as the subject",
         "Adverbial phrase modifying “construct”"
       ],
-      "answer": "A",
-      "correct_text": "Adverbial phrase modifying “stands”",
-      "explanation": "Function: Adjective phrase modifying “Theory.” The parenthetical phrase describes what the Big Bang Theory is not: a mere speculative construct. It does not modify the action “stands” or the noun “construct.” The complete subject remains “The Big Bang Theory.” Hence, the correct answer is option (1): Adverbial phrase modifying “stands”.",
+      "answer": "B",
+      "correct_text": "Adjective phrase modifying “Theory”",
+      "explanation": "Function: Adjective phrase modifying “Theory.” The parenthetical phrase describes what the Big Bang Theory is not: a mere speculative construct. It does not modify the action “stands” or the noun “construct.” The complete subject remains “The Big Bang Theory.” Hence, the correct answer is option (2): Adjective phrase modifying “Theory”.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25100,11 +25100,11 @@
         "Its inability to explain chemical evolution",
         "Its dependence solely on mathematical modeling",
         "Its failure to explain the singularity and reconcile major physical theories",
-        "Its disregard for observational evidence like the CMB Passage 12"
+        "Its disregard for observational evidence like the CMB"
       ],
       "answer": "C",
       "correct_text": "Its failure to explain the singularity and reconcile major physical theories",
-      "explanation": "Limitation: The origin of the singularity and the conflict between physical theories remain unresolved. “It leaves unanswered the very genesis of the singularity itself and cannot yet reconcile quantum mechanics with general relativity.” Chemical evolution and mathematical dependence are not identified as the central limitation. The CMB supports rather than is disregarded by the theory. Hence, the correct answer is option (3): Its failure to explain the singularity and reconcile major physical theories. Passage 12",
+      "explanation": "Limitation: The origin of the singularity and the conflict between physical theories remain unresolved. “It leaves unanswered the very genesis of the singularity itself and cannot yet reconcile quantum mechanics with general relativity.” Chemical evolution and mathematical dependence are not identified as the central limitation. The CMB supports rather than is disregarded by the theory. Hence, the correct answer is option (3): Its failure to explain the singularity and reconcile major physical theories.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25200,11 +25200,11 @@
         "External magnificence may conceal uncertainty and manipulation.",
         "Friendship is valuable only in dangerous situations.",
         "Personal desires prevent people from appreciating beauty.",
-        "Wealth and authority always produce fear among visitors. Passage 13"
+        "Wealth and authority always produce fear among visitors."
       ],
       "answer": "A",
       "correct_text": "External magnificence may conceal uncertainty and manipulation.",
-      "explanation": "Central idea: Splendour does not guarantee truth, security or happiness. The green spectacles suggest manipulated magnificence, while the travellers remain anxious and focused on private needs. Friendship is not limited to danger, and desires do not erase appreciation of beauty. The passage does not claim wealth and authority always cause fear. Hence, the correct answer is option (1): External magnificence may conceal uncertainty and manipulation.. Passage 13",
+      "explanation": "Central idea: Splendour does not guarantee truth, security or happiness. The green spectacles suggest manipulated magnificence, while the travellers remain anxious and focused on private needs. Friendship is not limited to danger, and desires do not erase appreciation of beauty. The passage does not claim wealth and authority always cause fear. Hence, the correct answer is option (1): External magnificence may conceal uncertainty and manipulation..",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25215,16 +25215,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 61,
       "shift": "SSC CGL 15/10/26 Shift 1",
-      "question": "Read the passage and answer the questions: The menstrual cycle, frequently distilled into reductive explanations within mainstream discourse, constitutes a complex, finely-tuned hormonal symphony that underpins female reproductive viability. Typically spanning around 28 days —though significant interindividual variability persists—the cycle is anatomically and biochemically demarcated into four sequential phases: menstruation, the follicular phase, ovulation, and the luteal phase. Menstruation initiates with the systematic desquamation of the functional layer of the endometrium, an event precipitated by the precipitous decline in circulating levels of estrogen and progesterone following an unfertilized ovulatory event. Thereafter, during the follicular phase, anterior pituitary secretion of follicle- stimulating hormone (FSH) catalyses the recruitment and maturation of ovarian follicles. A single dominant follicle subsequently prevails, secreting escalating quantities of estrogen to promote proliferative thickening of the endometrial lining in anticipation of potential zygote implantation. Mid-cycle, ovulation ensues, triggered by an acute surge of luteinizing hormone (LH), culminating in the release of an oocyte into the fallopian tube—a transient but critical window of maximal fertility. In the absence of fertilization, the luteal phase commences: the residual follicular structure, now termed the corpus luteum, secretes progesterone to stabilize the endometrial architecture. Without embryonic implantation, corpus luteum regression ensues, hormonal concentrations diminish sharply, and the cyclical endometrial shedding recommences. Despite the endogenous predictability of this sequence, the menstrual cycle exhibits considerable vulnerability to extrinsic perturbations—including psychosocial stressors, systemic illnesses, and environmental variables—underscoring the intricate interplay between endocrine function and broader homeostatic mechanisms. Identify the correct transformation of the sentence. “Menstruation initiates with the systematic desquamation of the functional layer of the endometrium.” Which option correctly transforms it into a passive voice without changing the meaning?",
+      "question": "Read the passage and answer the questions: The menstrual cycle, frequently distilled into reductive explanations within mainstream discourse, constitutes a complex, finely-tuned hormonal symphony that underpins female reproductive viability. Typically spanning around 28 days — though significant interindividual variability persists — the cycle is anatomically and biochemically demarcated into four sequential phases: menstruation, the follicular phase, ovulation, and the luteal phase. Menstruation initiates with the systematic desquamation of the functional layer of the endometrium, an event precipitated by the precipitous decline in circulating levels of estrogen and progesterone following an unfertilized ovulatory event. Thereafter, during the follicular phase, anterior pituitary secretion of follicle-stimulating hormone (FSH) catalyses the recruitment and maturation of ovarian follicles. A single dominant follicle subsequently prevails, secreting escalating quantities of estrogen to promote proliferative thickening of the endometrial lining in anticipation of potential zygote implantation. Mid-cycle, ovulation ensues, triggered by an acute surge of luteinizing hormone (LH), culminating in the release of an oocyte into the fallopian tube — a transient but critical window of maximal fertility. In the absence of fertilization, the luteal phase commences: the residual follicular structure, now termed the corpus luteum, secretes progesterone to stabilize the endometrial architecture. Without embryonic implantation, corpus luteum regression ensues, hormonal concentrations diminish sharply, and the cyclical endometrial shedding recommences. Despite the endogenous predictability of this sequence, the menstrual cycle exhibits considerable vulnerability to extrinsic perturbations — including psychosocial stressors, systemic illnesses, and environmental variables — underscoring the intricate interplay between endocrine function and broader homeostatic mechanisms. According to the passage, how long does the menstrual cycle typically last despite interindividual variability?",
       "options": [
-        "The functional layer of the endometrium is systematically desquamated, initiating menstruation.",
-        "Menstruation is initiating by the desquamation of the functional layer.",
-        "The systematic endometrium desquamates itself to initiate menstruation.",
-        "The menstruation systematically desquamates the functional layer of the endometrium."
+        "Around 14 days",
+        "Around 28 days",
+        "Around 21 days",
+        "Around 35 days"
       ],
-      "answer": "A",
-      "correct_text": "The functional layer of the endometrium is systematically desquamated, initiating menstruation.",
-      "explanation": "Rule: The object of “desquamates” becomes the passive subject. “The functional layer … is systematically desquamated” preserves the process that initiates menstruation. B uses an incorrect passive verb form; C changes the agent and structure. D remains active and reverses the intended relationship. Hence, the correct answer is option (1): The functional layer of the endometrium is systematically desquamated, initiating menstruation..",
+      "answer": "B",
+      "correct_text": "Around 28 days",
+      "explanation": "Text evidence: The passage states that the cycle typically spans around 28 days, though significant interindividual variability persists. Hence, the correct answer is option (2): Around 28 days.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25235,16 +25235,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 62,
       "shift": "SSC CGL 15/10/26 Shift 1",
-      "question": "What is the closest synonym for the word “precipitous” as used in the passage?",
+      "question": "What directly precipitates the shedding of the functional layer of the endometrium during menstruation?",
       "options": [
-        "Gradual",
-        "Abrupt",
-        "Moderate",
-        "Predictable"
+        "An acute surge of luteinizing hormone (LH)",
+        "Rising estrogen levels from the dominant follicle",
+        "A sharp drop in estrogen and progesterone after an unfertilized cycle",
+        "Anterior pituitary stimulation of ovarian follicle recruitment"
       ],
-      "answer": "B",
-      "correct_text": "Abrupt",
-      "explanation": "Precipitous = sudden and steep. The passage describes a sharp hormonal decline after an unfertilized ovulatory event. Abrupt is the closest synonym. Gradual, moderate and predictable do not express the suddenness. Hence, the correct answer is option (2): Abrupt.",
+      "answer": "C",
+      "correct_text": "A sharp drop in estrogen and progesterone after an unfertilized cycle",
+      "explanation": "Text evidence: Menstruation initiates with desquamation precipitated by the precipitous decline in circulating levels of estrogen and progesterone following an unfertilized ovulatory event. Hence, the correct answer is option (3): A sharp drop in estrogen and progesterone after an unfertilized cycle.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25255,16 +25255,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 63,
       "shift": "SSC CGL 15/10/26 Shift 1",
-      "question": "According to the passage, what is the primary function of the corpus luteum during the luteal phase?",
+      "question": "According to the passage, what triggers ovulation mid-cycle?",
       "options": [
-        "To trigger menstruation by lowering progesterone.",
-        "To secrete hormones that maintain endometrial integrity.",
-        "To stimulate another round of follicle maturation.",
-        "To dissolve immediately after ovulation."
+        "A sharp decline in progesterone concentration",
+        "An acute surge of luteinizing hormone (LH)",
+        "The immediate regression of the corpus luteum",
+        "A cessation of anterior pituitary FSH secretion"
       ],
       "answer": "B",
-      "correct_text": "To secrete hormones that maintain endometrial integrity.",
-      "explanation": "Text evidence: The corpus luteum secretes progesterone to stabilize the endometrial architecture. Its hormonal secretion maintains the uterine lining in anticipation of implantation. It regresses only when embryonic implantation does not occur. The other options contradict this passage. Hence, the correct answer is option (2): To secrete hor-mones that maintain endometrial integrity..",
+      "correct_text": "An acute surge of luteinizing hormone (LH)",
+      "explanation": "Text evidence: The passage states explicitly that mid-cycle ovulation is triggered by an acute surge of luteinizing hormone (LH), releasing an oocyte into the fallopian tube. Hence, the correct answer is option (2): An acute surge of luteinizing hormone (LH).",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25275,16 +25275,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 64,
       "shift": "SSC CGL 15/10/26 Shift 1",
-      "question": "Choose the correct form of the verb for the blank: “Despite the endogenous predictability of this sequence, the menstrual cycle ___ considerable vulnerability to extrinsic perturbations.”",
+      "question": "What is the primary role of estrogen secreted by the dominant follicle during the follicular phase?",
       "options": [
-        "exhibits",
-        "exhibit",
-        "exhibiting",
-        "exhibited"
+        "To trigger shedding of the functional endometrial layer",
+        "To halt anterior pituitary hormone release completely",
+        "To promote proliferative thickening of the endometrial lining",
+        "To induce immediate luteal regression prior to fertilization"
       ],
-      "answer": "A",
-      "correct_text": "exhibits",
-      "explanation": "Rule: The singular subject “the menstrual cycle” takes “exhibits.” The passage states a general fact in simple present tense. “Exhibit” lacks agreement, and “exhibiting” is non-finite. “Exhibited” unnecessarily shifts the fact into the past. Hence, the correct answer is option (1): exhibits.",
+      "answer": "C",
+      "correct_text": "To promote proliferative thickening of the endometrial lining",
+      "explanation": "Text evidence: During the follicular phase, a single dominant follicle secretes escalating quantities of estrogen to promote proliferative thickening of the endometrial lining in anticipation of potential zygote implantation. Hence, the correct answer is option (3): To promote proliferative thickening of the endometrial lining.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25295,16 +25295,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 65,
       "shift": "SSC CGL 15/10/26 Shift 1",
-      "question": "What does “desquamation” most closely mean in the context of the passage?",
+      "question": "Which of the following is cited in the passage as an extrinsic factor to which the menstrual cycle is vulnerable?",
       "options": [
-        "Thickening of the uterine lining",
-        "Shedding of the surface layer",
-        "Hormone secretion Passage 14",
-        "Cell multiplication"
+        "Corpus luteum progesterone secretion",
+        "Anterior pituitary FSH release",
+        "Sequential follicular maturation",
+        "Psychosocial stressors and systemic illnesses"
       ],
-      "answer": "B",
-      "correct_text": "Shedding of the surface layer",
-      "explanation": "Desquamation = shedding of an outer layer of tissue. During menstruation, the functional endometrial layer is shed. Thickening occurs during the follicular phase, not desquamation. Hormone secretion and cell multiplication are different processes. Hence, the correct answer is option (2): Shedding of the surface layer. Passage 14",
+      "answer": "D",
+      "correct_text": "Psychosocial stressors and systemic illnesses",
+      "explanation": "Text evidence: The final sentence highlights vulnerability to extrinsic perturbations—including psychosocial stressors, systemic illnesses, and environmental variables. Hence, the correct answer is option (4): Psychosocial stressors and systemic illnesses.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25404,7 +25404,7 @@
       ],
       "answer": "C",
       "correct_text": "They represented a metaphysical journey linked to celestial alignment.",
-      "explanation": "Text evidence: The pyramids ensured transcendence into the afterlife and aligned with celestial bodies. They reflected a metaphysical order rather than merely serving as tombs. Military power, general spiritual power and displays of wealth are not the passage’s primary emphasis. The metaphysical journey and celestial alignment are explicitly linked. Hence, the correct answer is option (3): They represented a metaphysical journey linked to celestial alignment. Passage 15",
+      "explanation": "Text evidence: The pyramids ensured transcendence into the afterlife and aligned with celestial bodies. They reflected a metaphysical order rather than merely serving as tombs. Military power, general spiritual power and displays of wealth are not the passage’s primary emphasis. The metaphysical journey and celestial alignment are explicitly linked. Hence, the correct answer is option (3): They represented a metaphysical journey linked to celestial alignment.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25504,7 +25504,7 @@
       ],
       "answer": "C",
       "correct_text": "They reinforce user biases via echo chambers",
-      "explanation": "Text evidence: Algorithms feed users information that re-inforces current beliefs. This feedback loop creates echo chambers, legitimizes falsity and excludes dissonant truths. Flagging content, ignoring politics and encouraging random views contradict the passage. Hence, the correct answer is option (3): They reinforce user biases via echo chambers. Passage 16",
+      "explanation": "Text evidence: Algorithms feed users information that re-inforces current beliefs. This feedback loop creates echo chambers, legitimizes falsity and excludes dissonant truths. Flagging content, ignoring politics and encouraging random views contradict the passage. Hence, the correct answer is option (3): They reinforce user biases via echo chambers.",
       "set_num": 51,
       "set_name": "Set 51"
     },
@@ -25604,7 +25604,7 @@
       ],
       "answer": "B",
       "correct_text": "Traditional knowledge + weather forecasting",
-      "explanation": "Text evidence: Experts suggest combining modern weather forecasting with traditional knowledge. The combination helps farmers make informed decisions. Pesticides, tractors, investments, subsidies and mobile-only solutions are not suggested. Hence, the correct answer is option (2): Traditional knowledge + weather forecasting. Passage 17",
+      "explanation": "Text evidence: Experts suggest combining modern weather forecasting with traditional knowledge. The combination helps farmers make informed decisions. Pesticides, tractors, investments, subsidies and mobile-only solutions are not suggested. Hence, the correct answer is option (2): Traditional knowledge + weather forecasting.",
       "set_num": 52,
       "set_name": "Set 52"
     },
@@ -25700,11 +25700,11 @@
         "Encourage more private investment",
         "Limit weddings to off-season only",
         "Integrate sustainability into regulation",
-        "Promote international venues instead Passage 18"
+        "Promote international venues instead"
       ],
       "answer": "C",
       "correct_text": "Integrate sustainability into regulation",
-      "explanation": "The passage calls for policy scrutiny of ecological impact and sustainability. Regulation should balance economic growth with environmental responsibility. Private investment, off-season restrictions and international venues are not recommended. Hence, the correct answer is option (3): Integrate sustain-ability into regulation. Passage 18",
+      "explanation": "The passage calls for policy scrutiny of ecological impact and sustainability. Regulation should balance economic growth with environmental responsibility. Private investment, off-season restrictions and international venues are not recommended. Hence, the correct answer is option (3): Integrate sustain-ability into regulation.",
       "set_num": 52,
       "set_name": "Set 52"
     },
@@ -25800,11 +25800,11 @@
         "Office-based IT work",
         "Software coding",
         "Land development and road repair",
-        "Teaching in private schools Passage 19"
+        "Teaching in private schools"
       ],
       "answer": "C",
       "correct_text": "Land development and road repair",
-      "explanation": "Text evidence: Work typically includes land development, irrigation and road repair. The programme focuses on rural public works. IT, coding and private-school teaching are not included in the passage. Hence, the correct answer is option (3): Land development and road repair. Passage 19",
+      "explanation": "Text evidence: Work typically includes land development, irrigation and road repair. The programme focuses on rural public works. IT, coding and private-school teaching are not included in the passage. Hence, the correct answer is option (3): Land development and road repair.",
       "set_num": 52,
       "set_name": "Set 52"
     },
@@ -25898,13 +25898,13 @@
       "question": "Which of these platforms is NOT mentioned as part of the gig economy in the passage?",
       "options": [
         "Ola",
-        "Zomato Passage 20",
+        "Zomato",
         "Urban Company",
         "Flipkart"
       ],
       "answer": "D",
       "correct_text": "Flipkart",
-      "explanation": "Text evidence: The named platforms are Swiggy, Zomato, Ola and Urban Company. Flipkart is not mentioned. The other three are explicitly listed. Hence, the correct answer is option (4): Flipkart. Passage 20",
+      "explanation": "Text evidence: The named platforms are Swiggy, Zomato, Ola and Urban Company. Flipkart is not mentioned. The other three are explicitly listed. Hence, the correct answer is option (4): Flipkart.",
       "set_num": 52,
       "set_name": "Set 52"
     },
@@ -26004,7 +26004,7 @@
       ],
       "answer": "A",
       "correct_text": "They offered community-level decision-making",
-      "explanation": "Text evidence: SHGs played a crucial role in community-level decision-making during crises. The pandemic is given as an example. Online migration, vaccine delivery and suspension are not mentioned. Hence, the correct answer is option (1): They offered community- level decision-making. Passage 21",
+      "explanation": "Text evidence: SHGs played a crucial role in community-level decision-making during crises. The pandemic is given as an example. Online migration, vaccine delivery and suspension are not mentioned. Hence, the correct answer is option (1): They offered community- level decision-making.",
       "set_num": 52,
       "set_name": "Set 52"
     },
@@ -26100,11 +26100,11 @@
         "Main Clause",
         "Adjective phrase",
         "Adverbial phrase of contrast",
-        "Noun phrase functioning as subject Passage 22"
+        "Noun phrase functioning as subject"
       ],
       "answer": "C",
       "correct_text": "Adverbial phrase of contrast",
-      "explanation": "Rule: “Despite + noun phrase” introduces a concessive contrast. Technological advances contrast with the persistence of critical mysteries. The phrase modifies the whole main clause rather than a single noun. It is therefore an adverbial phrase of contrast. Hence, the correct answer is option (3): Adverbial phrase of contrast. Passage 22",
+      "explanation": "Rule: “Despite + noun phrase” introduces a concessive contrast. Technological advances contrast with the persistence of critical mysteries. The phrase modifies the whole main clause rather than a single noun. It is therefore an adverbial phrase of contrast. Hence, the correct answer is option (3): Adverbial phrase of contrast.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26200,11 +26200,11 @@
         "Because machines can be easily programmed to adapt emotions.",
         "Because human knowledge remains unchanged over decades.",
         "Because static knowledge becomes obsolete quickly and adaptability ensures relevance.",
-        "Because creativity is no longer valued in technical fields. Passage 23"
+        "Because creativity is no longer valued in technical fields."
       ],
       "answer": "C",
       "correct_text": "Because static knowledge becomes obsolete quickly and adaptability ensures relevance.",
-      "explanation": "Text evidence: Static knowledge decays quickly, while learning helps workers remain relevant. Adaptability and the capacity to unlearn and relearn are survival mechanisms. The passage values creativity and rejects unchanging knowledge. Hence, the correct answer is option (3): Because static knowledge becomes obsolete quickly and adaptability en-sures relevance.. Passage 23",
+      "explanation": "Text evidence: Static knowledge decays quickly, while learning helps workers remain relevant. Adaptability and the capacity to unlearn and relearn are survival mechanisms. The passage values creativity and rejects unchanging knowledge. Hence, the correct answer is option (3): Because static knowledge becomes obsolete quickly and adaptability en-sures relevance..",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26300,11 +26300,11 @@
         "Overweighting of short-term deliverables",
         "Dependence on employee self-assessment",
         "Emphasis on procedural uniformity",
-        "Undervaluing symbolic leadership Passage 24"
+        "Undervaluing symbolic leadership"
       ],
       "answer": "A",
       "correct_text": "Overweighting of short-term deliverables",
-      "explanation": "Text evidence: Leaders mistake short-term deliverables for long- term effectiveness. This overemphasis hides the institutional damage caused by persistent toxicity. Self-assessment, uniformity and symbolic leadership are not the critique. Hence, the correct answer is option (1): Overweighting of short- term deliverables. Passage 24",
+      "explanation": "Text evidence: Leaders mistake short-term deliverables for long- term effectiveness. This overemphasis hides the institutional damage caused by persistent toxicity. Self-assessment, uniformity and symbolic leadership are not the critique. Hence, the correct answer is option (1): Overweighting of short- term deliverables.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26400,11 +26400,11 @@
         "Space weaponization is regulated effectively",
         "Corporate players have no role in diplomacy",
         "Space diplomacy now includes non-traditional actors and dual- use dilemmas",
-        "Nations avoid using space for strategic purposes Passage 25"
+        "Nations avoid using space for strategic purposes"
       ],
       "answer": "C",
       "correct_text": "Space diplomacy now includes non-traditional actors and dual- use dilemmas",
-      "explanation": "Text evidence: Tech firms collaborate in civilian technolo-gies with military applications. These non-state actors complicate diplomacy and regulation. Weaponization is not effectively regulated, and strategic uses are increasing. Hence, the correct answer is option (3): Space diplomacy now includes non-traditional actors and dual-use dilemmas. Passage 25",
+      "explanation": "Text evidence: Tech firms collaborate in civilian technolo-gies with military applications. These non-state actors complicate diplomacy and regulation. Weaponization is not effectively regulated, and strategic uses are increasing. Hence, the correct answer is option (3): Space diplomacy now includes non-traditional actors and dual-use dilemmas.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26415,16 +26415,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 121,
       "shift": "SSC CGL 28/10/26 Shift 2",
-      "question": "Read the passage and answer the questions: The Big Bang Theory, far from being a mere speculative construct, stands as the most widely endorsed cosmological model explaining the origin and evolution of the universe. Approximately 13.8 billion years ago, the universe emerged from an unimaginably dense and hot singularity—a state where conventional physics collapses under extreme conditions. Within fractions of a second, an exponential inflationary expansion occurred, smoothing out initial irregularities and setting the stage for cosmic structure formation. As the universe expanded, it cooled, permitting the formation of subatomic particles and, eventually, simple atomic nuclei during the epoch of nucleosynthesis. Several hundred thousand years later, the universe cooled enough for electrons and nuclei to combine into neutral atoms, an event known as recombination, thereby rendering the universe transparent to radiation. The residual glow from this era, observable today as the Cosmic Microwave Background (CMB) radiation, offers profound empirical support for the Big Bang model. However, the theory does not escape philosophical and scientific quandaries. It leaves unanswered the very genesis of the singularity itself and cannot yet reconcile quantum mechanics with general relativity at cosmic scales. Furthermore, anomalies within the CMB, the existence of dark matter and dark energy, and the precise rate of cosmic expansion (Hubble tension) continue to perplex scientists. In essence, while the Big Bang Theory illuminates the universe's evolution post-singularity with remarkable coherence, it simultaneously unveils deep epistemological and empirical mysteries, suggesting that humanity's understanding of cosmic origins remains tantalizingly incomplete. In the sentence “The Big Bang Theory, far from being a mere speculative construct, stands as the most widely endorsed cosmological model...”, identify the grammatical role of the phrase “far from being a mere speculative construct.”",
+      "question": "Read the passage and answer the questions: The Big Bang Theory, far from being a mere speculative construct, stands as the most widely endorsed cosmological model explaining the origin and evolution of the universe. Approximately 13.8 billion years ago, the universe emerged from an unimaginably dense and hot singularity—a state where conventional physics collapses under extreme conditions. Within fractions of a second, an exponential inflationary expansion occurred, smoothing out initial irregularities and setting the stage for cosmic structure formation. As the universe expanded, it cooled, permitting the formation of subatomic particles and, eventually, simple atomic nuclei during the epoch of nucleosynthesis. Several hundred thousand years later, the universe cooled enough for electrons and nuclei to combine into neutral atoms, an event known as recombination, thereby rendering the universe transparent to radiation. The residual glow from this era, observable today as the Cosmic Microwave Background (CMB) radiation, offers profound empirical support for the Big Bang model. However, the theory does not escape philosophical and scientific quandaries. It leaves unanswered the very genesis of the singularity itself and cannot yet reconcile quantum mechanics with general relativity at cosmic scales. Furthermore, anomalies within the CMB, the existence of dark matter and dark energy, and the precise rate of cosmic expansion (Hubble tension) continue to perplex scientists. In essence, while the Big Bang Theory illuminates the universe's evolution post-singularity with remarkable coherence, it simultaneously unveils deep epistemological and empirical mysteries, suggesting that humanity's understanding of cosmic origins remains tantalizingly incomplete. Approximately how long ago did the universe emerge from a hot, dense singularity according to the passage?",
       "options": [
-        "Adverbial phrase modifying “stands”",
-        "Adjective phrase modifying “Theory”",
-        "Noun phrase acting as the subject",
-        "Adverbial phrase modifying “construct”"
+        "4.5 billion years ago",
+        "10.2 billion years ago",
+        "13.8 billion years ago",
+        "20.4 billion years ago"
       ],
-      "answer": "A",
-      "correct_text": "Adverbial phrase modifying “stands”",
-      "explanation": "Rule: A parenthetical phrase describing a noun functions adjectivally. The phrase characterizes the Big Bang Theory as more than speculative. It modifies “Theory,” not the verb “stands.” It is therefore an adjective phrase. Hence, the correct answer is option (1): Adverbial phrase modifying “stands”.",
+      "answer": "C",
+      "correct_text": "13.8 billion years ago",
+      "explanation": "Text evidence: The passage states that approximately 13.8 billion years ago, the universe emerged from an unimaginably dense and hot singularity. Hence, the correct answer is option (3): 13.8 billion years ago.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26435,16 +26435,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 122,
       "shift": "SSC CGL 28/10/26 Shift 2",
-      "question": "Which of the following best encapsulates the central limitation of the Big Bang Theory according to the passage?",
+      "question": "According to the passage, what happened during the exponential inflationary expansion shortly after the singularity?",
       "options": [
-        "Its inability to explain chemical evolution",
-        "Its dependence solely on mathematical modeling",
-        "Its failure to explain the singularity and reconcile major physical theories",
-        "Its disregard for observational evidence like the CMB"
+        "Neutral atoms formed immediately from electrons and nuclei",
+        "Initial irregularities were smoothed out, enabling cosmic structure formation",
+        "Dark energy reversed cosmic expansion back toward collapse",
+        "General relativity became identical to quantum mechanics"
       ],
-      "answer": "C",
-      "correct_text": "Its failure to explain the singularity and reconcile major physical theories",
-      "explanation": "Text evidence: The theory leaves the singularity’s genesis unanswered. It also cannot reconcile quantum mechanics with general relativity. CMB evidence supports rather than undermines the model. The limitation is therefore theoretical, not chemical or merely mathematical. Hence, the correct answer is option (3): Its failure to explain the singularity and reconcile major physical theories.",
+      "answer": "B",
+      "correct_text": "Initial irregularities were smoothed out, enabling cosmic structure formation",
+      "explanation": "Text evidence: Within fractions of a second, an exponential inflationary expansion smoothed out initial irregularities and set the stage for cosmic structure formation. Hence, the correct answer is option (2): Initial irregularities were smoothed out, enabling cosmic structure formation.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26455,16 +26455,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 123,
       "shift": "SSC CGL 28/10/26 Shift 2",
-      "question": "What does the word “epistemological” most nearly mean as used in the passage?",
+      "question": "Which observational phenomenon offers profound empirical support for the Big Bang model according to the passage?",
       "options": [
-        "Concerned with physical laws",
-        "Pertaining to theories of knowledge",
-        "Related to the structure of matter",
-        "Connected to temporal events"
+        "Subatomic particle collisions during nucleosynthesis",
+        "Direct laboratory recreation of a gravitational singularity",
+        "Unified quantum-relativistic equations at cosmic scales",
+        "The Cosmic Microwave Background (CMB) radiation"
       ],
-      "answer": "B",
-      "correct_text": "Pertaining to theories of knowledge",
-      "explanation": "Epistemological = concerning knowledge and its limits. The passage describes mysteries about what humanity can know of cosmic origins. Physical laws, matter and time are related subjects but not the definition. Hence, the correct answer is option (2): Pertaining to theories of knowledge.",
+      "answer": "D",
+      "correct_text": "The Cosmic Microwave Background (CMB) radiation",
+      "explanation": "Text evidence: The passage notes that the residual glow from recombination—observable today as the Cosmic Microwave Background (CMB) radiation—offers profound empirical support for the Big Bang model. Hence, the correct answer is option (4): The Cosmic Microwave Background (CMB) radiation.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26475,16 +26475,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 124,
       "shift": "SSC CGL 28/10/26 Shift 2",
-      "question": "Choose the correct form to complete the sentence from the passage: “As the universe expanded, it ___ cooler, allowing atomic structures to form.”",
+      "question": "According to the passage, what cosmic event happened during the era known as recombination?",
       "options": [
-        "becomes",
-        "became",
-        "become",
-        "had become"
+        "Electrons and nuclei combined to form neutral atoms",
+        "Hydrogen fused into heavy metallic elements inside stars",
+        "Dark energy initiated accelerated cosmic contraction",
+        "Quantum mechanics unified fully with general relativity"
       ],
-      "answer": "B",
-      "correct_text": "became",
-      "explanation": "Rule: Simple past “became” parallels the past verb “expanded.” The cooling occurred as the early universe expanded. Present forms do not fit the historical narrative. Past perfect would require an earlier reference point. Hence, the correct answer is option (2): became.",
+      "answer": "A",
+      "correct_text": "Electrons and nuclei combined to form neutral atoms",
+      "explanation": "Text evidence: The passage explains that several hundred thousand years after the Big Bang, electrons and nuclei combined into neutral atoms—an event termed recombination that made the universe transparent to radiation. Hence, the correct answer is option (1): Electrons and nuclei combined to form neutral atoms.",
       "set_num": 53,
       "set_name": "Set 53"
     },
@@ -26495,16 +26495,16 @@
       "chapter": "PASSAGE",
       "chapter_q_num": 125,
       "shift": "SSC CGL 28/10/26 Shift 2",
-      "question": "What is the best synonym for “anomalies” as used in the passage?",
+      "question": "What is the closest meaning of the word “genesis” as used in the passage?",
       "options": [
-        "Patterns",
-        "Deviations",
-        "Explanations",
-        "Confirmations"
+        "Destruction",
+        "Origin",
+        "Expansion",
+        "Measurement"
       ],
       "answer": "B",
-      "correct_text": "Deviations",
-      "explanation": "Anomalies = deviations from what is expected. The CMB contains unexplained irregularities that perplex scientists. “Deviations” is the closest synonym. Patterns, explanations and confirmations do not express irregularity. Hence, the correct answer is option (2): Deviations.",
+      "correct_text": "Origin",
+      "explanation": "Genesis means the origin or mode of formation of something. The passage notes that the theory leaves unanswered the very genesis of the singularity itself. Hence, the correct answer is option (2): Origin.",
       "set_num": 53,
       "set_name": "Set 53"
     }
