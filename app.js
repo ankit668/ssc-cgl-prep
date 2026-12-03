@@ -1,5 +1,32 @@
 // SSC CGL Prep App JavaScript Logic
 
+function escapeHtml(str) {
+    return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+function safeRichHtml(html) {
+    const raw = String(html ?? '');
+    if (!/[<>]/.test(raw)) return escapeHtml(raw);
+    const tpl = document.createElement('template');
+    tpl.innerHTML = raw.replace(/<script[\s\S]*?<\/script>/gi, '');
+    tpl.content.querySelectorAll('script,iframe,object,embed,link,meta,base,form,svg,math,style').forEach(el => el.remove());
+    tpl.content.querySelectorAll('*').forEach(el => {
+        for (const attr of Array.from(el.attributes)) {
+            const name = attr.name.toLowerCase();
+            const val = attr.value.toLowerCase();
+            if (name.startsWith('on') || name === 'srcdoc' || val.includes('javascript:') || val.includes('vbscript:') || val.includes('expression(')) {
+                el.removeAttribute(attr.name);
+            }
+        }
+    });
+    return tpl.innerHTML;
+}
+
 // --- 2. OFFLINE FORMULA DATABASE ---
 const FORMULAS_DB = [
     {
@@ -1202,32 +1229,32 @@ function renderMistakeBook() {
         card.innerHTML = `
             <div class="mistake-card-header">
                 <div class="mistake-tags">
-                    <span class="mistake-tag year">${q.year || 'PYQ'}</span>
-                    <span class="mistake-tag date">${q.examDate || ''} ${q.examShift || ''}</span>
+                    <span class="mistake-tag year">${escapeHtml(q.year || 'PYQ')}</span>
+                    <span class="mistake-tag date">${escapeHtml(q.examDate || '')} ${escapeHtml(q.examShift || '')}</span>
                 </div>
                 <div class="mistake-card-meta">
-                    <span class="mistake-added">Added ${dateStr}</span>
-                    <button class="btn-remove-mistake" onclick="removeMistake('${q.id}')" title="Remove from Mistake Book">&times;</button>
+                    <span class="mistake-added">Added ${escapeHtml(dateStr)}</span>
+                    <button class="btn-remove-mistake" onclick="removeMistake('${escapeHtml(q.id)}')" title="Remove from Mistake Book">&times;</button>
                 </div>
             </div>
-            <p class="mistake-question">${q.question}</p>
+            <p class="mistake-question">${safeRichHtml(q.question)}</p>
             <div class="mistake-options">
                 ${q.options.map((opt, idx) => {
                     let cls = 'mistake-opt';
                     if (idx === q.answer) cls += ' correct';
                     else if (idx === userAns) cls += ' wrong';
                     const prefix = String.fromCharCode(65 + idx);
-                    return `<div class="${cls}"><span class="opt-prefix">${prefix}</span> ${opt}</div>`;
+                    return `<div class="${cls}"><span class="opt-prefix">${prefix}</span> ${safeRichHtml(opt)}</div>`;
                 }).join('')}
             </div>
             <div class="mistake-you-answered">
                 ${userAns === null
                     ? '<span class="skipped-tag">⏭ You skipped this question</span>'
-                    : `<span class="wrong-tag">✗ You chose: ${String.fromCharCode(65 + userAns)}) ${q.options[userAns]}</span>`
+                    : `<span class="wrong-tag">✗ You chose: ${String.fromCharCode(65 + userAns)}) ${safeRichHtml(q.options[userAns])}</span>`
                 }
             </div>
             <div class="mistake-shortcut">
-                <strong>⚡ Shortcut:</strong> ${q.shortcut || q.explanation || 'Study the official solution.'}
+                <strong>⚡ Shortcut:</strong> ${safeRichHtml(q.shortcut || q.explanation || 'Study the official solution.')}
             </div>
         `;
         container.appendChild(card);
@@ -1670,7 +1697,7 @@ const TYPING_PASSAGES = {
         "Education is the most powerful weapon which you can use to change the world. The National Education Policy aims to transform the educational landscape by promoting holistic, multidisciplinary, and flexible learning. Emphasizing early childhood care and integrating vocational education are key components of this new vision.",
         "Public health infrastructure is essential for managing disease outbreaks and ensuring the well-being of the population. Preventive healthcare, sanitation drives, and vaccination programs have successfully eradicated many infectious diseases. Continued investment in medical research and healthcare facilities is necessary to build a resilient health system.",
         "The financial sector, comprising banks, stock markets, and insurance companies, facilitates capital formation and economic growth. Regulatory bodies play a crucial role in maintaining market stability and protecting investor interests. Financial inclusion initiatives aim to bring unbanked populations into the formal economic system.",
-        "Biodervation is critical for maintaining ecological balance. India is home to several biodiversity hotspots, housing unique species of flora and fauna. Wildlife sanctuaries and national parks are established to protect endangered species and their natural habitats from deforestation and poaching.",
+        "Biodiversity is critical for maintaining ecological balance. India is home to several biodiversity hotspots, housing unique species of flora and fauna. Wildlife sanctuaries and national parks are established to protect endangered species and their natural habitats from deforestation and poaching.",
         "The role of media in a democratic society cannot be overstated. It acts as the fourth pillar, informing the public and holding authorities accountable. While the rise of digital media has democratized information dissemination, it also necessitates media literacy to combat the spread of fake news and misinformation.",
         "Infrastructure development, including roads, railways, and ports, is a prerequisite for rapid economic progress. Improved connectivity reduces transportation costs and boosts trade and commerce. Public-private partnerships are increasingly being utilized to fund and execute large-scale infrastructure projects efficiently.",
         "Women empowerment is central to achieving inclusive and sustainable development. Ensuring equal access to education, healthcare, and economic opportunities is a fundamental human right. Various legislative measures and social campaigns have been launched to promote gender equality and combat discrimination in all its forms.",
@@ -1908,13 +1935,13 @@ function finishTypingTest() {
         if (i < typedWords.length) {
             if (typedWords[i] !== refWords[i]) {
                 hasMistakes = true;
-                diffHtml += `<span style="background:rgba(239,68,68,0.18); color:#fca5a5; padding:1px 5px; border-radius:4px; text-decoration:line-through; margin:0 2px;">${typedWords[i]}</span>`;
-                diffHtml += `<span style="background:rgba(16,185,129,0.18); color:#6ee7b7; padding:1px 5px; border-radius:4px; margin:0 2px;">${refWords[i]}</span> `;
+                diffHtml += `<span style="background:rgba(239,68,68,0.18); color:#fca5a5; padding:1px 5px; border-radius:4px; text-decoration:line-through; margin:0 2px;">${escapeHtml(typedWords[i])}</span>`;
+                diffHtml += `<span style="background:rgba(16,185,129,0.18); color:#6ee7b7; padding:1px 5px; border-radius:4px; margin:0 2px;">${escapeHtml(refWords[i])}</span> `;
             } else {
-                diffHtml += `${refWords[i]} `;
+                diffHtml += `${escapeHtml(refWords[i])} `;
             }
         } else {
-            diffHtml += `<span style="color:var(--text-muted); opacity:0.3;">${refWords[i]}</span> `;
+            diffHtml += `<span style="color:var(--text-muted); opacity:0.3;">${escapeHtml(refWords[i])}</span> `;
         }
     }
     
@@ -2040,13 +2067,16 @@ function renderEditorialView() {
             historyList.innerHTML = sortedHistory.map(entry => {
                 const d = new Date(entry.date);
                 const dateStr = d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+                const wpm = Number(entry.wpm) || 0;
+                const acc = Number(entry.acc) || 0;
+                const mistakes = Number(entry.mistakes) || 0;
                 return `
                     <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-card); padding: 12px; border-radius: 8px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
-                        <span style="color: var(--text-muted); font-size: 0.85rem;">${dateStr}</span>
+                        <span style="color: var(--text-muted); font-size: 0.85rem;">${escapeHtml(dateStr)}</span>
                         <div style="display: flex; gap: 15px;">
-                            <span style="color: var(--primary-light); font-weight: 600;">${entry.wpm} WPM</span>
-                            <span style="color: ${entry.acc >= 95 ? 'var(--success)' : 'var(--accent)'};">${entry.acc}% Acc</span>
-                            <span style="color: ${entry.mistakes === 0 ? 'var(--success)' : 'var(--danger)'};">${entry.mistakes} Mistakes</span>
+                            <span style="color: var(--primary-light); font-weight: 600;">${wpm} WPM</span>
+                            <span style="color: ${acc >= 95 ? 'var(--success)' : 'var(--accent)'};">${acc}% Acc</span>
+                            <span style="color: ${mistakes === 0 ? 'var(--success)' : 'var(--danger)'};">${mistakes} Mistakes</span>
                         </div>
                     </div>
                 `;
@@ -2056,15 +2086,85 @@ function renderEditorialView() {
 }
 
 // ───────────────────────────────────────────────────────────
-// 12. BACKUP & RESTORE DATA
+// 12. BACKUP & RESTORE DATA (UNIFIED ACROSS ALL HUBS)
 // ───────────────────────────────────────────────────────────
+const STANDALONE_STORAGE_KEYS = [
+    'ssc_theme',
+    'ssc_cgl_prep_state',
+    'ssc_progress_v1',
+    'ssc_daily_v1',
+    'ssc_streak_v1',
+    'ssc_vocab_maestro_bookmarks_v1',
+    'steno_vocab_bookmarks_v1',
+    'steno_vocab_mcq_attempts_v1',
+    'ssc_algebra_attempts_v1',
+    'ssc_algebra_bookmarks_v1',
+    'ssc_geom_attempts_v1',
+    'ssc_geom_bookmarks_v1',
+    'ssc_trig_attempts_v1',
+    'ssc_trig_bookmarks_v1',
+    'ssc_2d_mensuration_attempts',
+    'ssc_2d_mensuration_bookmarks',
+    'mensuration_3d_attempts_v1',
+    'mensuration_3d_bookmarks_v1',
+    'ssc_obs1_attempts_v1',
+    'ssc_obs1_bookmarks_v1',
+    'ssc_prep_mixture_attempts_v1',
+    'ssc_prep_mixture_bookmarks_v1',
+    'ssc_xmp_attempts_v2',
+    'ssc_xmp_bookmarks_v2',
+    'ssc_xmp1_attempts_v1',
+    'ssc_xmp1_bookmarks_v1',
+    'ssc_xmp2_attempts_v1',
+    'ssc_xmp2_bookmarks_v1',
+    'ssc_xmp3_attempts_v1',
+    'ssc_xmp3_bookmarks_v1',
+    'ssc_xmp4_attempts_v1',
+    'ssc_xmp4_bookmarks_v1',
+    'cgl26_eng_attempts',
+    'cgl26_eng_bookmarks',
+    'cgl26_reas_attempts',
+    'cgl26_reas_bookmarks',
+    'cgl26_gk_attempts',
+    'cgl26_gk_bookmarks',
+    'rrb_ntpc26_attempts',
+    'rrb_ntpc26_bookmarks',
+    'rrb_ga_stats',
+    'ssc_gs_attempts',
+    'ssc_gs_bookmarks',
+    'ssc_gs_starred',
+    'ssc_gs_real_shifts_answers_v1',
+    'ssc_practice_sets_attempts_v1',
+    'ssc_practice_sets_scores_v1',
+    'ssc_real_shifts_attempts_v1',
+    'ssc_grand_mocks_attempts_v1',
+    'parmar_video_tracker_state_v2',
+    'ssc_ai_mentor_history_v1',
+    'ssc_ai_mentor_model_v1'
+];
+
 function downloadProgressJSON() {
-    const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(appState, null, 2));
+    const hubData = {};
+    STANDALONE_STORAGE_KEYS.forEach(k => {
+        const v = localStorage.getItem(k);
+        if (v !== null) hubData[k] = v;
+    });
+    const payload = {
+        ...appState,
+        _backupVersion: 2,
+        _exportedAt: new Date().toISOString(),
+        _hubStorage: hubData
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
     const dlAnchorElem = document.createElement('a');
-    dlAnchorElem.setAttribute("href", dataStr);
+    dlAnchorElem.href = url;
     const dateStr = new Date().toISOString().split('T')[0];
-    dlAnchorElem.setAttribute("download", `ssc_cgl_app_backup_${dateStr}.json`);
+    dlAnchorElem.download = `ssc_cgl_app_backup_${dateStr}.json`;
+    document.body.appendChild(dlAnchorElem);
     dlAnchorElem.click();
+    dlAnchorElem.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 function uploadProgressJSON(event) {
@@ -2075,10 +2175,21 @@ function uploadProgressJSON(event) {
     reader.onload = function(e) {
         try {
             const importedState = JSON.parse(e.target.result);
-            if (importedState && typeof importedState === 'object') {
-                appState = { ...appState, ...importedState };
+            if (importedState && typeof importedState === 'object' && !Array.isArray(importedState)) {
+                const { _hubStorage, _backupVersion, _exportedAt, ...coreState } = importedState;
+                appState = { ...appState, ...coreState };
                 saveState();
-                alert('✅ Backup restored successfully! Refreshing app...');
+                let restoredHubs = 0;
+                if (_hubStorage && typeof _hubStorage === 'object' && !Array.isArray(_hubStorage)) {
+                    const allowed = new Set(STANDALONE_STORAGE_KEYS);
+                    Object.entries(_hubStorage).forEach(([k, v]) => {
+                        if (allowed.has(k) && typeof v === 'string') {
+                            localStorage.setItem(k, v);
+                            restoredHubs++;
+                        }
+                    });
+                }
+                alert(`✅ Backup restored (${restoredHubs} hub stores synced)! Refreshing app...`);
                 window.location.reload();
             } else {
                 alert('❌ Invalid backup file format.');

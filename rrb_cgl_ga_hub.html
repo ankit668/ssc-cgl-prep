@@ -685,19 +685,29 @@
             renderPage();
         }
 
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
         function startCbtTimer() {
             clearInterval(cbtTimer);
             cbtTimeLeft = 15 * 60;
+            const cbtEndMs = Date.now() + cbtTimeLeft * 1000;
             updateTimerDisplay();
             cbtTimer = setInterval(() => {
-                cbtTimeLeft--;
+                cbtTimeLeft = Math.max(0, Math.ceil((cbtEndMs - Date.now()) / 1000));
                 updateTimerDisplay();
                 if (cbtTimeLeft <= 0) {
                     clearInterval(cbtTimer);
                     alert("Time's Up! Submitting your CBT Quiz automatically.");
                     finishCbtQuiz();
                 }
-            }, 1000);
+            }, 500);
         }
 
         function updateTimerDisplay() {
@@ -815,9 +825,9 @@
                     }
 
                     optionsHtml += `
-                        <button class="${optClass}" onclick="handleOptionClick('${q.id}', ${optIdx}, ${q.ans_idx})">
+                        <button class="${optClass}" onclick="handleOptionClick('${escapeHtml(q.id)}', ${optIdx}, ${q.ans_idx})">
                             <span class="opt-prefix">${letters[optIdx]}</span>
-                            <span>${opt}</span>
+                            <span>${escapeHtml(opt)}</span>
                         </button>`;
                 });
 
@@ -826,26 +836,26 @@
                 card.innerHTML = `
                     <div class="q-header">
                         <div class="q-title-group">
-                            <span class="q-badge ${badgeClass}">${q.subject}</span>
-                            <span class="q-number">Q${q.num}</span>
+                            <span class="q-badge ${badgeClass}">${escapeHtml(q.subject)}</span>
+                            <span class="q-number">Q${escapeHtml(q.num)}</span>
                         </div>
                         <div class="q-actions">
-                            <button class="btn-action-icon" onclick="speakQuestion('${q.id}')" title="Listen to question">
+                            <button class="btn-action-icon" onclick="speakQuestion('${escapeHtml(q.id)}')" title="Listen to question">
                                 🔊 Speak
                             </button>
-                            <button class="btn-action-icon ${isBookmarked ? 'bookmarked' : ''}" onclick="toggleBookmark('${q.id}', this)" title="Save for revision">
+                            <button class="btn-action-icon ${isBookmarked ? 'bookmarked' : ''}" onclick="toggleBookmark('${escapeHtml(q.id)}', this)" title="Save for revision">
                                 ⭐ ${isBookmarked ? 'Saved' : 'Save'}
                             </button>
-                            <button class="btn-action-icon ask-ai-card-btn" onclick="askAiAboutGaQuestion('${q.id}')" title="Ask AI Mentor doubt about this question" style="color:var(--accent-cyan); border-color:rgba(6,182,212,0.35);">
+                            <button class="btn-action-icon ask-ai-card-btn" onclick="askAiAboutGaQuestion('${escapeHtml(q.id)}')" title="Ask AI Mentor doubt about this question" style="color:var(--accent-cyan); border-color:rgba(6,182,212,0.35);">
                                 ✨ Ask AI
                             </button>
                         </div>
                     </div>
-                    <div class="q-text">${q.question}</div>
+                    <div class="q-text">${escapeHtml(q.question)}</div>
                     <div class="options-list">${optionsHtml}</div>
-                    <div class="explanation-box ${isExplanationVisible ? 'visible' : ''}" id="exp_${q.id}">
-                        <div class="explanation-title">💡 Explanation (Correct: Option ${q.ans})</div>
-                        <div>${q.explanation}</div>
+                    <div class="explanation-box ${isExplanationVisible ? 'visible' : ''}" id="exp_${escapeHtml(q.id)}">
+                        <div class="explanation-title">💡 Explanation (Correct: Option ${escapeHtml(q.ans)})</div>
+                        <div>${escapeHtml(q.explanation)}</div>
                     </div>
                 `;
 

@@ -8,5 +8,11 @@ probe_*.py
 fix_*.py
 audit_*.py
 
+# Raw PDF/OCR/transcript build bloat (excluded from Pages deploy)
+/page*.png
+*.txt
+/fatman_ui_old.js
+current_affairs_builder/
+
 # Node modules if any
 node_modules/

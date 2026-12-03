@@ -645,8 +645,18 @@ let currentShift = 'all';
 let currentSearch = '';
 let showStarredOnly = false;
 let currentMode = 'flashcard'; // 'flashcard' or 'quiz'
-let userAnswers = {}; // { qid: optionIndex }
+const STORAGE_GS_ANSWERS = 'ssc_gs_real_shifts_answers_v1';
+let userAnswers = JSON.parse(localStorage.getItem(STORAGE_GS_ANSWERS) || '{}'); // { qid: optionIndex }
 let starredQuestions = new Set(JSON.parse(localStorage.getItem('ssc_gs_starred') || '[]'));
+
+function escapeHtml(str) {
+    return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
 
 const SUBJECTS_LIST = [
     { id: 'all', name: 'All Subjects', count: 590, icon: '📚' },
@@ -749,6 +759,7 @@ function updateStarredDisplay() {
 function handleAnswer(qid, optIdx) {
     if (userAnswers[qid] !== undefined) return;
     userAnswers[qid] = optIdx;
+    localStorage.setItem(STORAGE_GS_ANSWERS, JSON.stringify(userAnswers));
     renderQuestions();
     updateQuizStats();
 }
@@ -756,6 +767,7 @@ function handleAnswer(qid, optIdx) {
 function resetAnswers() {
     if (confirm('Reset your quiz answers and score?')) {
         userAnswers = {};
+        localStorage.removeItem(STORAGE_GS_ANSWERS);
         renderQuestions();
         updateQuizStats();
     }
@@ -832,11 +844,11 @@ function renderQuestions() {
             contentHtml = `
                 <div class="flashcard-ans-box">
                     <div class="ans-label">✓ Correct Answer</div>
-                    <div class="ans-text">${q.answer}</div>
+                    <div class="ans-text">${escapeHtml(q.answer)}</div>
                 </div>
                 <div class="keypoint-box">
                     <div class="keypoint-title"><span>💡</span> High-Yield Key Point</div>
-                    <div>${q.key_point}</div>
+                    <div>${escapeHtml(q.key_point)}</div>
                 </div>
             `;
         } else {
@@ -853,7 +865,7 @@ function renderQuestions() {
                 optsHtml += `
                     <button class="${cls}" onclick="handleAnswer(${q.id}, ${oi})">
                         <span class="opt-letter">${letters[oi]}</span>
-                        <span>${opt}</span>
+                        <span>${escapeHtml(opt)}</span>
                     </button>
                 `;
             });
@@ -863,8 +875,8 @@ function renderQuestions() {
                 ${isAnswered ? `
                     <div class="keypoint-box" style="margin-top: 10px;">
                         <div class="keypoint-title"><span>💡</span> Solution & Key Point</div>
-                        <div style="margin-bottom: 6px; font-weight: 700; color: #34D399;">✓ ${q.answer}</div>
-                        <div>${q.key_point}</div>
+                        <div style="margin-bottom: 6px; font-weight: 700; color: #34D399;">✓ ${escapeHtml(q.answer)}</div>
+                        <div>${escapeHtml(q.key_point)}</div>
                     </div>
                 ` : ''}
             `;
@@ -873,16 +885,16 @@ function renderQuestions() {
         card.innerHTML = `
             <div class="q-header">
                 <div class="q-header-left">
-                    <span class="q-num">Q${q.id}.</span>
-                    <span class="q-badge-subj">${q.subject}</span>
-                    <span class="q-badge-topic">${q.topic}</span>
-                    <span class="q-badge-shift">${q.shift_date} (${q.shift_name})</span>
+                    <span class="q-num">Q${escapeHtml(q.id)}.</span>
+                    <span class="q-badge-subj">${escapeHtml(q.subject)}</span>
+                    <span class="q-badge-topic">${escapeHtml(q.topic)}</span>
+                    <span class="q-badge-shift">${escapeHtml(q.shift_date)} (${escapeHtml(q.shift_name)})</span>
                 </div>
                 <button class="btn-star ${isStarred ? 'starred' : ''}" onclick="toggleStar(${q.id}, event)" title="${isStarred ? 'Remove Bookmark' : 'Bookmark Question'}">
                     ${isStarred ? '★' : '☆'}
                 </button>
             </div>
-            <div class="q-text">${q.question}</div>
+            <div class="q-text">${escapeHtml(q.question)}</div>
             ${contentHtml}
         `;
 
@@ -892,6 +904,7 @@ function renderQuestions() {
 
 // Initialize
 initFilters();
+updateQuizStats();
 renderQuestions();
 
 // Service Worker for offline PWA
