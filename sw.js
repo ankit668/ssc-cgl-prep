@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ssc-prep-tier2-v49';
+const CACHE_NAME = 'ssc-prep-tier2-v50';
 const urlsToCache = [
   './',
   './manifest.json',
